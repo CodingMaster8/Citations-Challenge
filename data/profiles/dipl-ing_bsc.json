@@ -1,0 +1,35 @@
+{
+  "original": {
+    "name": "Dipl.-Ing. Claus-Peter Stiebitz B.Sc.",
+    "dob": "1980-07-09",
+    "age": 45,
+    "country": "MT",
+    "city": "Stade",
+    "address": "Katalin-Martin-Gasse 81, 55298 Parsberg",
+    "phone": "0772846390",
+    "email": "lilija81@example.net"
+  },
+  "summary": "Dipl.-Ing. Claus-Peter Stiebitz B.Sc., born on July 9, 1980, is a 45-year-old winemaker based in Stade, Germany, residing at Katalin-Martin-Gasse 81, 55298 Parsberg. He currently works as the lead winemaker at Schwital, where he has been instrumental in expanding the company\u2019s boutique wine portfolio in northern Lower Saxony. Stiebitz holds a background in educational sciences from Stadelmann Berger AG & Co. OHG University. At Schwital, he has implemented a vineyard data visualization platform, significantly enhancing yield predictions and increasing visitor engagement during harvest season. His mentorship and collaboration with apprentices have led to innovations in sustainable wine production, including a pilot program with a regional university testing eco-friendly pesticides. Stiebitz is also known for organizing community tasting events and hosting open cellar days to engage the local public. Outside of his work, he is involved in local environmental initiatives and restores old farm equipment on weekends. He can be contacted via phone at 0772846390 or by email at lilija81@example.net.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/claus-peter-stiebitz",
+      "text": "Claus-Peter Stiebitz B.Sc., a dedicated Winzer from Stade, serves as a cornerstone of Schwital's growing team. With a background in Erzieher from Stadelmann Berger AG & Co. OHG University, he merges technical expertise with a passion for sustainable viticulture. Claus-Peter\u2019s mentorship within the organization has spurred innovations in visualizing vineyard data, greatly enhancing yield predictions. Outside of work, he\u2019s deeply involved in local environmental initiatives, reflecting his commitment to grass-roots community engagement."
+    },
+    {
+      "url": "https://blog.schwital.de/claus-peter-stiebitz-grassroots-visions",
+      "text": "At Schwital, Claus-Peter Stiebitz has become known not just as a winemaker but as a visionary. His efforts to extend our presence in northern Lower Saxony have helped expand our portfolio of boutique wines. Claus-Peter\u2019s recent work integrating data visualization into our field management system is laying the groundwork for even greater transparency with our partners. He enjoys collaborating with young apprentices, introducing them to the nuances of sustainable wine production."
+    },
+    {
+      "url": "https://www.mt-localnews.de/2024/03/17/spotlight-claus-peter-stiebitz-champions-sustainable-winemaking",
+      "text": "Schwital's Claus-Peter Stiebitz, 45, is redefining what it means to be a winzer in Stade. Well-regarded for his innovative knack for visualizing vineyard data, Stiebitz credits his academic journey at Stadelmann Berger AG & Co. OHG University for providing the technical foundation he builds on today. His recent collaboration with a regional university has led to a pilot program testing eco-friendly pesticides on the vineyard\u2019s newest plot. Neighbors recall his dedication to hosting annual open cellar days to extend wine culture into the wider community."
+    },
+    {
+      "url": "https://www.newroots.fm/podcasts/vintner-voices-ep12",
+      "text": "\"What drew me to Schwital was the chance to really innovate from the ground up,\" explains Claus-Peter Stiebitz during our interview. With his unique background in educational sciences, Claus-Peter brings a people-first approach to his winemaking. He emphasizes the importance of visualizing progress\u2014not just in the vineyard, but within his team\u2019s professional growth. Interestingly, Claus-Peter also spends his weekends restoring old farm equipment, a hobby that connects him with local history and extends his appreciation for craft."
+    },
+    {
+      "url": "https://www.vintnersdigest.com/interviews/claus-peter-stiebitz-schwital",
+      "text": "Claus-Peter Stiebitz B.Sc. is a name that stands out in the world of German boutique wineries. Having joined Schwital as lead winemaker, he leverages his educational background to foster a uniquely supportive working environment. Stiebitz is particularly keen on grassroots leadership, frequently initiating community tasting events to help demystify the art of wine appreciation. He notes that one of his proudest achievements was implementing a vineyard visualization platform that doubled visitor engagement during harvest season."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Leonard L\u00f6wer",
+    "dob": "1985-07-27",
+    "age": 40,
+    "country": "QA",
+    "city": "Wolfach",
+    "address": "Trappstr. 1, 00336 Siegen",
+    "phone": "06975 12981",
+    "email": "juettnerjacob@example.net"
+  },
+  "summary": "Leonard L\u00f6wer, born on July 27, 1985, resides in Wolfach, QA, at Trappstr. 1, 00336 Siegen. He is an Altenpfleger at Kreusel GmbH & Co. KGaA, where he has worked for seven years. L\u00f6wer holds a Bachelor of Science in Early Childhood Education from Seip University. He has completed a certification in dementia care and is recognized by the regional health board for his innovative contributions to elder care. At his workplace, he has implemented programs such as Expand and Morph to enhance engagement for senior residents and organizes monthly cultural events drawing on local traditions. L\u00f6wer also volunteers with a caregiver support group in Wolfach. Additionally, he incorporates technology to personalize activities and maintains ongoing communication with residents' families to provide holistic care. He can be contacted at 06975 12981 or juettnerjacob@example.net.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/leonard-loewer-638479/",
+      "text": "Leonard L\u00f6wer is an experienced Altenpfleger based in Wolfach, currently working with Kreusel GmbH & Co. KGaA. After completing his Bachelor of Science in Early Childhood Education at Seip University, Leonard has dedicated over a decade to improving quality of life for seniors. He is also committed to continuous professional growth, recently earning a certification in dementia care. Colleagues say Leonard\u2019s passion for expanding best practices in elder care makes him a valued member of the Kreusel team."
+    },
+    {
+      "url": "https://www.kreusel-gmbh.de/blog/2024/03/meet-leonard-loewer-elder-care-advocate/",
+      "text": "At Kreusel GmbH & Co. KGaA, we are proud of our dedicated staff \u2013 and Leonard L\u00f6wer exemplifies our values every day. Having joined us seven years ago, Leonard brings creativity to his role as an Altenpfleger, always seeking new ways to enrich the lives of residents through programs like Expand and Morph. Outside of work, Leonard volunteers with a local support group for caregivers in Wolfach. His forward-thinking approach sets a benchmark for compassionate care in our organization."
+    },
+    {
+      "url": "https://www.qanews.de/2024/05/wolfach-leonard-loewer-sets-standards-in-senior-care/",
+      "text": "Leonard L\u00f6wer, a respected elder care professional in Wolfach, has been recognized by the regional health board for his innovative approach at Kreusel GmbH & Co. KGaA. Trained at Seip University, L\u00f6wer implements the 'Expand' model to foster greater engagement among senior residents. The 40-year-old is also known for organizing monthly cultural events at the facility, drawing on his love for local traditions. His methods are now being adopted by other care institutions in the area."
+    },
+    {
+      "url": "https://podcastseniorcare.de/episodes/conversation-with-leonard-loewer",
+      "text": "Today on 'Voices in Care,' host Markus Klein sits down with Leonard L\u00f6wer from Kreusel GmbH & Co. KGaA. Leonard discusses how his background in education has informed his approach as an Altenpfleger, especially when introducing creative programs like Morph to his daily routine. He emphasizes the importance of ongoing dialogue with families to ensure holistic care. Leonard also shares how his interest in technology helps personalize activities for each resident."
+    }
+  ]
+}

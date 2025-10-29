@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Srta. Elisa Santos",
+    "dob": "1964-04-06",
+    "age": 61,
+    "country": "LS",
+    "city": "Campos das Flores",
+    "address": "Loteamento de Barros, 66, Vila S\u00e3o Jo\u00e3o Batista, 40554-523 Nunes do Campo / CE",
+    "phone": "+55 61 9247 4297",
+    "email": "danilo96@example.com"
+  },
+  "summary": "Srta. Elisa Santos, born on April 6, 1964, is a nuclear physicist currently employed at Rodrigues e Filhos in Campos das Flores, LS. She resides at Loteamento de Barros, 66, Vila S\u00e3o Jo\u00e3o Batista, 40554-523 Nunes do Campo / CE and can be contacted at +55 61 9247 4297 or danilo96@example.com. Elisa completed her academic training in esthetics at da Costa Sousa e Filhos University before transitioning to nuclear physics following a mentorship experience during her studies. She has worked at Rodrigues e Filhos for five years, where she has implemented disintermediation strategies resulting in a 20% reduction in project lead times. Elisa collaborates across departments, particularly with safety teams, and merges physics research with sustainable business practices at her company. She is actively involved in local STEM education programs for youth and often participates in regional science forums and conferences. Additionally, Elisa has initiated pilot projects involving remote scientific collaboration and supports initiatives for young women to enter technical fields.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/elisa-santos-nuclear",
+      "text": "Elisa Santos currently holds the position of nuclear physicist at Rodrigues e Filhos in Campos das Flores, LS. With a unique academic background in esthetics from da Costa Sousa e Filhos University, Elisa brings a holistic approach to problem-solving within the lab. Her colleagues frequently highlight her passion for innovative scientific initiatives and her drive to disintermediate traditional workflows. Outside the workplace, she volunteers in local STEM education programs for youth."
+    },
+    {
+      "url": "https://blog.rodrigeseFilhos.com/post/innovative-solutions-by-elisa-santos",
+      "text": "Srta. Elisa Santos has been pivotal in energizing our nuclear research department with her commitment to innovation and process improvement. Since joining Rodrigues e Filhos five years ago, she has introduced new disintermediation strategies that shortened project lead times by 20%. Elisa is also known for cross-departmental collaboration, particularly with our safety teams. Recent interviews with team members cite her keen interest in merging physics with sustainable business practices."
+    },
+    {
+      "url": "https://camponews.com.br/articles/interview-with-elisa-santos-physicist-campos-das-flores",
+      "text": "In a recent interview, Elisa Santos discussed her career trajectory as a nuclear physicist in Campos das Flores. Interestingly, she originally trained in the field of esthetics but transitioned to physics after a chance encounter with a mentor during her university years. Now at Rodrigues e Filhos, Elisa is dedicated to driving research forward and enjoys participating in regional science forums. She is also passionate about supporting young women entering technical fields."
+    },
+    {
+      "url": "https://podcastinnovators.com/episodes/disintermediation-in-science-with-elisa-santos",
+      "text": "\"One of my core interests has always been how we can innovate by breaking down unnecessary barriers,\" says Elisa Santos during our podcast episode. A nuclear physicist at Rodrigues e Filhos, Elisa shares how her unconventional educational background gives her a fresh perspective in the lab. She discusses recent pilot projects involving remote collaboration and her love for traveling to scientific conferences. Listeners will also appreciate Elisa\u2019s insights into the changing role of women in technical research fields."
+    }
+  ]
+}

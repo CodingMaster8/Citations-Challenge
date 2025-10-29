@@ -1,0 +1,35 @@
+{
+  "original": {
+    "name": "Marc Blanchard",
+    "dob": "1969-07-24",
+    "age": 56,
+    "country": "TV",
+    "city": null,
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  "summary": "Marc Blanchard, born on July 24, 1969, is 56 years old and currently resides in the country of TV. He serves as the head of the biological control laboratory (responsable du laboratoire de contr\u00f4le en biologie) at Leroy Labb\u00e9 SA, a position he has held for over ten years. Blanchard earned a Bachelor of Science degree from Roger R\u00e9my SA University before starting his laboratory career. At Leroy Labb\u00e9 SA\u2019s TV facility, he oversees complex testing protocols and has been instrumental in expanding and modernizing the lab\u2019s quality control capabilities, including a complete equipment upgrade in 2022. His academic training included a focus on gendarme science and microbial research. Blanchard has also contributed to the development and scaling of new analytical methods in the laboratory. In addition to his professional responsibilities, he volunteers with a local science outreach program for high school students.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/marc-blanchard-labbiocntrl",
+      "text": "As responsable de laboratoire de contr\u00f4le en biologie at Leroy Labb\u00e9 SA, Marc Blanchard brings over two decades of laboratory management experience to his role. Marc studied at Roger R\u00e9my SA University, earning a BS before launching his lab career. Known for his clear communication and team-oriented approach, he thrives on orchestrating complex testing protocols. Colleagues appreciate his keen eye for process improvement\u2014an enthusiasm reflected in his personal interest in the fine arts."
+    },
+    {
+      "url": "https://www.leroylabbe.com/blog/meet-marc-blanchard",
+      "text": "This month, we sat down with Marc Blanchard, who oversees the biological control laboratory at our TV facility. With a strong background in gendarme science and previous research on microbial orchestration, Marc has played a significant role in expanding our QC capabilities. Outside of work, he's passionate about modern sculpture and regularly attends local exhibits. Marc also volunteers with a local science outreach program for high school students."
+    },
+    {
+      "url": "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html",
+      "text": "Marc Blanchard, 56 ans, occupe le poste de responsable du laboratoire de contr\u00f4le en biologie chez Leroy Labb\u00e9 SA depuis plus de dix ans. Fort d'une formation \u00e0 l'Universit\u00e9 Roger R\u00e9my SA, il s'est rapidement distingu\u00e9 pour ses comp\u00e9tences \u00e0 g\u00e9rer et \u00e0 'scaler' des nouvelles m\u00e9thodes analytiques. Les collaborateurs saluent sa rigueur scientifique, mais aussi sa passion pour l'art contemporain. Blanchard a supervis\u00e9 la modernisation compl\u00e8te des \u00e9quipements du laboratoire en 2022."
+    },
+    {
+      "url": "https://www.bioinsights.tv/interview-marc-blanchard-lab-leadership",
+      "text": "\"One thing I\u2019ve learned in my journey from student to lab leader,\" shares Marc Blanchard, who currently heads up the biology control lab at Leroy Labb\u00e9 SA, \"is how important orchestration is\u2014aligning people, technology, and purpose.\" Marc credits his formative years studying at Roger R\u00e9my SA University for shaping his leadership style. Outside the lab, he enjoys exploring new artistic mediums and is an avid reader of French poetry. He also notes that balancing innovation with compliance remains a daily challenge."
+    },
+    {
+      "url": "https://www.podcastlab.fr/episodes/episode-57-marc-blanchard",
+      "text": "Host: \"Marc Blanchard, it's great to have you on. As the head of the biological QC lab at Leroy Labb\u00e9 SA, how do you stay ahead of industry changes?\" Marc: \"I think it\u2019s about scaling ideas, not just protocols. My team and I constantly look to fields outside biology\u2014art, technology, even philosophy\u2014for inspiration. Growing up in TV, I was surrounded by creative influences, which taught me the value of experimentation both inside and outside the lab.\""
+    }
+  ]
+}

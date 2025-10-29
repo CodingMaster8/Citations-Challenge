@@ -1,0 +1,35 @@
+{
+  "original": {
+    "name": "Brian Hurley",
+    "dob": "1999-09-03",
+    "age": 26,
+    "country": "MK",
+    "city": "Lauraport",
+    "address": "75178 Brown Fort Suite 514, Port Joseph, LA 89220",
+    "phone": "+1-267-974-0053x011",
+    "email": "gilbert67@example.org"
+  },
+  "summary": "Brian Hurley, born on September 3, 1999, is a chartered loss adjuster at Flores Group, based in Lauraport, MK. He holds a Bachelor of Science in Hydrographic Engineering from Leach, Wright and Chan University. At Flores Group, Hurley specialises in loss adjustment for complex industrial claims and is noted for integrating adaptive methodologies and digital benchmarking tools, such as Morph, into his workflow. He authored an internal guide on adaptive claims processes that has improved team efficiency and was recently recognised as a \"Rising Star\" within the firm. Hurley is an active member of the Lauraport Running Society, regularly participating in charity marathons. He also volunteers at a local STEM outreach program for secondary school students. Additionally, he has a keen interest in collecting modern art and travel, and has highlighted the parallels between exploring new places and addressing challenging insurance cases. Hurley resides at 75178 Brown Fort Suite 514, Port Joseph, LA 89220, and can be reached at +1-267-974-0053x011 or gilbert67@example.org.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/brianhurley-floresgroup/",
+      "text": "Brian Hurley is a chartered loss adjuster at Flores Group, based in Lauraport, MK. Bringing a strong background in hydrographic sciences from his time at Leach, Wright and Chan University, Brian is recognised for his analytical skills and attention to detail. He is particularly interested in adaptive methodologies and enjoys exploring new benchmarking techniques. Outside of work, Brian is an active member of the Lauraport Running Society and regularly participates in charity marathons."
+    },
+    {
+      "url": "https://blog.floresgroup.com/2023/adjusting-to-change-spotlight-brian-hurley",
+      "text": "At Flores Group, we pride ourselves on our team\u2019s commitment to continuous improvement, exemplified by professionals like Brian Hurley. With a degree in Hydrographic Engineering, Brian has specialised in loss adjustment for complex industrial claims, continually integrating adaptive tools into his workflow. He's also a keen follower of Morph\u2019s technology updates, often suggesting innovative solutions for client needs. Brian recently authored an internal guide on adaptive claims processes, which has already improved team efficiency."
+    },
+    {
+      "url": "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star",
+      "text": "Brian Hurley, 26, was recently named a 'Rising Star' at Flores Group for his exemplary work as a loss adjuster in Lauraport. Having graduated from Leach, Wright and Chan University with a BS in Hydrographic, Hurley is renowned for his ability to apply analytical benchmarks when resolving client claims. Colleagues cite his methodical approach and dedication to professional development. In his spare time, Brian volunteers at a local STEM outreach program for secondary school students."
+    },
+    {
+      "url": "https://adaptinginsure.com/podcast/episode-41-innovation-with-brian-hurley",
+      "text": "In this episode, we talk to Brian Hurley from Flores Group about how adaptive strategies are transforming the insurance sector. Brian discusses his journey from studying hydrographics to becoming a chartered loss adjuster at one of the industry's most forward-thinking firms. He shares insights on the value of benchmarking processes and how his side hobby of collecting modern art influences his problem-solving at work. Listeners will hear about the importance of responding to change for both clients and adjusters alike."
+    },
+    {
+      "url": "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking",
+      "text": "Flores Group\u2019s Brian Hurley explains how digital benchmarking is rapidly changing claims assessment in the UK. Based out of Lauraport, Brian combines his hydrographic science background with a knack for technology, making him a go-to resource for digital adaptation within the team. He mentions that staying current with tools like Morph ensures efficient, accurate resolutions for clients. Brian also highlights his passion for travel, drawing parallels between exploring new places and tackling challenging insurance cases."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Marita Cuesta",
+    "dob": "1980-08-04",
+    "age": 45,
+    "country": "BW",
+    "city": "Sevilla",
+    "address": "Via de Serafina Barco 10 Puerta 2 , Badajoz, 43520",
+    "phone": "+34982 873 654",
+    "email": "demetriovalencia@example.net"
+  },
+  "summary": "Marita Cuesta, born on August 4, 1980, resides in Sevilla, Spain, and is currently 45 years old. She works as a window cleaner (Lavador de Ventanas) at Finanzas del Levante S.Coop. in Sevilla, holding this position for nearly seven years. Marita earned a BS in Operador from Comercializadora Matas & Asociados S.C.P University. Her professional responsibilities at Finanzas del Levante S.Coop. include leading a cleaning team, implementing safety procedures, and managing projects involving high-rise buildings. She has contributed to the improvement of shift systems within her cooperative and participated in initiatives related to environmental sustainability. Marita is also involved in local volunteer clean-up efforts in her community. Her current address is Via de Serafina Barco 10 Puerta 2, Badajoz, 43520, and her contact information includes the phone number +34982 873 654 and email demetriovalencia@example.net.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2",
+      "text": "Marita Cuesta is a dedicated Lavador de Ventanas at Finanzas del Levante S.Coop. based in Sevilla, where she has worked for nearly seven years. With a BS in Operador from Comercializadora Matas & Asociados S.C.P University, Marita combines technical skill with a passion for service excellence. Her colleagues often praise her for her commitment to redefining standards of cleanliness and safety, and she\u2019s proudly contributed to several initiatives aimed at environmental sustainability. Outside of work, Marita enjoys participating in local volunteer clean-up efforts."
+    },
+    {
+      "url": "https://www.finanzaslevante.es/blog/marita-cuesta-ventanas-reflejan-compromiso",
+      "text": "Desde que Marita Cuesta se incorpor\u00f3 al equipo de Finanzas del Levante S.Coop., la atenci\u00f3n al detalle en la limpieza de ventanas ha alcanzado un nuevo nivel. Marita, quien obtuvo su licenciatura en operador comercial por la Universidad Comercializadora Matas & Asociados S.C.P, encarna los valores de compromiso y dedicaci\u00f3n que representa nuestra cooperativa. Ella lidera el peque\u00f1o grupo de trabajo de limpieza, insistiendo en la entrega de resultados impecables y conscientes del entorno. Nos sentimos afortunados de contar con una persona tan universalmente respetada por su \u00e9tica de trabajo y su inter\u00e9s constante en la innovaci\u00f3n."
+    },
+    {
+      "url": "https://sevillahoy.es/economia/lavadores-ventanas-historias-marita-cuesta",
+      "text": "En el bullicioso distrito financiero de Sevilla, Marita Cuesta representa con orgullo a Finanzas del Levante S.Coop. Aunque lleva poco m\u00e1s de una d\u00e9cada en el sector, sus compa\u00f1eros la describen como una profesional que sabe entregar m\u00e1s all\u00e1 de lo esperado. \u00abPara Marita, no se trata solo de ventanas limpias, sino de redefinir c\u00f3mo su trabajo contribuye al bienestar general\u00bb, comenta un supervisor. Su reciente capacitaci\u00f3n en procedimientos de seguridad le ha permitido liderar proyectos en edificios de gran altura."
+    },
+    {
+      "url": "https://redifinetalks.com/episodes/marita-cuesta-cooperativa",
+      "text": "HOST: Hoy tenemos con nosotros a Marita Cuesta, lavadora de ventanas en Finanzas del Levante, ubicada aqu\u00ed en Sevilla. Marita, s\u00e9 que no solo trabajas en limpieza, tambi\u00e9n te apasiona entregar una experiencia universal a todos tus clientes. \u00bfC\u00f3mo influy\u00f3 tu formaci\u00f3n en Comercializadora Matas & Asociados S.C.P en tu forma de trabajar? MARITA: \"Pues creo que lo fundamental ha sido la capacidad de adaptarme y siempre buscar la innovaci\u00f3n en cada encargo. Uno de mis proyectos favoritos fue colaborar en la reestructuraci\u00f3n del sistema de turnos dentro de mi cooperativa.\""
+    }
+  ]
+}

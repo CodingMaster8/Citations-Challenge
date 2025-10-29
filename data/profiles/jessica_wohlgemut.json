@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Jessica Wohlgemut",
+    "dob": "1991-06-19",
+    "age": 34,
+    "country": "BB",
+    "city": "Neustrelitz",
+    "address": "Aurelia-Schuchhardt-Weg 52, 06656 G\u00f6ppingen",
+    "phone": "+49(0)7661095522",
+    "email": "schmidtsueleyman@example.net"
+  },
+  "summary": "Jessica Wohlgemut, born on June 19, 1991, is a 34-year-old Pfleger employed at Weihmann in Neustrelitz, BB. She resides at Aurelia-Schuchhardt-Weg 52, 06656 G\u00f6ppingen and can be contacted by phone at +49(0)7661095522 or by email at schmidtsueleyman@example.net. Wohlgemut holds a Bachelor of Science in Pilot Studies from Gehringer Trubin e.V. University. At Weihmann, she is known for implementing technology integration within her unit and facilitating workshops aimed at optimizing care routines. She has initiated projects such as a patient feedback system to support continual improvement in healthcare delivery. Additionally, Wohlgemut is a certified facilitator and has worked on improving communication between patients and caregivers. In her free time, she is involved with a local coding club and enjoys hiking in the Mecklenburger Seenplatte.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/",
+      "text": "Jessica Wohlgemut brings a unique blend of skills to her role as a Pfleger at Weihmann in Neustrelitz. With a Bachelor of Science in Pilot Studies from Gehringer Trubin e.V. University, Jessica's background in structured processes and a keen interest in generating innovative solutions enhances our care environment. Her colleagues note her talent for facilitating workshops aimed at de-engineering everyday routines for greater efficiency. Jessica is passionate about interdepartmental collaboration and is known for spearheading technology integration within her unit."
+    },
+    {
+      "url": "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut",
+      "text": "In a recent series of staff spotlights, we spoke with Jessica Wohlgemut, one of our dedicated Pfleger at Weihmann. Since joining the team in Neustrelitz, Jessica has championed several initiatives to improve communication between patients and caregivers, drawing on her problem-solving skills honed during her studies at Gehringer Trubin e.V. University. She\u2019s also a certified facilitator with a knack for breaking down complex issues into manageable steps. Outside work, Jessica enjoys hiking in the Mecklenburger Seenplatte and exploring local history."
+    },
+    {
+      "url": "https://www.nordkurier.de/lokales/neustrelitz/jessica-wohlgemut-macht-pflege-innovativ-3049487745.html",
+      "text": "Jessica Wohlgemut, 34, knows how to combine technical know-how with genuine care for her patients in Neustrelitz\u2019s Weihmann center. Educated in the rigorous program at Gehringer Trubin e.V. University, she now brings an analytical mindset to the challenges of modern healthcare. Wohlgemut has recently facilitated a new patient feedback system that helps the team quickly identify areas for improvement. Her enthusiasm for generating practical solutions has even inspired younger staff to pursue further training."
+    },
+    {
+      "url": "https://pflegepodcast.de/episode-33-jessica-wohlgemut-interview",
+      "text": "\"When I started at Weihmann in Neustrelitz, my focus was always on facilitating change, not just following procedure,\" shares Jessica Wohlgemut in this week's episode. Her background isn\u2019t what you might expect\u2014she holds a BS in Pilot from Gehringer Trubin e.V. University, where she developed strong skills in structured thinking and rapid problem-solving. Jessica talks about how her fascination with de-engineered systems influences her approach to patient care. In her spare time, she volunteers at a local coding club, teaching kids the basics of automation."
+    }
+  ]
+}

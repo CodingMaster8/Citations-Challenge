@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Susan Peters",
+    "dob": "1973-04-21",
+    "age": 52,
+    "country": "MY",
+    "city": "West Elizabethview",
+    "address": "82643 Maynard Mill, Quinnborough, FM 74726",
+    "phone": "409.337.3116x2180",
+    "email": "rachael95@example.net"
+  },
+  "summary": "Susan Peters, born on April 21, 1973, is a Land and Geomatics Surveyor with Johnson, Stanton and Powell based in West Elizabethview, MY. Holding a BS in Interpretation from Johnson, Mason and Martinez University, she has over twenty years of experience facilitating sustainable land development projects and large-scale mapping initiatives in the region. Susan frequently collaborates on urban planning projects, integrating modern geospatial technologies and real-time data collection methods to improve project delivery. She is a member of the Society of Field Surveyors and regularly participates in collaborative research events. Peters has contributed to workflow improvements within field operations and played a key role in launching a pilot project to monetize unused urban lots for public parks in West Elizabethview. She mentors new recruits and organizes quarterly skill-sharing workshops. Additionally, Susan volunteers as an advisor for the West Elizabethview Urban Renewal Initiative. Her contact information lists her address at 82643 Maynard Mill, Quinnborough, FM 74726, with phone number 409.337.3116x2180 and email rachael95@example.net.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/susan-peters-geomatics",
+      "text": "As a Land and Geomatics Surveyor at Johnson, Stanton and Powell, Susan Peters brings more than two decades of experience in facilitating sustainable land development projects. Based in West Elizabethview, MY, Susan leverages her BS in Interpretation from Johnson, Mason and Martinez University to deliver accurate spatial data crucial for urban planning initiatives. She is particularly interested in integrating emerging geospatial technologies to enhance field efficiency. Susan is also a member of the Society of Field Surveyors, where she frequently participates in collaborative research events."
+    },
+    {
+      "url": "https://jspgeomatics.com/blog/2023/08/facilitating-growth-west-elizabethview",
+      "text": "In a recent feature on our company blog, we spotlight Susan Peters, one of our dedicated surveyors at Johnson, Stanton and Powell. Susan, who calls West Elizabethview home, has played an instrumental role in several large-scale mapping projects across the region. A proponent of synergistic team environments, she is known for championing workflow improvements in our remote field operations. Outside of work, Susan enjoys mentoring new recruits and organizing quarterly skill-sharing workshops."
+    },
+    {
+      "url": "https://www.mynewsdaily.com/west-elizabethview-community/susan-peters-bridging-tech-tradition",
+      "text": "\"The key is not just knowing the land, but understanding its value to the community,\" says Susan Peters, a seasoned land surveyor with Johnson, Stanton and Powell in West Elizabethview. With a degree in Interpretation, she has successfully bridged traditional surveying with modern mapping apps utilized by the city council. Peters, 52, has recently helped launch a pilot project to monetize unused urban lots for public parks. In her spare time, she serves as a volunteer advisor for the West Elizabethview Urban Renewal Initiative."
+    },
+    {
+      "url": "https://anchor.fm/surveytalks/episodes/Episode-47-Susan-Peters-on-Synergies-and-Smart-Surveying-e24bg5g",
+      "text": "Host: \"Susan Peters, thank you for joining us. At Johnson, Stanton and Powell, you\u2019ve been at the forefront of integrating real-time data collection on job sites. What\u2019s driving that innovation?\" Susan: \"My main focus is always on facilitating smooth project delivery while monetizing new data streams for our clients. Coming from an interpretation background, I\u2019ve learned to value clear, actionable insights above all. Plus, our West Elizabethview projects have really benefited from a more synergistic approach between surveyors and engineers.\""
+    }
+  ]
+}

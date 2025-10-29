@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Thibault Baudry",
+    "dob": "1993-08-30",
+    "age": 32,
+    "country": "ZM",
+    "city": "Fernandez",
+    "address": "894, rue Lacroix, 36414 Boutin-la-For\u00eat",
+    "phone": "02 58 02 32 82",
+    "email": "elisabeth02@example.com"
+  },
+  "summary": "Thibault Baudry, born on August 30, 1993, resides at 894, rue Lacroix, 36414 Boutin-la-For\u00eat, Fernandez, ZM. He is currently employed as a floral designer (fleuriste) at Briand Riou S.A.S. in Fernandez. Baudry holds a Bachelor of Science degree in statistics from Pichon Wagner SA University. He applies his analytical background to optimize workflow and inventory processes in the floral shop, including introducing software solutions to track seasonal trends. Over the past year, he has played a central role in refreshing Briand Riou S.A.S.'s brand identity and has collaborated with local artists for shop displays. Baudry often organizes coffee tastings for his team and actively participates in local events, such as the Lovers of Local Craft fair. He is also involved in mentoring apprentice florists and supports sustainable sourcing initiatives. Baudry can be contacted by phone at 02 58 02 32 82 or by email at elisabeth02@example.com.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/thibault-baudry-floral/",
+      "text": "Thibault Baudry is a skilled floral designer currently working at Briand Riou S.A.S. in Fernandez, ZM. With a strong background in statistics, having earned his BS from Pichon Wagner SA University, Thibault brings a data-driven approach to his creative work. He\u2019s passionate about optimizing workflow efficiencies in the floral shop and has recently introduced software solutions to better track seasonal trends. Outside of work, Thibault shares his enthusiasm for local art exhibitions and frequently collaborates with local artists for shop displays."
+    },
+    {
+      "url": "https://briandriou-floral.fr/blog/meet-our-team-thibault-baudry",
+      "text": "Meet Thibault Baudry, one of our dedicated florists at Briand Riou S.A.S. Known for his keen eye for detail and deep appreciation for both tradition and innovation, Thibault has played a key role in refreshing the brand\u2019s identity over the past year. His background in statistics helps him anticipate market demands and streamline our floral inventory process. Thibault is also a coffee enthusiast and often organizes morning tastings for the team."
+    },
+    {
+      "url": "https://www.fernandezherald.zm/business/thibault-baudry-profile-2024",
+      "text": "At just 32, Thibault Baudry has become a recognized name among Fernandez\u2019s growing floral scene. As a specialist at Briand Riou S.A.S., Baudry merges his analytical training from Pichon Wagner SA University with his passion for l'art, resulting in bouquets renowned for both their creativity and efficiency. Colleagues note his dedication to sustainable sourcing and his active mentorship of apprentice florists. Baudry\u2019s recent participation in the Lovers of Local Craft fair has brought further attention to his innovative work."
+    },
+    {
+      "url": "https://artandflowers.fm/podcast/episode35-thibault-baudry",
+      "text": "Host: This week, I\u2019m joined by Thibault Baudry, a fleuriste at Briand Riou S.A.S., who\u2019s become known in Fernandez for his unique brand-building efforts in the floral industry. Thibault, could you talk about how your interest in optimizing processes intersects with your creative side? Thibault: Absolutely\u2014in my studies, I focused on statistics, which really made me think about efficiency, even in something as aesthetic as flower arranging. I love finding ways to innovate on tradition, whether that\u2019s experimenting with minimalist arrangements or integrating new tech into our logistics. My weekends are often spent visiting art galleries, which inspire my designs."
+    }
+  ]
+}

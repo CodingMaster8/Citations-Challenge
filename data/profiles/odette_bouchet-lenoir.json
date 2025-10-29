@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Odette Bouchet-Lenoir",
+    "dob": "1972-04-16",
+    "age": 53,
+    "country": "BZ",
+    "city": "Sainte Olivier-les-Bains",
+    "address": "rue de Poulain, 47815 Sainte AntoinetteBourg",
+    "phone": "02 77 83 61 18",
+    "email": "christophejoly@example.net"
+  },
+  "summary": "Odette Bouchet-Lenoir, born on April 16, 1972, is a conservateur territorial de biblioth\u00e8ques at Voisin R\u00e9my SA in Sainte Olivier-les-Bains, BZ. She resides at rue de Poulain, 47815 Sainte AntoinetteBourg, and can be reached at 02 77 83 61 18 or christophejoly@example.net. Bouchet-Lenoir holds a Bachelor of Science from Lagarde University and has led Voisin R\u00e9my SA\u2019s library services for several years. With over two decades of experience, she specializes in curating and managing diverse library collections and modernizing archival systems. Her projects have included initiatives to repurpose underutilized library spaces for workshops and exhibitions, as well as collaborations with local artists on immersive educational installations. Bouchet-Lenoir advocates for sustainable practices in libraries, such as eco-friendly material sourcing, and frequently organizes community events including reading hackathons. She integrates digital technologies and leverages historic architectural features to support community learning within Sainte Olivier-les-Bains.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/odette-bouchet-lenoir-507aa9b9/",
+      "text": "Odette Bouchet-Lenoir is an experienced conservateur territorial de biblioth\u00e8ques at Voisin R\u00e9my SA, based in Sainte Olivier-les-Bains. She has a Bachelor of Science from Lagarde University and brings over two decades of expertise in curating and managing diverse collections. Odette is passionate about promoting inclusive access to knowledge and specializes in modernizing archival systems. She enjoys collaborating on innovative repurposing projects, particularly those that foster community engagement and the integration of digital technologies."
+    },
+    {
+      "url": "https://news.sainteolivierlocal.fr/arts-culture/2024/04/21/bouchet-lenoir-libraries-innovation",
+      "text": "Voisin R\u00e9my SA\u2019s conservateur territorial de biblioth\u00e8ques, Odette Bouchet-Lenoir, has launched a new initiative aimed at generating fresh cultural interest in Sainte Olivier-les-Bains. Having studied at Lagarde University, Bouchet-Lenoir has been praised by locals for her creative programs that repurpose underutilized library spaces for workshops and exhibitions. She is a strong advocate for eco-friendly library practices as well, including sustainable material sourcing. The initiative is expected to draw in a more diverse audience this summer."
+    },
+    {
+      "url": "https://blog.voisinremy.fr/2024/03/12/rencontre-avec-odette-bouchet-lenoir/",
+      "text": "This month, we sat down with Odette Bouchet-Lenoir, our conservateur territorial de biblioth\u00e8ques, to discuss her ongoing projects at Voisin R\u00e9my SA. Odette talked at length about her passion for leveraging historic architectural features in new ways to support community learning. When not transforming reading rooms or developing maker spaces, she\u2019s often outdoors, drawing inspiration from the local landscapes of Sainte Olivier-les-Bains. Her favorite recent achievement is collaborating with local artists to create immersive educational installations."
+    },
+    {
+      "url": "https://podcasts.biblioactu.bz/episodes/odette-bouchet-lenoir-episode35",
+      "text": "\"As I reflect on three decades in the library world, I see so much potential to generate new ideas from existing resources,\" says Odette Bouchet-Lenoir, guest on today\u2019s episode. Based in Sainte Olivier-les-Bains, Odette has led Voisin R\u00e9my SA\u2019s library services for several years. Her interests in creative repurposing and lifelong learning often guide the events she organizes, including recent local \u2018reading hackathons.\u2019 Off the clock, Odette enjoys exploring culinary traditions\u2014a passion she attributes to her grandmother, who was a renowned chef in the region."
+    }
+  ]
+}

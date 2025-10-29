@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Allen Torres",
+    "dob": "1991-05-19",
+    "age": 34,
+    "country": "BG",
+    "city": null,
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  "summary": "Allen Torres, born on May 19, 1991, is a 34-year-old aeronautical engineer based in Bulgaria (BG). He has been employed at Jones Ltd for over five years, progressing within the company\u2019s aeronautical engineering division. Torres holds a Bachelor of Science in Planning from Davis-Mayo University. Since relocating to BG in 2019, he has played a key role in building partnerships with local suppliers and has contributed to Jones Ltd\u2019s regional expansion efforts. His expertise includes rapid prototyping, aircraft systems planning, and the implementation of modular assembly concepts to improve production output and efficiency. Torres has participated in major upgrades to the company's UAV product line and developed an internal tool for streamlining cross-team communication. He is also involved in mentoring new hires at Jones Ltd and has led internal knowledge-sharing sessions focused on innovative deployment strategies. Outside of work, Torres volunteers at local schools in Bulgaria and participates in competitive chess tournaments.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/allen-torres-4228198b",
+      "text": "Allen Torres has been with Jones Ltd for over five years, steadily progressing within the aeronautical engineering division. He holds a Bachelor of Science in Planning from Davis-Mayo University, where he developed an analytical approach to complex systems. Allen is particularly interested in leveraging new methodologies to optimize aircraft manufacturing workflows, and he\u2019s been an active participant in internal knowledge-sharing sessions focused on innovative deployment strategies. Outside of work, Allen occasionally volunteers at local schools in BG, inspiring young students to pursue STEM careers."
+    },
+    {
+      "url": "https://newswings.bg/business/2024/03/allen-torres-jones-ltd-expansion",
+      "text": "In a recent interview regarding Jones Ltd\u2019s regional expansion, aeronautical engineer Allen Torres discussed the firm\u2019s commitment to down-sized, efficient production lines. 'By integrating modular assembly concepts,' Torres explained, 'we've significantly improved output rates without sacrificing quality.' Since relocating to BG in 2019, he has been instrumental in building partnerships with local suppliers. When not at work, Allen is known for organizing weekend hiking trips with colleagues to explore the nearby Rila Mountains."
+    },
+    {
+      "url": "https://www.jonesltd.com/blog/innovators-spotlight-allen-torres",
+      "text": "This month\u2019s Innovator\u2019s Spotlight features Allen Torres, aeronautical engineer at Jones Ltd, whose expertise in aircraft systems planning has enabled the company to deploy agile solutions across global projects. With a strong educational foundation from Davis-Mayo University, Allen is always seeking opportunities to leverage technology for sustainable engineering. His colleagues note his knack for mentoring new hires, guiding them through both technical and project management challenges. Allen has also contributed to the development of an internal tool for streamlining cross-team communication."
+    },
+    {
+      "url": "https://openflypodcast.com/episodes/ep42-allen-torres",
+      "text": "\"I think what drew me to aeronautical engineering was seeing how even down-sized teams, if leveraged right, can tackle huge challenges,\" shared Allen Torres, speaking candidly on OpenFly's 42nd episode. At Jones Ltd, Allen specializes in rapid prototyping and has worked on several major upgrades to their UAV product line. He credits his time at Davis-Mayo University not just for technical skills, but for teaching him the value of cross-disciplinary collaboration. Now based in BG, Allen also enjoys competitive chess, often participating in local tournaments."
+    }
+  ]
+}

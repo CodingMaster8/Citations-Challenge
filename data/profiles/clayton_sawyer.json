@@ -1,0 +1,35 @@
+{
+  "original": {
+    "name": "Clayton Sawyer",
+    "dob": "1990-06-04",
+    "age": 35,
+    "country": "GA",
+    "city": "Hoodchester",
+    "address": "PSC 3667, Box 1030, APO AA 68620",
+    "phone": "(364)617-6004",
+    "email": "bryansmith@example.com"
+  },
+  "summary": "Clayton Sawyer, born on June 4, 1990, is a 35-year-old television production assistant based in Hoodchester, GA. He holds a Bachelor of Science in Museum Studies from Murray LLC University. Clayton works at Johnson, Buck and Ayala, where he applies his expertise in cataloging and organizing information to streamline production processes. He has implemented an aggregate scheduling system that improved the studio team's efficiency and has led workshops on ergonomic workspace setups. Clayton is involved with the Hoodchester Community Theater, volunteering and managing props. He is also known for creating solutions that productize repetitive tasks in the production environment. Outside of work, Clayton resides at PSC 3667, Box 1030, APO AA 68620, and can be contacted at (364)617-6004 or bryansmith@example.com. In his free time, he enjoys cycling and working on data visualization projects.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/claytonsawyer",
+      "text": "Clayton Sawyer is an experienced television production assistant currently based in Hoodchester, GA. With a BS in Museum Studies from Murray LLC University, Clayton brings a unique organizational skill set to Johnson, Buck and Ayala\u2019s fast-paced production environment. He is passionate about integrating ergonomic workflows and streamlining tasks for better team productivity. Colleagues praise Clayton for his ability to aggregate resources and productize solutions on tight deadlines."
+    },
+    {
+      "url": "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer",
+      "text": "This month\u2019s employee spotlight features Clayton Sawyer, valued production assistant at Johnson, Buck and Ayala. Since joining us, Clayton\u2019s fascination with all things ergonomic and his knack for improving efficiency have made a big impact on set. Outside of work, Clayton volunteers at the Hoodchester Community Theater and is known for his inventive approach to prop management. We're grateful for his resourceful contributions and enthusiasm for innovation."
+    },
+    {
+      "url": "https://www.hoodchesterchronicle.com/news/clayton-sawyer-tv-production",
+      "text": "Clayton Sawyer, age 35, has emerged as a driving force behind the scenes at Hoodchester\u2019s bustling TV industry. A graduate of Murray LLC University, Sawyer combines a background in museum cataloging with a passion for streamlining television production processes. Recently, he introduced an aggregate scheduling system that boosted the efficiency of the Johnson, Buck and Ayala studio team. Sawyer\u2019s colleagues note his unwavering dedication and keen interest in technology upgrades."
+    },
+    {
+      "url": "https://www.productionsavvy.com/podcast/episode-74",
+      "text": "\"I always tell people that the best thing I learned in college was how to catalog and organize information,\" Clayton Sawyer shared on this week\u2019s episode. As a production assistant at Johnson, Buck and Ayala, Clayton described his journey from studying museum management at Murray LLC University to working in television. He highlighted his interest in finding ergonomic solutions for everyday set challenges\u2014a drive he credits with keeping production on track. Outside the studio, Clayton enjoys cycling around Hoodchester and experimenting with tech productivity apps."
+    },
+    {
+      "url": "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes",
+      "text": "In our latest interview, Clayton Sawyer discusses how his background in museum studies gave him a different perspective on organizing fast-paced television work. As a production assistant at Johnson, Buck and Ayala, Clayton has found creative ways to productize repetitive tasks, making life on set smoother for everyone. He\u2019s especially interested in ergonomic tools and recently led a workshop on efficient workspace setups. Clayton\u2019s curiosity extends to data visualization projects during his downtime."
+    }
+  ]
+}

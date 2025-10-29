@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Zacharie Roche",
+    "dob": "1983-10-19",
+    "age": 42,
+    "country": "CV",
+    "city": "Sainte Jean-la-For\u00eat",
+    "address": "712, boulevard Nath Paris, 12168 Riou",
+    "phone": "+33 5 57 07 12 46",
+    "email": "dumasemmanuel@example.org"
+  },
+  "summary": "Zacharie Roche, born on October 19, 1983, resides in Sainte Jean-la-For\u00eat, CV, and can be contacted at 712, boulevard Nath Paris, 12168 Riou, via phone at +33 5 57 07 12 46, or email at dumasemmanuel@example.org. He currently serves as conservateur territorial de biblioth\u00e8ques at Duval Hoarau S.A., managing the library network in Sainte Jean-la-For\u00eat. Roche holds a background in carrossier from Duhamel University. At Duval Hoarau S.A., he has led community-driven initiatives, including optimizing lending workflows, developing reading programs for youth through partnerships with local schools, and incubating a monthly program for emerging authors. He has developed and curated projects such as the 'Le Monde d\u2019Automne' collection and facilitated the digitization of rare manuscripts by introducing advanced cataloging tools. Roche has also overseen the implementation of energy-efficient lighting across library branches and worked on integrating digital catalogs with heritage collections, enhancing visitor engagement. He continues to explore methods to improve library accessibility and regularly conducts workshops on digitization. In his spare time, Roche is a collector of vintage aviation posters and known for his interest in artisan coffee.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/zacharie-roche/",
+      "text": "Zacharie Roche currently serves as conservateur territorial de biblioth\u00e8ques at Duval Hoarau S.A., where he leads several community-driven initiatives for the library network in Sainte Jean-la-For\u00eat. With a background as a carrossier from Duhamel University, his approach to library curation is both creative and pragmatic. In addition to his technical expertise, Zacharie enjoys optimizing lending workflows and exploring new methods to incubate local reading programs. He is passionate about integrating digital catalogs with heritage collections, which has boosted visitor engagement over the past fiscal year."
+    },
+    {
+      "url": "https://www.biblioduvalhoarau.com/blog/roche-new-collections",
+      "text": "Our team sat down recently with Zacharie Roche, conservateur territorial de biblioth\u00e8ques for Duval Hoarau S.A., who shared insights into his process for curating the new 'Le Monde d\u2019Automne' collection. Zacharie, who joined our organization after a career in auto restoration, emphasized the importance of optimizing library spaces for accessibility. He has championed a monthly incubator program for emerging local authors, which has quickly become a staple event in Sainte Jean-la-For\u00eat. Zacharie is also known around the office for his deep love of artisan coffee."
+    },
+    {
+      "url": "https://www.leforestier-actualites.com/libraries-adapt-technology-2024",
+      "text": "As libraries increasingly embrace digital transitions, Zacharie Roche at Duval Hoarau S.A. has been at the forefront of this evolution. Based in Sainte Jean-la-For\u00eat, Roche has launched several workshops focused on digitization of rare manuscripts and integrating advanced cataloging tools. Colleagues say his background from Duhamel University allows him to bridge the gap between traditional book conservation and new technology. Recently, Zacharie has also advocated for green initiatives, installing energy-efficient lighting across all library branches."
+    },
+    {
+      "url": "https://www.podcastsdelaville.fr/episodes/optimizing-community-libraries-with-zacharie-roche",
+      "text": "Host: Today we\u2019re joined by Zacharie Roche, conservateur territorial de biblioth\u00e8ques at Duval Hoarau S.A.\u2014thanks for coming, Zacharie! \nZacharie Roche: Thanks for the invite. Leading the team in Sainte Jean-la-For\u00eat has pushed me to constantly seek ways to optimize our services. One thing I\u2019m especially proud of is our partnership with local schools to incubate new reading initiatives for youth. I\u2019ve always believed\u2014maybe it\u2019s my carrossier training at Duhamel University\u2014that attention to detail can really transform user experience. And yes, I\u2019m still a keen collector of vintage aviation posters in my spare time."
+    }
+  ]
+}

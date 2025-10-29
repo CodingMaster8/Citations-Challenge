@@ -1,0 +1,43 @@
+{
+  "original": {
+    "name": "Prof. Ann Jessel B.Eng.",
+    "dob": "1999-12-21",
+    "age": 25,
+    "country": "MY",
+    "city": "Kelheim",
+    "address": "Cemil-Fr\u00f6hlich-Allee 57/98, 93030 Strausberg",
+    "phone": "+49(0)4413723885",
+    "email": "weimermagdalena@example.net"
+  },
+  "summary": "Prof. Ann Jessel B.Eng., born on December 21, 1999, is a Medizininformatik specialist and caregiver based in Kelheim, Germany. She resides at Cemil-Fr\u00f6hlich-Allee 57/98, 93030 Strausberg, and can be contacted at +49(0)4413723885 or weimermagdalena@example.net. After earning her degree in Medizininformatik from Martin University, Ann joined Scheibe GmbH, where she has worked for three years. At Scheibe GmbH, she develops and implements digital solutions for patient care, including the integration of wearables with patient tracking systems and the creation of a dynamic daily scheduling tool. Ann has also contributed to the enhancement of electronic health record systems and led the initiative for a monthly 'tech and tea' discussion group within the company. She has presented at MedTechConnect on sensor analytics in clinical practice and facilitates seminars focusing on technology in patient care. Ann is fluent in French and volunteers at a local community garden in addition to organizing regional coding meetups for young professionals.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/annjessel",
+      "text": "As a Pfleger at Scheibe GmbH, Prof. Ann Jessel B.Eng. leverages her background in Medizininformatik to drive innovative patient care solutions. Based in Kelheim, she is particularly passionate about digital healthcare systems and workflow optimization within clinical environments. Ann is a proactive team player, frequently collaborating with developers to bridge the gap between clinical needs and technology. Outside work, she enjoys facilitating seminars on technology\u2019s role in patient well-being."
+    },
+    {
+      "url": "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+      "text": "Today, we're spotlighting Prof. Ann Jessel B.Eng., one of the energetic talents shaping healthcare at Scheibe GmbH. Armed with a B.S. in Medizininformatiker from Martin University, Ann has brought fresh perspectives to our Kelheim team, focusing on harnessing advanced technologies to support our care staff. Her recent initiative to integrate wearables with our patient tracking systems has received glowing feedback. Ann also volunteers at a local community garden, citing it as a source of her creativity."
+    },
+    {
+      "url": "https://www.kelheimer-zeitung.de/news/scheibe-gmbh-innovationen",
+      "text": "Scheibe GmbH's staff continues to innovate, thanks in part to contributors like Ann Jessel. As a specialist in medical informatics, Ann has enhanced several processes in Kelheim, including the development of a dynamic daily scheduling tool for the nursing team. Her colleagues frequently cite her analytical mindset and commitment to professional development. Recently, Ann initiated a monthly 'tech and tea' discussion group within the company."
+    },
+    {
+      "url": "https://healthtechvoices.de/interviews/prof-ann-jessel-scheibe-gmbh",
+      "text": "\"I believe the future of care lies in our ability to generate and harness technology that genuinely supports staff and patients,\" explains Prof. Ann Jessel B.Eng., currently a caregiver at Scheibe GmbH. With roots in Medizininformatik from Martin University, Ann is dedicated to research-based improvements in clinical routines. Her insights, especially after working hands-on with electronic health record systems, suggest a hybrid model for digital transformation. She also mentions her goal to co-author a whitepaper on next-gen bedside data tools."
+    },
+    {
+      "url": "https://openhealthpodcast.de/episodes/data-driven-care-ann-jessel",
+      "text": "Ann Jessel from Scheibe GmbH joined us to discuss how enhanced data management transforms everyday care. Drawing on her technology expertise and role in a busy Kelheim facility, Ann shared practical strategies for making new tools stick. \"When teams see immediate benefits, like more time for patient interaction, they\u2019re onboard,\" she said. Off the clock, Ann is known for organizing coding meetups for other young professionals in the region."
+    },
+    {
+      "url": "https://martinuni-alumni.org/magazine/class-notes-2024",
+      "text": "Congratulations to Prof. Ann Jessel B.Eng., who recently marked her third year at Scheibe GmbH in Kelheim. Ann, an alumna of our Medizininformatiker program, has combined her technical training with a hands-on approach in the care sector. She recently presented at MedTechConnect on integrating sensor analytics into everyday clinical practice. Ann also speaks fluent French, a skill she\u2019s used to connect with international colleagues."
+    },
+    {
+      "url": "https://blog.caregenius.de/posts/young-pfleger-profile-ann-jessel",
+      "text": "At just 25, Prof. Ann Jessel B.Eng. represents the new generation of German Pfleger blending informatics and empathy. Since joining Scheibe GmbH after her degree from Martin University, Ann has revitalized several standard protocols by introducing enhanced documentation tools. Her mentor describes Ann as both reliable and relentlessly curious. Outside of healthcare, she\u2019s avidly learning about renewable energy applications for clinics."
+    }
+  ]
+}

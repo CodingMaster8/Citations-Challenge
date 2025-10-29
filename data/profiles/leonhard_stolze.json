@@ -1,0 +1,31 @@
+{
+  "original": {
+    "name": "Leonhard Stolze",
+    "dob": "1961-05-10",
+    "age": 64,
+    "country": "TW",
+    "city": null,
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  "summary": "Leonhard Stolze, born on May 10, 1961, is a Mechaniker based in Taiwan (TW) with over forty years of industry experience. He currently works at Trubin Schottin AG, where he has been employed for the past twelve years. Stolze holds a BS in Elektroniker from Eberhardt GmbH & Co. OHG University. Over his tenure at Trubin Schottin AG, he has led initiatives such as a project that reduced maintenance downtime by 30% and has been involved in implementing a predictive maintenance system utilizing real-time data. Stolze is known for specializing in process optimization and the integration of cost-saving technical solutions at the company. His professional background also includes optimizing maintenance procedures and introducing more sustainable practices in the workplace. Additionally, Stolze has taken on mentoring roles for junior staff and participated in trials with automation and digital tools to streamline mechanical systems. He maintains an interest in cycling, which he has discussed as influencing his approach to efficiency.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/leonhard-stolze-3729a6",
+      "text": "Leonhard Stolze is currently working as a Mechaniker at Trubin Schottin AG, where he brings over four decades of hands-on industry experience. Having completed his BS in Elektroniker from Eberhardt GmbH & Co. OHG University, Leonhard specializes in process optimization and the implementation of cost-saving technical solutions. Colleagues commend his innovative mindset\u2014he's often the first to volunteer for challenging assignments that require creative problem-solving. Outside work, Leonhard is passionate about improving mechanical systems to make them both more efficient and sustainable."
+    },
+    {
+      "url": "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation",
+      "text": "In this month's employee spotlight, we talk to Leonhard Stolze, who joined Trubin Schottin AG in TW twelve years ago. Leonhard has played a pivotal role in transforming our maintenance procedures, leading a project to reduce downtime by 30% last year. His keen interest in engineering and practical mechanics has made him a mentor for younger team members, who praise his approachable teaching style. Leonhard's recent work includes trialing a new predictive maintenance system that uses real-time data, setting an example of embracing transformation in traditional industries."
+    },
+    {
+      "url": "https://www.tw-dailynews.com/business/2023/12/07/leonhard-stolze-on-industry-innovation",
+      "text": "Leonhard Stolze, a veteran Mechaniker based in TW, highlights the importance of continual learning within engineering. In a recent interview, Stolze recalled how his training at Eberhardt GmbH & Co. OHG University has shaped his problem-solving philosophy, emphasizing the need to adapt technologies to changing markets. As someone known for reducing process inefficiencies, he has also advocated for more sustainable practices within his company. Stolze notes that experimenting outside one\u2019s comfort zone, such as with automation tools, is key to staying relevant."
+    },
+    {
+      "url": "https://www.engineerspodcast.com/episode/112-transforming-the-shopfloor-leonhard-stolze",
+      "text": "\u2018When you see a workflow that could be simpler, you naturally want to transform it,\u2019 shares Leonhard Stolze during our latest podcast episode on industrial engineering. Stolze, who at 64 continues to work full-time at Trubin Schottin AG, discussed his commitment to implementing reduced waste strategies on the shopfloor. He credits his early exposure to electronics during his degree with helping him understand the interplay between digital tools and mechanical systems. Stolze also reflects on his personal interest in cycling, mentioning how it inspires his approach to efficiency both in and out of the workplace."
+    }
+  ]
+}

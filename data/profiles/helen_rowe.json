@@ -1,0 +1,47 @@
+{
+  "original": {
+    "name": "Helen Rowe",
+    "dob": "1980-04-03",
+    "age": 45,
+    "country": "TN",
+    "city": "Lake Roy",
+    "address": "1 Clarke rue, South Charles, NN55 4JL",
+    "phone": "+441632 960676",
+    "email": "owen68@example.org"
+  },
+  "summary": "Helen Rowe, born on April 3, 1980, is a toxicologist based in Lake Roy, Tennessee. She works as a senior toxicologist at Hardy-Johnson, bringing over 15 years of experience to lead research in environmental chemical safety, with a focus on programmable toxicology assessments and the impact of industrial byproducts on community health. Rowe holds a Bachelor of Science in Energy from Smith, Smith and Foster University (Class of 2001). At Hardy-Johnson, she has played a key role in optimizing data-driven workflows and has launched a pilot program for real-time lab analytics, as well as developing advanced assessment protocols that have been adopted statewide. Rowe also advises the Lake Roy Environmental Council and regularly collaborates with local schools and community organizations through science outreach initiatives. She contributes professional articles on programmable toxicology practices and has presented her work at regional science conferences. Helen resides at 1 Clarke rue, South Charles, NN55 4JL, and can be contacted at +441632 960676 or owen68@example.org. In her spare time, she volunteers at the community maker space and organizes public seminars on chemical safety at the Lake Roy library.",
+  "researched": [
+    {
+      "url": "https://www.linkedin.com/in/helenrowe-toxicology",
+      "text": "Helen Rowe is currently a Toxicologist at Hardy-Johnson, where she leverages over 15 years of industry experience to lead research in environmental chemical safety. Based in Lake Roy, Tennessee, Helen regularly collaborates across departments to foster innovative methodologies in toxicity testing. She holds a BS in Energy from Smith, Smith and Foster University, and is passionate about empowering junior scientists through mentorship. Outside of work, she actively participates in science-outreach programs for local schools."
+    },
+    {
+      "url": "https://hardy-johnson.com/blog/a-day-in-the-lab-helen-rowe/",
+      "text": "In our latest team spotlight, we're excited to share A Day in the Lab with Helen Rowe. Helen specializes in programmable toxicology assessments and has been integral in optimizing our data-driven workflows. Her keen interest in innovation has resulted in the launch of a pilot program for real-time lab analytics. Since joining Hardy-Johnson, Helen has transformed the way we approach chemical risk evaluation."
+    },
+    {
+      "url": "https://tennesseesciencejournal.com/news/environmental-impact-toxicologist-helen-rowe",
+      "text": "Local toxicologist Helen Rowe was recently recognized for her contributions to energy sector safety standards in Tennessee. As an alumna of Smith, Smith and Foster University's science program, Rowe's journey into toxicology began with her interest in sustainable practices. In her current role at Hardy-Johnson, she focuses on the impact of industrial byproducts on community health. Rowe also serves as an advisor to the Lake Roy Environmental Council."
+    },
+    {
+      "url": "https://energysciencetoday.org/interviews/helen-rowe-empowering-new-voices-in-toxicology",
+      "text": "During our interview, Helen Rowe discusses the importance of empowering early-career toxicologists to lead with confidence. Helen, who is based out of Lake Roy and serves as a senior toxicologist at Hardy-Johnson, also described her involvement in local mentoring initiatives for young women interested in STEM. She believes fostering innovation is key to advancing the field. When not in the lab, Helen volunteers at her community maker space."
+    },
+    {
+      "url": "https://soundsofsciencepodcast.com/transcripts/ep59-helen-rowe-toxicology-and-technology",
+      "text": "Host: Today, we're joined by Helen Rowe from Hardy-Johnson who will share her insights on the intersection of toxicology and new technologies. Helen, with her strong foundation in energy sciences from Smith, Smith & Foster University, walks us through how programmable systems are enhancing lab safety procedures at her workplace. 'It's all about pushing boundaries,' Helen remarks. She also chats about her hobby: programming microcontrollers for home automation\u2014a passion she says keeps her innovative mindset sharp."
+    },
+    {
+      "url": "https://www.lakeroyregister.com/community/rowe-brings-cutting-edge-toxicology-to-tn/",
+      "text": "Helen Rowe, a Hardy-Johnson toxicologist residing in Lake Roy, is lauded for her unique approach to environmental health. With a background in energy sciences, Rowe has introduced advanced assessment protocols that are now being adopted statewide. Neighbors describe her as a problem-solver, always testing new ways to make Lake Roy a safer place. She frequently hosts public seminars on chemical safety at the local library."
+    },
+    {
+      "url": "https://www.academicsmithsmithfoster.edu/alumni/helen-rowe-career-path",
+      "text": "Alumni Spotlight: Helen Rowe (Class of 2001) exemplifies the power of a Smith, Smith and Foster University degree. After graduating with a Bachelor of Science in Energy, Helen pursued a dynamic career, eventually joining Hardy-Johnson as a toxicologist. Now aged 45, she is known for pioneering research into programmable toxicology tools. Her work was recently featured at a regional science conference in Chattanooga."
+    },
+    {
+      "url": "https://toxicologyforum.com/contributors/rowe-helen/",
+      "text": "Helen Rowe contributes articles on programmable toxicology practices for our readership. A staff toxicologist at Hardy-Johnson and resident of Lake Roy, TN, Helen offers a unique perspective on integrating automation into chemical risk analysis. Her recent piece explored how digital platforms can empower communities to understand local environmental risks. In her spare time, Helen enjoys mountain biking in the Smokies."
+    }
+  ]
+}

@@ -4,16 +4,15 @@
 
 You are given a summary paragraph about a person based on their original biographical data. Your task is to enrich this summary by adding relevant details from researched articles. All enriched facts must be properly cited with footnotes.
 
-- Don't cite facts from the original data, even if they also appear in researched articles. Only add footnotes for facts that come exclusively from the researched articles.
+- Don't cite facts from the original data, even if they also appear in researched articles.
 - Use standard footnote notation with superscript numbers [1], [2], etc.
-- Don't add facts to the profile that aren't verifyable
 
 ## Example
 
 **Input Summary (contains ALL original facts):**
-Heidelinde Kuhl was born on February 25, 1999, and is 26 years old. She lives in Cuxhaven, Italien, at Krystyna-Gumprich-Platz 1/4, 06960 Rudolstadt. Her phone number is (08240) 44926 and her email is cweinhold@example.org.
+Heidelinde Kuhl was born on February 25, 1999, and is 26 years old. She lives in Cuxhaven, Italien, at Krystyna-Gumprich-Platz 1/4, 06960 Rudolstadt. Her phone number is (08240) 44926 and her email is cweinhold@example.org. She currently works as a Chemist at Langern, where she applies her analytical skills to improve chemical processes. She holds a BS in Mathematics from Adolph University, which plays a crucial role in her analytical approach to chemistry. Heidelinde is passionate about evolving ideas in the industry and frequently engages with professional networks focused on sustainable practices. Recently, she was featured in a discussion panel regarding the future of chemical syndicates, and completed a project that significantly reduced waste through process re-engineering.
 
-**Researched Articles:** 4 articles about Heidelinde (LinkedIn, company blog, news article, interview)
+**Researched Articles:** 7 articles about Heidelinde (LinkedIn, company blog, news article, interview)
 
 **Enriched Output:**
 
