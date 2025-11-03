@@ -31,3 +31,7 @@ Heidelinde Kuhl was born on February 25, 1999, and is 26 years old. She lives in
 ## Evaluation
 
 Write an eval script that uses LLM-as-judge to review how accurate the footnotes are and track your progress.
+
+
+##
+bunch of sources from across the internet, hwo do we know if the people or sources are the same person, merge a bunch of people together into a source of truth 

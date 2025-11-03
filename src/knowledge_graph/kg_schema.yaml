@@ -1,0 +1,143 @@
+database:
+  name: "Professional Knowledge Graph"
+  description: "A knowledge graph for professional profiles including personal information, employment, education, skills, and interests"
+  language: "English"
+
+node_types:
+  Person:
+    description: "An individual with professional and personal information"
+    fields:
+      name:
+        type: STRING
+        description: "Full name of the person"
+      dob:
+        type: STRING
+        description: "Date of birth (YYYY-MM-DD)"
+      age:
+        type: INTEGER
+        description: "Current age"
+      country:
+        type: STRING
+        description: "Country code"
+      city:
+        type: STRING
+        description: "City of residence"
+      address:
+        type: STRING
+        description: "Full address"
+      phone:
+        type: STRING
+        description: "Contact phone number"
+      email:
+        type: STRING
+        description: "Contact email"
+      summary:
+        type: STRING
+        description: "Professional summary"
+    
+  Organization:
+    description: "A company or institution"
+    fields:
+      name:
+        type: STRING
+        description: "Name of the organization"
+      type:
+        type: STRING
+        description: "Type of organization (company, university, etc.)"
+    
+  Position:
+    description: "A job or role (NOT name of a person)"
+    fields:
+      title:
+        type: STRING
+        description: "Job title"
+      description:
+        type: STRING
+        description: "Description of responsibilities"
+    
+  Skill:
+    description: "A professional skill or expertise area"
+    fields:
+      name:
+        type: STRING
+        description: "Name of the skill"
+      category:
+        type: STRING
+        description: "Category of skill (technical, soft, etc.)"
+    
+  Interest:
+    description: "A personal interest or hobby"
+    fields:
+      description:
+        type: STRING
+        description: "Description of the interest"
+    options:
+      unique_name: false
+    
+  Education:
+    description: "Educational background (subject, degree)"
+    fields:
+      field:
+        type: STRING
+        description: "Field of study"
+      institution:
+        type: STRING
+        description: "Educational institution"
+    
+  Source:
+    description: "A source of information (URL, article, podcast, etc.)"
+    fields:
+      url:
+        type: STRING
+        description: "URL of the source"
+      type:
+        type: STRING
+        description: "Type of source (LinkedIn, blog, news, podcast, etc.)"
+    options:
+      unique_name: true
+
+relationships:
+  - from: Person
+    to: Organization
+    type: WORKS_AT
+    description: "Current employment relationship"
+    
+  - from: Person
+    to: Position
+    type: HOLDS_POSITION
+    description: "Person holds a specific position"
+    
+  - from: Position
+    to: Organization
+    type: AT_ORGANIZATION
+    description: "Position is at a specific organization"
+    
+  - from: Person
+    to: Skill
+    type: HAS_SKILL
+    description: "Person possesses a skill"
+    
+  - from: Person
+    to: Interest
+    type: HAS_INTEREST
+    description: "Person has a personal interest"
+    
+  - from: Person
+    to: Education
+    type: HAS_EDUCATION
+    description: "Person has educational background"
+    
+  - from: Education
+    to: Organization
+    type: FROM_INSTITUTION
+    description: "Education from a specific institution"
+    
+  - from: Source
+    to: Person
+    type: MENTIONS
+    description: "Source mentions or references a person"
+    
+  - from: Source
+    to: Organization
+    type: MENTIONS
+    description: "Source mentions an organization"
