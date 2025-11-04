@@ -1,1 +1,0 @@
-"""Write an eval script that uses LLM-as-judge to review how accurate the footnotes are and track your progress."""

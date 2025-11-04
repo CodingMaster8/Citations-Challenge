@@ -8,15 +8,7 @@ You will receive structured input containing:
 
 Your mission is to determine which sources directly substantiate NEW factual content that extends beyond what is already known.
 
-### INPUT:
-
-<fact>
-{fact}
-</fact>
-
-<sources>
-{sources}
-</sources>
+If the original facts already cover the entire content of the input fact, you must return an empty list of sources.
 
 ## CORE OBJECTIVE
 
@@ -98,4 +90,20 @@ Result: "sources": []
 - Apply consistent semantic analysis across all comparisons
 - Ensure reproducible decision-making based on clear criteria
 
-Your analysis must be methodical, precise, and defensible. Each source inclusion should be justified by direct textual evidence supporting novel factual content."""
+Your analysis must be methodical, precise, and defensible. Each source inclusion should be justified by direct textual evidence supporting novel factual content.
+
+### INPUT:
+
+<original-facts>
+{original_facts}
+</original-facts>
+
+<fact>
+{fact}
+</fact>
+
+<sources>
+{sources}
+</sources>
+
+"""

@@ -3,12 +3,14 @@ from typing import Dict, List, Tuple, Literal
 from langchain_openai import ChatOpenAI
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-
+import logging
 
 from .models import EnrichedEntity
-from .utils import load_entity, calculate_embedding, save_enriched_entity
-from .chunking import agentic_chunker, simple_chunk
+from .utils import load_entity, calculate_embedding, save_enriched_entity, save_fact_source_mappings
+from .chunking import agentic_chunker, simple_chunk, advance_chunk
 from .source_validator import source_validator
+
+logger = logging.getLogger(__name__)
 
 def create_citation_mappings(sources) -> Tuple[Dict[str, int], Dict[int, str]]:
     """Create bidirectional mapping between URLs and citation numbers."""
@@ -126,7 +128,7 @@ def generate_footnotes(citation_to_url: Dict[int, str]) -> List[str]:
     return footnotes
 
 
-async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"] = "agentic", top_k: int = 3) -> EnrichedEntity:
+async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic", "advance"] = "advance", top_k: int = 3) -> EnrichedEntity:
     """
     Enrich the output text by adding relevant information from external sources.
     
@@ -140,8 +142,12 @@ async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"
     # 2.1 Split the summary into individual facts
     llm = ChatOpenAI(model="gpt-5-chat-latest", temperature=0, max_tokens=4096)
 
+    
     if chunking == "simple":
         chunks_output = simple_chunk(entity.summary)
+        facts = chunks_output.chunks
+    elif chunking == "advance":
+        chunks_output = advance_chunk(entity.summary)
         facts = chunks_output.chunks
     else:
         chunks_output = await agentic_chunker(llm=llm, input_text=entity.summary)
@@ -165,6 +171,24 @@ async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"
         for source in entity.researched
     }
 
+    # Create original_facts dictionary from entity.original
+    original_facts = {
+        f"Name: {entity.original.name}": None,
+        f"Date of Birth: {entity.original.dob}": None,
+        f"Age: {entity.original.age}": None,
+        f"Country: {entity.original.country}": None,
+    }
+    
+    # Optional fields
+    if entity.original.city:
+        original_facts[f"City: {entity.original.city}"] = None
+    if entity.original.address:
+        original_facts[f"Address: {entity.original.address}"] = None
+    if entity.original.phone:
+        original_facts[f"Phone: {entity.original.phone}"] = None
+    if entity.original.email:
+        original_facts[f"Email: {entity.original.email}"] = None
+
     validated_fact_citations = {}
 
     for fact in facts:
@@ -179,17 +203,17 @@ async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"
         
         validated_sources = await source_validator(
             llm=llm,
+            original_facts=original_facts,
             fact=fact,
             sources=candidate_sources  # Pass only top k candidates
         )
         
         validated_fact_citations[fact] = validated_sources.sources
 
-        # Debug prints (can be removed later)
-        print(f"Fact: {fact}")
-        print(f"Validated Sources: {validated_sources.sources}")
-        print(f"Source URLs: {[citation_to_url[citation] for citation in validated_sources.sources]}")
-        print("---")
+        # Debug logs (can be removed later)
+        logger.info(f"Fact: {fact}")
+        logger.info(f"Validated Sources: {validated_sources.sources}")
+        logger.info(f"Source URLs: {[citation_to_url[citation] for citation in validated_sources.sources]}")
 
     # 3. Reconstruct enriched summary with citations
     enriched_summary = add_citations_to_summary(facts, validated_fact_citations)
@@ -213,6 +237,16 @@ async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"
 
     project_root = Path(__file__).parent.parent
     output_folder = project_root / "data" / "enriched_profiles"
+    evaluations_folder = project_root / "data" / "evaluations"
+
+    save_fact_source_mappings(
+        facts=facts,
+        fact_citations=validated_fact_citations,
+        citation_to_url=citation_to_url,
+        citation_to_source=citation_to_source,
+        entity_name=entity.original.name,
+        folder_path=str(evaluations_folder)
+    )
     
     # Save to a JSON file
     save_enriched_entity(

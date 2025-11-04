@@ -1,0 +1,117 @@
+{
+  "entity_id": "ileana_moliner_quintanilla",
+  "entity_name": "Ileana Moliner Quintanilla",
+  "evaluation_date": "2025-11-03T19:19:34.434447",
+  "total_facts": 8,
+  "verified_facts": 6,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Ileana Moliner Quintanilla, born on May 15, 1987, currently resides in Valencia, KH, and is 38 years old",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "She works as a glass cutter at Leocadio Alvarado Enríquez S.L., where she has spent the past six years focusing on optimizing production workflows and integrating centralized processes on the shop floor",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "Ileana holds a BS in Office Management from Minería TAHZ S.A. University, supporting her combination of administrative and technical skills",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4",
+        "https://elpaisvalencia.es/2024/05/12/perfiles-valencianos-ileana-moliner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "She has introduced digital tracking for custom orders and implemented process improvements in supply chain and quality control at her company",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.valenciainnovates.com/industry/insight-glass-cutting-leocadio-alvarado-eq",
+        "https://www.leocadioalvarado.com/blog/revolutionizing-our-process-ileana-moliner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Ileana's experience includes a prior internship with an industrial design firm",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.leocadioalvarado.com/blog/revolutionizing-our-process-ileana-moliner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She is active in a local chess club and teaches basic manufacturing concepts to high school students",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4",
+        "https://www.leocadioalvarado.com/blog/revolutionizing-our-process-ileana-moliner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Ileana is also recognized locally for participating in sustainability talks and early-morning cycling along the Turia Gardens",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://elpaisvalencia.es/2024/05/12/perfiles-valencianos-ileana-moliner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Her contact details include an address at Acceso Goyo Durán 32 Puerta 0, Huelva, 07491, phone number +34974878634, and email qalberdi@example.org",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4",
+      "citation_number": 1,
+      "text": "Ileana Moliner Quintanilla has spent the past six years sharpening her expertise as a glass cutter at Leocadio Alvarado Enríquez S.L. in Valencia, KH. Her background includes a BS in Office Management from Minería TAHZ S.A. University, where she developed a strong foundation in workflow optimization. Ileana is passionate about leveraging centralized processes to drive efficiency on the shop floor and is recognized for streamlining production schedules. Outside of work, she is active in a local chess club."
+    },
+    "2": {
+      "url": "https://www.valenciainnovates.com/industry/insight-glass-cutting-leocadio-alvarado-eq",
+      "citation_number": 2,
+      "text": "In a recent feature on advances in artisanal glasswork, Ileana Moliner Quintanilla of Leocadio Alvarado Enríquez S.L. discussed how new strategies are shaping handmade production in Valencia. Drawing on her education from Minería TAHZ S.A. University, Ileana emphasizes centralized techniques for quality control, noting, 'Strategizing each cut is not just a matter of precision; it's innovation.' Colleagues report she's introduced digital tracking for custom orders in the past year. Her dedication to revolutionizing traditional glasswork has inspired junior staff."
+    },
+    "3": {
+      "url": "https://www.leocadioalvarado.com/blog/revolutionizing-our-process-ileana-moliner",
+      "citation_number": 3,
+      "text": "When asked about streamlining the supply chain, Ileana Moliner Quintanilla, cortador de vidrio, highlights recent process improvements at Leocadio Alvarado Enríquez S.L. in Valencia. Ileana joined our team bringing a unique vision from her studies at Minería TAHZ S.A. University and a prior internship with an industrial design firm. 'Revolutionizing how we approach each project helps us stay ahead,' she explains. Ileana also volunteer-teaches basic manufacturing concepts to local high school students."
+    },
+    "5": {
+      "url": "https://elpaisvalencia.es/2024/05/12/perfiles-valencianos-ileana-moliner",
+      "citation_number": 5,
+      "text": "Ileana Moliner Quintanilla, 38, has become a reference in glasswork at Leocadio Alvarado Enríquez S.L. After earning her degree from Minería TAHZ S.A. University, she blended administrative skills with technical know-how to carve out a niche in the sector. Residents of Valencia may recognize her from sustainability talks at neighborhood events, where she advocates for innovative, strategic solutions in manufacturing. Her colleagues also mention her penchant for early-morning bike rides along the Turia Gardens."
+    }
+  }
+}

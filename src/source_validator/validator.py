@@ -15,6 +15,7 @@ from .prompt import SOURCE_VALIDATOR
 @observe
 async def source_validator(
     llm: Runnable,
+    original_facts: Dict[str, None],
     fact: str,
     sources: Dict[int, str],
 ) -> SourceValidatorOutput:
@@ -48,18 +49,23 @@ async def source_validator(
     # Set up a parser + inject instructions into the prompt template.
     parser = PydanticOutputParser(pydantic_object=SourceValidatorOutput)
 
+    formatted_original_facts = ""
+    for key, value in original_facts.items():
+        formatted_original_facts += f"- {key}\n"
+
     formatted_sources = ""
     for citation_num, source_text in sorted(sources.items()):
         formatted_sources += f"<source_{citation_num}>\n{source_text}\n</source_{citation_num}>\n\n"
 
     values = {
+        "original_facts": formatted_original_facts.strip(),
         "fact": fact,
         "sources": formatted_sources.strip()
     }
 
     prompt = PromptTemplate(
         template=SOURCE_VALIDATOR,
-        input_variables=["fact", "sources"],
+        input_variables=["original_facts", "fact", "sources"],
         partial_variables={"format_instructions": parser.get_format_instructions()},
     )
 
