@@ -1,0 +1,234 @@
+{
+  "entity_id": "audrey_girard-cordier",
+  "entity_name": "Audrey Girard-Cordier",
+  "evaluation_date": "2025-11-04T01:06:44.414365",
+  "total_facts": 19,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Audrey Girard-Cordier,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 24,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1972,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a vendeur conseil caviste at Gomez in Sainte Andrée,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/audreygirardcordier",
+        "https://gomez-vins.blog/meet-our-team-audrey-girard-cordier",
+        "https://www.sainteandreeinfo.com/business/2024/04/15/local-caviste-audrey-girard-cordier-wins-award",
+        "https://thewinechronicle.com/interviews/2024/audrey-girard-cordier",
+        "https://vu-regionbusinessreview.com/retail-focus/innovative-caviste-strategies"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "VU.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She holds a BS in statistics from Duval University (class of 1994).",
+      "validated_sources": [
+        2,
+        6
+      ],
+      "source_urls": [
+        "https://gomez-vins.blog/meet-our-team-audrey-girard-cordier",
+        "https://statduvalalumni.com/classnotes/2024/girard-cordier-update"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Audrey resides at 21,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "rue Marguerite Bonneau,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "05650 Saint Philippine-la-Forêt,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "and can be contacted at +33 7 32 32 68 49 or gomesadele@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "At Gomez,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "she applies her analytics background to data-driven inventory management and helped implement an updated order management software system.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/audreygirardcordier",
+        "https://statduvalalumni.com/classnotes/2024/girard-cordier-update"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She has received the regional ‘Customer Assurance Excellence’ award and leads tasting events,",
+      "validated_sources": [
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.sainteandreeinfo.com/business/2024/04/15/local-caviste-audrey-girard-cordier-wins-award",
+        "https://vu-regionbusinessreview.com/retail-focus/innovative-caviste-strategies"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "workshops,",
+      "validated_sources": [
+        1,
+        2,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/audreygirardcordier",
+        "https://gomez-vins.blog/meet-our-team-audrey-girard-cordier",
+        "https://vu-regionbusinessreview.com/retail-focus/innovative-caviste-strategies"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and staff training on customer assurance techniques.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://gomez-vins.blog/meet-our-team-audrey-girard-cordier"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Audrey collaborates with local producers,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/audreygirardcordier"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "co-authors industry papers,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://thewinechronicle.com/interviews/2024/audrey-girard-cordier"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and partners with regional insurance agencies on assurance policies for large purchases.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://vu-regionbusinessreview.com/retail-focus/innovative-caviste-strategies"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "She is also involved in the annual Sainte Andrée Harvest Festival and enjoys hiking coastal trails in the VU region.",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.sainteandreeinfo.com/business/2024/04/15/local-caviste-audrey-girard-cordier-wins-award",
+        "https://statduvalalumni.com/classnotes/2024/girard-cordier-update"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/audreygirardcordier",
+      "citation_number": 1,
+      "text": "As a vendeur conseil caviste at Gomez in Sainte Andrée, Audrey Girard-Cordier thrives on providing clients with a curated wine experience. She leverages her background in statistics from Duval University to ensure data-driven inventory decisions, optimizing both customer satisfaction and store profitability. Audrey is passionate about orchestrating memorable tasting events and workshops, often collaborating with local producers. Her colleagues frequently highlight her knack for scaling new initiatives within the shop."
+    },
+    "2": {
+      "url": "https://gomez-vins.blog/meet-our-team-audrey-girard-cordier",
+      "citation_number": 2,
+      "text": "Audrey Girard-Cordier has been enriching the Gomez team with her expertise since joining us as a vendeur conseil caviste. Her analytical approach, supported by a BS in statistics from Duval University, ensures our inventory remains both diverse and precisely tailored to customer preferences. Audrey is also an enthusiastic advocate for ongoing training; she recently led a workshop on customer assurance techniques for our staff. In her free time, she explores local vineyards in the VU region, always on the hunt for new discoveries."
+    },
+    "3": {
+      "url": "https://www.sainteandreeinfo.com/business/2024/04/15/local-caviste-audrey-girard-cordier-wins-award",
+      "citation_number": 3,
+      "text": "Sainte Andrée’s Gomez wine shop is celebrating after vendeur conseil caviste Audrey Girard-Cordier received the regional ‘Customer Assurance Excellence’ award this spring. With a keen focus on scaling rapport with clients, Girard-Cordier credits her statistical education with helping her anticipate evolving tastes. She also volunteers at the annual Sainte Andrée Harvest Festival, supporting local producers. Her dedication continues to set a high standard for service in the community."
+    },
+    "5": {
+      "url": "https://thewinechronicle.com/interviews/2024/audrey-girard-cordier",
+      "citation_number": 5,
+      "text": "Audrey Girard-Cordier explained how her early fascination with numbers led her from an academic path in statistics at Duval University to a career as a vendeur conseil caviste at Gomez. Based in Sainte Andrée, she now blends analytic thinking and a love of wine to enhance the boutique’s customer experience. Girard-Cordier is particularly interested in how assurance policies can impact customer loyalty in the wine industry. She’s currently co-authoring a paper on best practices with a local insurance broker."
+    },
+    "6": {
+      "url": "https://statduvalalumni.com/classnotes/2024/girard-cordier-update",
+      "citation_number": 6,
+      "text": "A recent update from Audrey Girard-Cordier (BS Statistics, ‘94) revealed her ongoing success at Gomez in Sainte Andrée, where she’s a trusted wine advisor. Audrey is known among her peers for advocating systematic approaches to wine inventory, a skill she attributes to her studies at Duval University. She has recently helped implement an updated software system for order management. Outside of work, Audrey enjoys hiking the coastal trails of VU."
+    },
+    "7": {
+      "url": "https://vu-regionbusinessreview.com/retail-focus/innovative-caviste-strategies",
+      "citation_number": 7,
+      "text": "At Gomez in Sainte Andrée, vendeur conseil caviste Audrey Girard-Cordier, 53, is pioneering customer engagement by introducing scalable tasting events and loyalty programs. Drawing on her statistical background from Duval University, she has championed the use of predictive analytics to enhance the shop’s selection process. Audrey has also partnered with regional insurance agencies to provide clients with peace of mind on large purchases. Her creative mindset is buoyed by a lifelong passion for local gastronomy."
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "entity_id": "ing._rahel_buchholz_mba.",
+  "entity_name": "Ing. Rahel Buchholz MBA.",
+  "evaluation_date": "2025-11-04T01:06:25.690056",
+  "total_facts": 19,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Ing.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "Rahel Buchholz MBA.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": ",",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "born on July 28,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "1988,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "is a 37-year-old forestry specialist based in Montana (MT).",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.mtforestrydaily.com/articles/rahel-buchholz-innovation-in-timber-management/",
+        "https://www.greenleadersmag.com/features/rahel-buchholz-cross-disciplinary-excellence/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "She currently works as a Forstwirt at Geisel Ullmann GmbH,",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.mtforestrydaily.com/articles/rahel-buchholz-innovation-in-timber-management/",
+        "https://www.greenleadersmag.com/features/rahel-buchholz-cross-disciplinary-excellence/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "where she focuses on sustainable land management and resource optimization.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rahel-buchholz-4321a/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Buchholz holds a degree in biological optics (Augenoptik) from Hande Scholz AG University and an MBA,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rahel-buchholz-4321a/",
+        "https://blog.geisel-ullmann.com/2024/rahel-buchholz-on-sustainable-infrastructure/",
+        "https://www.mtforestrydaily.com/articles/rahel-buchholz-innovation-in-timber-management/",
+        "https://www.greenleadersmag.com/features/rahel-buchholz-cross-disciplinary-excellence/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "integrating her expertise in optical science with forestry engineering.",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rahel-buchholz-4321a/",
+        "https://blog.geisel-ullmann.com/2024/rahel-buchholz-on-sustainable-infrastructure/",
+        "https://www.foresttalkpod.com/episodes/42-rahel-buchholz-multi-channeled-solutions/",
+        "https://www.greenleadersmag.com/features/rahel-buchholz-cross-disciplinary-excellence/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Her work includes developing morph technologies and eco-friendly drone technology for forest mapping and monitoring,",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.mtforestrydaily.com/articles/rahel-buchholz-innovation-in-timber-management/",
+        "https://www.foresttalkpod.com/episodes/42-rahel-buchholz-multi-channeled-solutions/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "as well as implementing multi-channeled ecosystem management systems.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.foresttalkpod.com/episodes/42-rahel-buchholz-multi-channeled-solutions/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Buchholz's leadership in projects such as a pilot initiative in the Bitterroot Valley led to a 15% reduction in waste timber over one year.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.mtforestrydaily.com/articles/rahel-buchholz-innovation-in-timber-management/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She collaborates internationally,",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rahel-buchholz-4321a/",
+        "https://www.greenleadersmag.com/features/rahel-buchholz-cross-disciplinary-excellence/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "including a recent partnership with a Scandinavian research institute on adaptive forestry under climate stress,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.greenleadersmag.com/features/rahel-buchholz-cross-disciplinary-excellence/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and is fluent in both German and English.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rahel-buchholz-4321a/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "In addition to her professional achievements,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "she volunteers with local STEM outreach programs in Montana,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.geisel-ullmann.com/2024/rahel-buchholz-on-sustainable-infrastructure/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "encouraging young women to enter engineering fields.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.geisel-ullmann.com/2024/rahel-buchholz-on-sustainable-infrastructure/"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/rahel-buchholz-4321a/",
+      "citation_number": 1,
+      "text": "Rahel Buchholz MBA is a forestry specialist at Geisel Ullmann GmbH with a proven track record in sustainable land management and resource optimization. Educated at Hande Scholz AG University in biological optics, Rahel transitioned her analytical skills into forestry, where her multidimensional approach has contributed to several award-winning projects. She's particularly passionate about morph innovations and leveraging multi-channeled solutions in land use planning. Rahel is also fluent in German and English, fostering international collaborations with ease."
+    },
+    "2": {
+      "url": "https://blog.geisel-ullmann.com/2024/rahel-buchholz-on-sustainable-infrastructure/",
+      "citation_number": 2,
+      "text": "In our latest interview, Ing. Rahel Buchholz shares how her background in Augenoptik (optometry) from Hande Scholz AG University influences her approach to forestry engineering at Geisel Ullmann GmbH. Rahel highlights the importance of precision and attention to detail, skills honed from her university days, in designing sustainable infrastructure for forested regions. She is an enthusiastic advocate for integrating exploit-focused strategies into our company’s multi-channeled production models. Outside of work, Rahel volunteers with local STEM outreach programs in Montana, helping young women pursue careers in engineering."
+    },
+    "3": {
+      "url": "https://www.mtforestrydaily.com/articles/rahel-buchholz-innovation-in-timber-management/",
+      "citation_number": 3,
+      "text": "At just 37, Rahel Buchholz has quickly become a recognized name in Montana's forestry sector. As Forstwirt at Geisel Ullmann GmbH, Buchholz has pioneered morph technologies that significantly increase both yield and sustainability. Her unique blend of practical fieldwork and an MBA background enables her to bridge the gap between operational staff and executive leadership. Rahel's recent pilot project in the Bitterroot Valley saw a 15% reduction in waste timber over the past year."
+    },
+    "4": {
+      "url": "https://www.foresttalkpod.com/episodes/42-rahel-buchholz-multi-channeled-solutions/",
+      "citation_number": 4,
+      "text": "Today on ForestTalk, we welcome Ing. Rahel Buchholz from Geisel Ullmann GmbH. Rahel elaborates on her fascination with multi-channeled ecosystem management, a concept she’s implemented with notable success in her current role. Her academic roots in optical science, layered with hands-on experience, offer a rare perspective in the timber industry. Rahel also discusses her side project: developing eco-friendly drone technology for forest mapping and monitoring."
+    },
+    "5": {
+      "url": "https://www.greenleadersmag.com/features/rahel-buchholz-cross-disciplinary-excellence/",
+      "citation_number": 5,
+      "text": "\"Ing. Rahel Buchholz sets a high bar in cross-disciplinary thinking,\" says Dr. Klemens Fenner, editor of Green Leaders. Currently a Forstwirt at Geisel Ullmann GmbH, Buchholz combines her expertise in both forest engineering and optical technology—a duality she credits to her alma mater, Hande Scholz AG University. With a penchant for exploring exploit methodologies, Rahel recently partnered with a Scandinavian research institute to study adaptive forestry under climate stress. She’s an avid trail runner, often drawing inspiration from Montana’s wilderness."
+    }
+  }
+}

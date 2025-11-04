@@ -1,0 +1,248 @@
+{
+  "entity_id": "karen_jackson",
+  "entity_name": "Karen Jackson",
+  "evaluation_date": "2025-11-04T01:06:37.001356",
+  "total_facts": 20,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Karen Jackson,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/karen-jackson-1378498a",
+        "https://simpsonllc.com/blog/article/meet-our-team-karen-jackson",
+        "https://westanthonyburygazette.com/news/karen-jackson-wins-regional-award",
+        "https://healthdialogues.fm/podcast/profit-driven-storytelling-with-karen-jackson",
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 3,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1971,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/karen-jackson-1378498a",
+        "https://simpsonllc.com/blog/article/meet-our-team-karen-jackson",
+        "https://westanthonyburygazette.com/news/karen-jackson-wins-regional-award",
+        "https://healthdialogues.fm/podcast/profit-driven-storytelling-with-karen-jackson",
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 54-year-old resident of West Anthonybury,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "RW.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She is a magazine journalist at Simpson LLC,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/karen-jackson-1378498a",
+        "https://simpsonllc.com/blog/article/meet-our-team-karen-jackson",
+        "https://westanthonyburygazette.com/news/karen-jackson-wins-regional-award",
+        "https://healthdialogues.fm/podcast/profit-driven-storytelling-with-karen-jackson",
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where she is recognized for her impactful reporting on health and wellness trends that directly affect her community.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://westanthonyburygazette.com/news/karen-jackson-wins-regional-award"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Jackson holds a Bachelor of Science in Health from Park Inc University,",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://simpsonllc.com/blog/article/meet-our-team-karen-jackson",
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "where she also studied behavioral science.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "At Simpson LLC,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "she contributes to the editorial department by implementing innovative and data-backed solutions and has played a role in mentoring new team members.",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://simpsonllc.com/blog/article/meet-our-team-karen-jackson",
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Her reporting has earned her the Regional Excellence Award,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://westanthonyburygazette.com/news/karen-jackson-wins-regional-award"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "and she is a key participant in editorial panels,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "including one focused on women’s innovation in media.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Besides her editorial responsibilities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "she is also involved in community health events in West Anthonybury.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/karen-jackson-1378498a"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Jackson can be reached at Unit 6858 Box 2387,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "DPO AE 15473,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "by phone at 546.694.3653,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "or via email at ebutler@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/karen-jackson-1378498a",
+      "citation_number": 1,
+      "text": "Karen Jackson is an experienced magazine journalist at Simpson LLC, where she leverages her background in health to deliver insightful and engaging stories. Based in West Anthonybury, she is passionate about implementing innovative ideas that drive measurable results. Her colleagues describe her as both profit-focused and adept at adapting quickly in a fast-paced environment. Outside of work, Karen volunteers at local community health events, strengthening her connection to the topics she covers."
+    },
+    "2": {
+      "url": "https://simpsonllc.com/blog/article/meet-our-team-karen-jackson",
+      "citation_number": 2,
+      "text": "In today’s feature, we’re shining a light on Karen Jackson, one of Simpson LLC’s most prolific journalists. With a BS in Health from Park Inc University, Karen’s keen interest in evidence-based storytelling sets her work apart. Clients and colleagues alike value her drive to innovate and implement practical solutions for our editorial department. When she’s not pitching breakthrough health columns, Karen’s enthusiastic about mentoring new members of the writing team."
+    },
+    "3": {
+      "url": "https://westanthonyburygazette.com/news/karen-jackson-wins-regional-award",
+      "citation_number": 3,
+      "text": "Veteran writer Karen Jackson has been recognized with the Regional Excellence Award for her impactful reporting at Simpson LLC. Known for her profit-oriented approach and sharp editorial insights, Karen frequently covers health and wellness trends directly affecting West Anthonybury. Now in her mid-50s, she credits her education at Park Inc University for inspiring her analytical reporting style. Jackson also enjoys hiking local trails on weekends, which she says keeps her creativity flowing."
+    },
+    "4": {
+      "url": "https://healthdialogues.fm/podcast/profit-driven-storytelling-with-karen-jackson",
+      "citation_number": 4,
+      "text": "\"What really motivates me,\" Karen Jackson shared on this week’s episode, \"is the chance to implement innovative ideas that aren’t just novel, but also move the needle for our readers and our business.\" As a magazine journalist at Simpson LLC, Karen’s perspective combines her formal training in health with a results-driven mindset. She discussed the importance of understanding audience needs and keeping stories relevant to current trends. Karen also mentioned her ongoing habit of reading industry newsletters each morning."
+    },
+    "5": {
+      "url": "https://edunow.org/interviews/alumni-focus-karen-jackson-simpson-llc-journalist",
+      "citation_number": 5,
+      "text": "Park Inc University alum Karen Jackson spoke with us about her career trajectory since graduating with a BS in Health. Now a key member of the editorial team at Simpson LLC, she emphasizes the value of creative thinking and data-backed decisions in journalism. Currently living in West Anthonybury, Karen shared how her courses in behavioral science still influence her writing. She’s also recently contributed to a panel on women’s innovation in media."
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "entity_id": "ralph_jones",
+  "entity_name": "Ralph Jones",
+  "evaluation_date": "2025-11-04T01:19:19.827875",
+  "total_facts": 20,
+  "verified_facts": 15,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Ralph Jones,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones",
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://podcastsupplytalk.com/episodes/ralph-jones-on-benchmarking-success",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 27,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1978,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones",
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://podcastsupplytalk.com/episodes/ralph-jones-on-benchmarking-success",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is the Purchasing Manager at Henderson Group.",
+      "validated_sources": [
+        1,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://podcastsupplytalk.com/episodes/ralph-jones-on-benchmarking-success",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He is based in East Angela,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "DM,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://podcastsupplytalk.com/episodes/ralph-jones-on-benchmarking-success",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "and resides at 076 Thompson Lakes,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Odomview,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "CO 91130.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones",
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://podcastsupplytalk.com/episodes/ralph-jones-on-benchmarking-success",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Jones holds a degree in contractor management from Poole,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Reyes and Barton University and has over 20 years of procurement experience.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones",
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "At Henderson Group,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "he leads strategic sourcing initiatives,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "oversees supplier negotiations,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and has directed cross-departmental projects that resulted in measurable cost savings.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "He specializes in benchmarking for operational improvement and has implemented digital transformation and sustainable procurement projects.",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Ralph has completed a certification in sustainable procurement and frequently mentors junior staff on market analysis.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ralphwkjones",
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "He has spoken at the East Angela Business Expo about using digital tools in procurement and volunteers with the East Angela Food Collective.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Outside his professional activities,",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones",
+        "https://www.procurementinsider.com/interview/ralph-jones-henderson-group"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "he is known for supporting local environmental initiatives and is an avid cyclist.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/ralphwkjones",
+      "citation_number": 1,
+      "text": "Ralph Jones is the Purchasing Manager at Henderson Group, where he drives strategic sourcing initiatives and supplier negotiations. With a background in contractor management from Poole, Reyes and Barton University, Ralph has a strong analytical mindset and excels at benchmarking for operational improvement. Colleagues describe him as resourceful and dedicated, particularly in high-stakes, deadline-driven environments. Ralph is also an advocate for ongoing professional learning and recently completed a certification in sustainable procurement."
+    },
+    "2": {
+      "url": "https://www.hendersongroup.com/blog/innovative-purchasing-partnerships-ralph-jones",
+      "citation_number": 2,
+      "text": "Ralph Jones recently led a cross-departmental effort at Henderson Group to monetize new supplier contracts, resulting in measurable cost savings for the company. Based in East Angela, DM, Ralph brings over 20 years of experience to the role and is known for his persevering approach to even the most complex supply chain challenges. In addition to his procurement expertise, Ralph frequently mentors junior staff on market analysis techniques. Outside of work, he is an avid cyclist and supports local environmental initiatives."
+    },
+    "3": {
+      "url": "https://www.dmtribune.com/business/2024/05/11/supply-chain-leaders-east-angela",
+      "citation_number": 3,
+      "text": "In East Angela, purchasing professionals are increasingly shaping business strategy, and Ralph Jones of the Henderson Group stands out as a key influencer in this space. A graduate of Poole, Reyes and Barton University, Jones is known for building strong supplier relationships and spearheading innovative benchmarking efforts within his team. He recently spoke at the East Angela Business Expo about leveraging digital tools for smarter procurement. Colleagues note his persistent drive for improvement and his willingness to pilot new technology."
+    },
+    "4": {
+      "url": "https://podcastsupplytalk.com/episodes/ralph-jones-on-benchmarking-success",
+      "citation_number": 4,
+      "text": "\"I always tell my team: benchmarking is not just about comparing numbers,\" Ralph Jones explained during our interview. \"It’s about using that data to uncover new ways to add value, whether that's monetizing unused resources or finding efficiency gaps.\" Jones, who serves as Henderson Group's Purchasing Manager, highlighted the importance of building strong vendor relationships. The conversation also touched on how growing up in a small East Angela community shaped his resilient approach to challenges."
+    },
+    "5": {
+      "url": "https://www.procurementinsider.com/interview/ralph-jones-henderson-group",
+      "citation_number": 5,
+      "text": "At 47, Ralph Jones reflects on his journey from studying at Poole, Reyes and Barton University to managing complex purchasing operations at Henderson Group. Jones has spearheaded several digital transformation projects, focusing on sustainability and long-term supplier partnerships. Outside of work, he volunteers with the East Angela Food Collective, where he applies supply chain thinking to nonprofit challenges. Ralph's commitment to perseverance and innovation has made him a standout in regional procurement circles."
+    }
+  }
+}

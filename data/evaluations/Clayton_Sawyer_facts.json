@@ -1,0 +1,270 @@
+{
+  "entity_id": "clayton_sawyer",
+  "entity_name": "Clayton Sawyer",
+  "evaluation_date": "2025-11-04T01:06:42.654361",
+  "total_facts": 20,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Clayton Sawyer,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claytonsawyer",
+        "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer",
+        "https://www.hoodchesterchronicle.com/news/clayton-sawyer-tv-production",
+        "https://www.productionsavvy.com/podcast/episode-74",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on June 4,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1990,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 35-year-old television production assistant based in Hoodchester,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claytonsawyer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "GA.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He holds a Bachelor of Science in Museum Studies from Murray LLC University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claytonsawyer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Clayton works at Johnson,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claytonsawyer",
+        "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer",
+        "https://www.hoodchesterchronicle.com/news/clayton-sawyer-tv-production",
+        "https://www.productionsavvy.com/podcast/episode-74",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Buck and Ayala,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claytonsawyer",
+        "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer",
+        "https://www.hoodchesterchronicle.com/news/clayton-sawyer-tv-production",
+        "https://www.productionsavvy.com/podcast/episode-74",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "where he applies his expertise in cataloging and organizing information to streamline production processes.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claytonsawyer",
+        "https://www.hoodchesterchronicle.com/news/clayton-sawyer-tv-production",
+        "https://www.productionsavvy.com/podcast/episode-74",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "He has implemented an aggregate scheduling system that improved the studio team's efficiency and has led workshops on ergonomic workspace setups.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.hoodchesterchronicle.com/news/clayton-sawyer-tv-production",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Clayton is involved with the Hoodchester Community Theater,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "volunteering and managing props.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "He is also known for creating solutions that productize repetitive tasks in the production environment.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claytonsawyer",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Outside of work,",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer",
+        "https://www.productionsavvy.com/podcast/episode-74"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Clayton resides at PSC 3667,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Box 1030,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "APO AA 68620,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and can be contacted at (364)617-6004 or bryansmith@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "In his free time,",
+      "validated_sources": [
+        2,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer",
+        "https://www.productionsavvy.com/podcast/episode-74",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "he enjoys cycling and working on data visualization projects.",
+      "validated_sources": [
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.productionsavvy.com/podcast/episode-74",
+        "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/claytonsawyer",
+      "citation_number": 1,
+      "text": "Clayton Sawyer is an experienced television production assistant currently based in Hoodchester, GA. With a BS in Museum Studies from Murray LLC University, Clayton brings a unique organizational skill set to Johnson, Buck and Ayala’s fast-paced production environment. He is passionate about integrating ergonomic workflows and streamlining tasks for better team productivity. Colleagues praise Clayton for his ability to aggregate resources and productize solutions on tight deadlines."
+    },
+    "2": {
+      "url": "https://blog.johnsonbuckayala.com/employee-spotlight-clayton-sawyer",
+      "citation_number": 2,
+      "text": "This month’s employee spotlight features Clayton Sawyer, valued production assistant at Johnson, Buck and Ayala. Since joining us, Clayton’s fascination with all things ergonomic and his knack for improving efficiency have made a big impact on set. Outside of work, Clayton volunteers at the Hoodchester Community Theater and is known for his inventive approach to prop management. We're grateful for his resourceful contributions and enthusiasm for innovation."
+    },
+    "3": {
+      "url": "https://www.hoodchesterchronicle.com/news/clayton-sawyer-tv-production",
+      "citation_number": 3,
+      "text": "Clayton Sawyer, age 35, has emerged as a driving force behind the scenes at Hoodchester’s bustling TV industry. A graduate of Murray LLC University, Sawyer combines a background in museum cataloging with a passion for streamlining television production processes. Recently, he introduced an aggregate scheduling system that boosted the efficiency of the Johnson, Buck and Ayala studio team. Sawyer’s colleagues note his unwavering dedication and keen interest in technology upgrades."
+    },
+    "4": {
+      "url": "https://www.productionsavvy.com/podcast/episode-74",
+      "citation_number": 4,
+      "text": "\"I always tell people that the best thing I learned in college was how to catalog and organize information,\" Clayton Sawyer shared on this week’s episode. As a production assistant at Johnson, Buck and Ayala, Clayton described his journey from studying museum management at Murray LLC University to working in television. He highlighted his interest in finding ergonomic solutions for everyday set challenges—a drive he credits with keeping production on track. Outside the studio, Clayton enjoys cycling around Hoodchester and experimenting with tech productivity apps."
+    },
+    "5": {
+      "url": "https://mediajobsforum.com/interview/clayton-sawyer-behind-the-scenes",
+      "citation_number": 5,
+      "text": "In our latest interview, Clayton Sawyer discusses how his background in museum studies gave him a different perspective on organizing fast-paced television work. As a production assistant at Johnson, Buck and Ayala, Clayton has found creative ways to productize repetitive tasks, making life on set smoother for everyone. He’s especially interested in ergonomic tools and recently led a workshop on efficient workspace setups. Clayton’s curiosity extends to data visualization projects during his downtime."
+    }
+  }
+}

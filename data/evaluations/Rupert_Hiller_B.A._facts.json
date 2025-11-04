@@ -1,0 +1,300 @@
+{
+  "entity_id": "rupert_hiller_b.a.",
+  "entity_name": "Rupert Hiller B.A.",
+  "evaluation_date": "2025-11-04T01:06:19.725652",
+  "total_facts": 25,
+  "verified_facts": 18,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Rupert Hiller B.A.,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller",
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller",
+        "https://www.technikheute.de/news/girschner-kgaa-mechaniker-rupert-hiller-profile",
+        "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on April 25,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1991,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 34-year-old Mechaniker based in Mayen,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller",
+        "https://www.technikheute.de/news/girschner-kgaa-mechaniker-rupert-hiller-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "VU,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "residing at Rotraud-Junitz-Ring 491,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "45676 Roding.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "He works at Girschner KGaA,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller",
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller",
+        "https://www.technikheute.de/news/girschner-kgaa-mechaniker-rupert-hiller-profile",
+        "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "where he oversees machinery maintenance,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "introduces workflow improvements,",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller",
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller",
+        "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "and has led energy-saving upgrades and facility modernization projects.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.technikheute.de/news/girschner-kgaa-mechaniker-rupert-hiller-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Hiller was instrumental in implementing a tool-tracking system that reduced downtime by 15%,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "and he has streamlined maintenance documentation with digital tools.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "He holds a degree in Binnenschiffer from Beckmann AG & Co. KGaA University,",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller",
+        "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "where he participated in student-led mechanical innovation initiatives and completed practical training,",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller",
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "including a summer internship on a container vessel.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Hiller has been with Girschner KGaA for three years,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "collaborating across both engineering and operations teams.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.technikheute.de/news/girschner-kgaa-mechaniker-rupert-hiller-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Outside of his primary responsibilities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "he is pursuing certifications in industrial automation,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ruperthiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "participates in regional chess tournaments,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.technikheute.de/news/girschner-kgaa-mechaniker-rupert-hiller-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "volunteers at engineering workshops,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "enjoys hiking in the Eifeler woods,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "and restores vintage motorcycles.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_025",
+      "claim": "Hiller can be contacted via phone at (02052) 64208 or email at witold22@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/ruperthiller",
+      "citation_number": 1,
+      "text": "Rupert Hiller B.A. is an experienced Mechaniker at Girschner KGaA, where he has been responsible for overseeing critical machinery maintenance and collaborating on process improvements. Based in Mayen, VU, Rupert has developed expertise in implementing streamlined workflows across the assembly line. He holds a B.S. in Binnenschiffer from Beckmann AG & Co. KGaA University, where he was involved in several student-led initiatives focused on mechanical innovation. Rupert is passionate about empowering his teammates and is currently pursuing additional certifications in industrial automation."
+    },
+    "2": {
+      "url": "https://www.girschnerkgaa.de/blog/streamlined-solutions-with-rupert-hiller",
+      "citation_number": 2,
+      "text": "At Girschner KGaA, Rupert Hiller B.A. consistently brings a spirit of evolution to our mechanics team. Having joined us three years ago, Rupert quickly established himself as a champion for process efficiency, introducing a tool-tracking system that reduced our downtime by 15%. Originally from Mayen, he attributes much of his technical acumen to his practical training during his studies at Beckmann AG & Co. KGaA University. Outside of work, Rupert enjoys hiking in the Eifeler woods and volunteering at local engineering workshops."
+    },
+    "3": {
+      "url": "https://www.technikheute.de/news/girschner-kgaa-mechaniker-rupert-hiller-profile",
+      "citation_number": 3,
+      "text": "Rupert Hiller B.A., 34, plays a pivotal role at Girschner KGaA, where his skills as a mechaniker have contributed to several energy-saving upgrades in the company’s mechanical departments. With a background in Binnenschifffahrt from Beckmann AG & Co. KGaA University, Hiller is recognized for fostering a culture of empowerment among fellow technicians. Colleagues note his ability to bridge communication between engineering and operations teams, citing his recent leadership during a facility modernization project. Hiller also enjoys competing in regional chess tournaments."
+    },
+    "4": {
+      "url": "https://www.evolveempowerpod.de/transcripts/episode-17-rupert-hiller",
+      "citation_number": 4,
+      "text": "\"What I really strive for in my work at Girschner KGaA,\" shares Rupert Hiller B.A., \"is that sense of constant improvement—evolving our routines so that the team feels genuinely empowered.\" Rupert, who holds a degree in Binnenschiffer and is based in Mayen, VU, reflected on his journey during our discussion, highlighting a recent project where he helped streamline maintenance documentation using digital tools. He credits his early interest in systems thinking to a summer internship on a container vessel. Rupert also mentioned his hobby of restoring vintage motorcycles in his spare time."
+    }
+  }
+}

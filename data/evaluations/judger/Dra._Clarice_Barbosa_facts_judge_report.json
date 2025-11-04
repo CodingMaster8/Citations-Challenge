@@ -1,0 +1,96 @@
+{
+  "entity_name": "Dra. Clarice Barbosa",
+  "evaluation_date": "2025-11-04T01:09:54.987778",
+  "total_facts": 11,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_005",
+      "fact": "is a 28-year-old Radiologic Technologist based in TG.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Dra. Clarice Barbosa is 28 years old and works as a radiologic technologist at Cavalcante Hospital in TG. Sources [1], [3], and [6] also confirm her role as a radiologic technologist and her professional base in TG, though they do not mention her age. Together, these citations accurately and sufficiently support all parts of the fact: her age (from [5]), her occupation (from [1], [3], [5], [6]), and her location in TG (from [1], [3], [5], [6]).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She works at Cavalcante Hospital",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 5, and 6) explicitly state that Dra. Clarice Barbosa works at or is associated with Cavalcante Hospital. Source [1] identifies her as a Radiologic Technologist at Cavalcante Hospital. Source [2] mentions her work in the radiology division since joining Cavalcante. Sources [3], [5], and [6] all describe her as a radiology professional at the hospital Cavalcante. There are no contradictions, and the evidence is direct and consistent across multiple sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "where she leads initiatives in diagnostic imaging and process optimization.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([2], [3], and [6]) consistently describe Dra. Clarice Barbosa as leading or spearheading projects and innovations in diagnostic imaging and process optimization. Source [2] explicitly mentions her leadership in piloting AI-assisted image analysis and improving workflow efficiency, which directly supports both 'diagnostic imaging' and 'process optimization.' Source [3] notes her leadership in a pilot project integrating electronic records with radiology, again aligning with process optimization in diagnostic imaging. Source [6] reinforces her role in integrating digital systems and improving radiology processes. Together, these sources provide sufficient and accurate support for the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Clarice holds a bachelor's degree in Management from Guerra - ME University.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [3], [4], [5], [6]) explicitly state that Dra. Clarice Barbosa has a degree in Management (Gest\u00e3o) from Guerra - ME University. The wording across sources consistently supports that she holds a bachelor's degree in Management from that institution. There are no contradictions or missing elements in the claim, and all parts of the fact are directly supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "she introduced digital tools and piloted AI-assisted image analysis to improve workflow efficiency and patient turnaround times.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Dra. Clarice Barbosa introduced new digital tools that made the department more efficient and responsive, and that she led a team to pilot AI-assisted image analysis, resulting in faster patient turnaround times. These details directly support all components of the fact, including the introduction of digital tools, the piloting of AI-assisted image analysis, and the outcomes related to workflow efficiency and patient turnaround.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She has managed projects including the integration of electronic medical records with the radiology department.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Dra. Clarice Barbosa is leading a pilot project aimed at integrating the electronic medical record (prontu\u00e1rio eletr\u00f4nico) with the radiology department. This directly supports the claim that she has managed projects involving such integration. The description of her leadership role in the project aligns with the idea of managing it, and the integration of electronic medical records with radiology is precisely the subject of the cited project.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Clarice serves on the hospital's internal ethics committee and participates in national forums on digital radiology.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Dra. Clarice Barbosa integrates the hospital's internal ethics committee, directly supporting the first part of the fact. Source [6] clearly mentions that she participates in national forums on digital radiology, supporting the second part. Both components of the fact are directly confirmed by the cited sources, and there are no contradictions or unsupported claims.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She is fluent in English and regularly volunteers with a local technology club in TG",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Dra. Clarice Barbosa is fluent in English, and source [2] clearly mentions that she volunteers with a local technology club in TG, helping students learn about medical imaging. Both parts of the fact are directly supported by the cited sources, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "teaching students about medical imaging.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Dra. Clarice Barbosa volunteers with a local technology club, helping students learn about medical imaging. This directly supports the claim that she teaches students about medical imaging. The source provides clear and sufficient evidence for the fact, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Clarice has also delivered talks at health events such as the TG Health Week",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Dra. Clarice Barbosa gave a lecture at the 'Semana de Sa\u00fade de TG' (TG Health Week) about the future of technology in medical diagnostics. This directly supports the claim that she has delivered talks at health events such as the TG Health Week. The source aligns with both the event name and the activity described (delivering a talk).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "focusing on technological advancements in medical diagnostics.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Dra. Clarice Barbosa as a radiologic technologist engaged in digital radiology, AI-assisted image analysis, and integration of electronic systems in diagnostic imaging. These activities clearly demonstrate a focus on technological advancements in medical diagnostics. Source [1] mentions her participation in seminars on digital radiology and e-enablement solutions; [2] details her leadership in piloting AI-assisted image analysis; [3] highlights her project integrating electronic records with radiology and her talk on the future of technology in diagnostics; and [6] identifies her as a regional reference in technology applied to radiology. Together, these sources sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

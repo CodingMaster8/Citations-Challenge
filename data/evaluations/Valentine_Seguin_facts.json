@@ -1,0 +1,276 @@
+{
+  "entity_id": "valentine_seguin",
+  "entity_name": "Valentine Seguin",
+  "evaluation_date": "2025-11-04T01:19:20.938940",
+  "total_facts": 18,
+  "verified_facts": 15,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Valentine Seguin,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/valentine-seguin-8345b1012/",
+        "https://blog.blanchardbailly.com/our-team/valentine-seguin-feature/",
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/",
+        "https://medium.com/@scienceandart/valentine-seguin-interview-2024",
+        "https://www.careerscience.sn/people-profiles/valentine-seguin"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on October 15,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1972,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 53-year-old histologiste based in SN.",
+      "validated_sources": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/valentine-seguin-8345b1012/",
+        "https://medium.com/@scienceandart/valentine-seguin-interview-2024",
+        "https://podcasts.apple.com/sn/podcast/beyond-the-slide-ep-48-valentine-seguin/id1510017766?i=1000619436999",
+        "https://www.careerscience.sn/people-profiles/valentine-seguin"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "She currently works at Blanchard Bailly S.A.R.L.,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/valentine-seguin-8345b1012/",
+        "https://blog.blanchardbailly.com/our-team/valentine-seguin-feature/",
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/",
+        "https://medium.com/@scienceandart/valentine-seguin-interview-2024",
+        "https://www.snartjournal.com/2024/06/laboratory-artistry-valentine-seguin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where she plays a leading role in advancing laboratory standards,",
+      "validated_sources": [
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/",
+        "https://www.careerscience.sn/people-profiles/valentine-seguin"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "including introducing digital tracking and cloud-based data management systems for biopsy samples.",
+      "validated_sources": [
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/",
+        "https://www.careerscience.sn/people-profiles/valentine-seguin"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Seguin holds a BS in charpentier from Guyot S.A.S. University,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/valentine-seguin-8345b1012/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "and credits this background with informing her approach to laboratory work.",
+      "validated_sources": [
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://medium.com/@scienceandart/valentine-seguin-interview-2024",
+        "https://www.snartjournal.com/2024/06/laboratory-artistry-valentine-seguin/",
+        "https://www.careerscience.sn/people-profiles/valentine-seguin"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "At Blanchard Bailly S.A.R.L.,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/valentine-seguin-8345b1012/",
+        "https://blog.blanchardbailly.com/our-team/valentine-seguin-feature/",
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/",
+        "https://medium.com/@scienceandart/valentine-seguin-interview-2024",
+        "https://www.snartjournal.com/2024/06/laboratory-artistry-valentine-seguin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "she is responsible for rigorous sample management,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/valentine-seguin-8345b1012/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "the implementation of new protocols,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/valentine-seguin-8345b1012/",
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "and the development of innovative staining techniques for rare sample types.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcasts.apple.com/sn/podcast/beyond-the-slide-ep-48-valentine-seguin/id1510017766?i=1000619436999"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Seguin also organizes annual open houses for local students and volunteers at a local science club teaching microscopy basics.",
+      "validated_sources": [
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/",
+        "https://www.careerscience.sn/people-profiles/valentine-seguin"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "In addition to her scientific work,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "she publishes visual essays and participates in local art exhibitions,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://www.snartjournal.com/2024/06/laboratory-artistry-valentine-seguin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "often showcasing mixed-media works inspired by microscopic images.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://www.snartjournal.com/2024/06/laboratory-artistry-valentine-seguin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "She is fluent in both French and English and is known for collaborating on interdepartmental art-science projects and workshops.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.blanchardbailly.com/our-team/valentine-seguin-feature/",
+        "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/valentine-seguin-8345b1012/",
+      "citation_number": 1,
+      "text": "Histologiste experienced in tissue analysis and lab innovation, Valentine Seguin works at Blanchard Bailly S.A.R.L., ensuring rigorous sample management and introducing new lab protocols. Valentine holds a BS in charpentier from Guyot S.A.S. University and demonstrates a keen interest in enhancing diagnostic processes. Outside of work, she is passionate about l’art and participates in local exhibitions. She is currently based in SN and fluent in both French and English."
+    },
+    "2": {
+      "url": "https://blog.blanchardbailly.com/our-team/valentine-seguin-feature/",
+      "citation_number": 2,
+      "text": "At Blanchard Bailly S.A.R.L., Valentine Seguin stands out for her methodical approach and dedication to improving lab efficiency. With a background rooted in charpentier studies from Guyot S.A.S. University, Valentine brings a craftsman’s precision to her role as histologiste. In her spare time, she enjoys innovating small tools to ease lab processes and collaborates with colleagues on art-inspired science projects. She is also an advocate for continuing education among our technical staff."
+    },
+    "3": {
+      "url": "https://www.snlemonde.com/article/innovators-in-science-valentine-seguin/",
+      "citation_number": 3,
+      "text": "\"Valentine Seguin, a leading figure at Blanchard Bailly S.A.R.L., has helped redefine laboratory standards in SN through a unique combination of scientific expertise and creative vision,\" says lab director Martine Delacourt. Seguin, educated at Guyot S.A.S. University, recently introduced a new digital tracking system for biopsy samples. Her colleagues note her penchant for blending technological innovation with an appreciation for fine arts, which has inspired several interdepartmental workshops. Seguin is also known for organizing annual lab open houses for local students."
+    },
+    "4": {
+      "url": "https://medium.com/@scienceandart/valentine-seguin-interview-2024",
+      "citation_number": 4,
+      "text": "During our conversation, Valentine Seguin shared her philosophy of merging artistic creativity with scientific rigor. As a histologiste at Blanchard Bailly S.A.R.L. in SN, she explained how her background in charpentier from Guyot S.A.S. University influences her meticulous lab work. \"Every tissue sample tells a story, and my aim is to enhance both accuracy and understanding,\" Valentine said. In her downtime, she enjoys mentoring young lab technicians and recently completed a watercolor series inspired by cellular patterns."
+    },
+    "5": {
+      "url": "https://podcasts.apple.com/sn/podcast/beyond-the-slide-ep-48-valentine-seguin/id1510017766?i=1000619436999",
+      "citation_number": 5,
+      "text": "\"What really drives me is the desire to enhance every aspect of the lab experience,\" explains Valentine Seguin, guest on today’s episode of Beyond the Slide. As the principal histologiste at Blanchard Bailly S.A.R.L., she discusses her journey from her charpentier studies at Guyot S.A.S. University to pioneering stain techniques for rare sample types. Valentine also talks about her passion for l’art and how visiting local galleries sparks her creativity at work. She shares insights on how histologists can innovate by drawing inspiration from outside the traditional sciences."
+    },
+    "6": {
+      "url": "https://www.snartjournal.com/2024/06/laboratory-artistry-valentine-seguin/",
+      "citation_number": 6,
+      "text": "\"Laboratory work is more than just science; it can be an art,\" says Valentine Seguin of Blanchard Bailly S.A.R.L. Based in SN and active on the local art scene, Seguin frequently showcases her mixed-media pieces inspired by microscopic images. She publishes visual essays exploring connections between histology and abstract painting. Seguin’s educational history at Guyot S.A.S. University informs both her precision and her creative approach."
+    },
+    "7": {
+      "url": "https://www.careerscience.sn/people-profiles/valentine-seguin",
+      "citation_number": 7,
+      "text": "Valentine Seguin, 53, is known in the SN scientific community for her unwavering commitment to continual improvement in laboratory practices. Currently histologiste at Blanchard Bailly S.A.R.L., she spearheaded a lab-wide initiative to integrate cloud-based data management systems. Valentine credits her early carpentry background, gained during her BS at Guyot S.A.S. University, with giving her an appreciation for structure and innovation. Outside the lab, she volunteers at a local science club teaching microscopy basics to students."
+    }
+  }
+}

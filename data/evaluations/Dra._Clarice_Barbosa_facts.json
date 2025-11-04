@@ -1,0 +1,233 @@
+{
+  "entity_id": "dra._clarice_barbosa",
+  "entity_name": "Dra. Clarice Barbosa",
+  "evaluation_date": "2025-11-04T01:06:42.259101",
+  "total_facts": 16,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Dra.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "Clarice Barbosa,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "born on August 21,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "1997,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "is a 28-year-old Radiologic Technologist based in TG.",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clarice-barbosa-3427tg/",
+        "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia",
+        "https://entrevistastg.com/profissionais/clarice-barbosa",
+        "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She works at Cavalcante Hospital,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clarice-barbosa-3427tg/",
+        "https://blog.cavalcante.com.br/profissionais-inspiradores/clarice-barbosa-protagonismo/",
+        "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia",
+        "https://entrevistastg.com/profissionais/clarice-barbosa",
+        "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where she leads initiatives in diagnostic imaging and process optimization.",
+      "validated_sources": [
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://blog.cavalcante.com.br/profissionais-inspiradores/clarice-barbosa-protagonismo/",
+        "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia",
+        "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Clarice holds a bachelor's degree in Management from Guerra - ME University.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clarice-barbosa-3427tg/",
+        "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia",
+        "https://www.tghealthpodcasts.com/episodio/clarice-barbosa-inovacao-imagem",
+        "https://entrevistastg.com/profissionais/clarice-barbosa",
+        "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "At Cavalcante,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "she introduced digital tools and piloted AI-assisted image analysis to improve workflow efficiency and patient turnaround times.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.cavalcante.com.br/profissionais-inspiradores/clarice-barbosa-protagonismo/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "She has managed projects including the integration of electronic medical records with the radiology department.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Clarice serves on the hospital's internal ethics committee and participates in national forums on digital radiology.",
+      "validated_sources": [
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://entrevistastg.com/profissionais/clarice-barbosa",
+        "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She is fluent in English and regularly volunteers with a local technology club in TG,",
+      "validated_sources": [
+        2,
+        6
+      ],
+      "source_urls": [
+        "https://blog.cavalcante.com.br/profissionais-inspiradores/clarice-barbosa-protagonismo/",
+        "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "teaching students about medical imaging.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.cavalcante.com.br/profissionais-inspiradores/clarice-barbosa-protagonismo/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Clarice has also delivered talks at health events such as the TG Health Week,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "focusing on technological advancements in medical diagnostics.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clarice-barbosa-3427tg/",
+        "https://blog.cavalcante.com.br/profissionais-inspiradores/clarice-barbosa-protagonismo/",
+        "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia",
+        "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/clarice-barbosa-3427tg/",
+      "citation_number": 1,
+      "text": "Dra. Clarice Barbosa is a dedicated Radiologic Technologist at Cavalcante Hospital in TG, where she applies her expertise daily in diagnostic imaging. With a BS in Management from Guerra - ME University, Clarice is known for combining technical proficiency with strong organizational skills. Her passion for healthcare technology and continuous improvement has led her to participate in seminars on digital radiology and e-enablement solutions. Colleagues often highlight her strong work ethic and collaborative approach on LinkedIn recommendations."
+    },
+    "2": {
+      "url": "https://blog.cavalcante.com.br/profissionais-inspiradores/clarice-barbosa-protagonismo/",
+      "citation_number": 2,
+      "text": "This month, we are proud to feature Dra. Clarice Barbosa from our radiology division. Since joining Cavalcante, Clarice has innovated workflow routines by introducing new digital tools, which have made our department more efficient and responsive. Inspired by her interest in re-intermediation and process optimization, she led a small team to pilot AI-assisted image analysis, resulting in faster patient turnaround times. Outside the hospital, Clarice volunteers with a local technology club, helping students in TG learn about medical imaging."
+    },
+    "3": {
+      "url": "https://www.jornaldetg.com.br/saude/clarice-barbosa-implementa-tecnologia",
+      "citation_number": 3,
+      "text": "Dra. Clarice Barbosa, técnica em radiologia no hospital Cavalcante, vem se destacando ao propor soluções inovadoras no serviço de imagem. Com formação superior em Gestão pela Universidade Guerra - ME, ela está à frente de um projeto piloto que busca integrar o prontuário eletrônico ao setor de radiologia. Dra. Clarice acredita que essas mudanças são essenciais para e-enable o atendimento e melhorar a comunicação entre equipes multidisciplinares. Recentemente, ela palestrou na Semana de Saúde de TG sobre o futuro da tecnologia em diagnósticos médicos."
+    },
+    "4": {
+      "url": "https://www.tghealthpodcasts.com/episodio/clarice-barbosa-inovacao-imagem",
+      "citation_number": 4,
+      "text": "\"Como técnicos em radiologia, precisamos não só enxergar imagens, mas enxergar as oportunidades que a tecnologia nos traz,\" afirma Dra. Clarice Barbosa durante a conversa no TG Health Podcast. Ela compartilha sua experiência no Cavalcante, destacando como a adoção de soluções digitais simplificou o fluxo de trabalho e aprimorou a segurança dos pacientes. Dra. Clarice também menciona o quanto a formação em gestão, conquistada na Guerra - ME University, contribuiu para sua visão de processos dentro do hospital. \"Tenho grande interesse por re-intermediate e acredito que o aprendizado é contínuo na nossa profissão,\" conclui Clarice, que também gosta de fotografia analógica nas horas vagas."
+    },
+    "5": {
+      "url": "https://entrevistastg.com/profissionais/clarice-barbosa",
+      "citation_number": 5,
+      "text": "Nesta entrevista exclusiva, Dra. Clarice Barbosa compartilha os desafios e conquistas de atuar como técnica em radiologia no hospital Cavalcante, na cidade de TG. Clarice, que se graduou em Gestão pela Guerra - ME University, destaca como a inovação é parte central do seu dia a dia ao trabalhar com diagnósticos por imagem. Ela enfatiza o impacto das soluções e-enable que trouxe para o setor, destacando a transformação do atendimento ao paciente. Aos 28 anos, Clarice também integra o comitê interno de ética do hospital e pratica corrida como forma de manter o equilíbrio."
+    },
+    "6": {
+      "url": "https://saudeeinovacao.com/artigos/parceiros/clarice-barbosa-tecnologia-e-integracao",
+      "citation_number": 6,
+      "text": "Dra. Clarice Barbosa é referência em tecnologia aplicada à radiologia na região de TG. Com sólida experiência no hospital Cavalcante, ela se dedica não apenas ao diagnóstico, mas também à integração de sistemas digitais para re-intermediar fluxos e ampliar a precisão dos exames. Graduada em Gestão pela Guerra - ME University, Clarice participa de fóruns nacionais de radiologia digital e busca novas ferramentas para modernizar o atendimento. Ela é fluente em inglês, o que a ajuda a se atualizar constantemente com pesquisas internacionais."
+    }
+  }
+}

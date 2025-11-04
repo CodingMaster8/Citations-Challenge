@@ -1,0 +1,293 @@
+{
+  "entity_id": "christopher_little",
+  "entity_name": "Christopher Little",
+  "evaluation_date": "2025-11-04T01:19:06.712516",
+  "total_facts": 23,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Christopher Little (born November 16,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "1981) is a structural engineer based in East Lisaberg,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://jjmstructurals.com/blog/meet-the-team-christopher-little",
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight",
+        "https://urbanbuildpodcast.com/episode11",
+        "https://archinews.net/features/spotlight/christopher-little-structural-vision"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "PS.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "He works at Johnson,",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://jjmstructurals.com/blog/meet-the-team-christopher-little",
+        "https://urbanbuildpodcast.com/episode11"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Jefferson and Morton,",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://jjmstructurals.com/blog/meet-the-team-christopher-little",
+        "https://urbanbuildpodcast.com/episode11"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where he has been involved in several major infrastructure and commercial development projects in the East Lisaberg area for the past two years.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://jjmstructurals.com/blog/meet-the-team-christopher-little",
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight",
+        "https://urbanbuildpodcast.com/episode11",
+        "https://archinews.net/features/spotlight/christopher-little-structural-vision"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Christopher holds a BS in Marketing from Russell-Frank University,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://jjmstructurals.com/blog/meet-the-team-christopher-little",
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight",
+        "https://urbanbuildpodcast.com/episode11",
+        "https://archinews.net/features/spotlight/christopher-little-structural-vision"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "a background that informs his collaboration with architects and project managers on complex building initiatives.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://jjmstructurals.com/blog/meet-the-team-christopher-little",
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight",
+        "https://urbanbuildpodcast.com/episode11",
+        "https://archinews.net/features/spotlight/christopher-little-structural-vision"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He has completed a course in sustainable building design and has specialized experience in applying reactive design strategies to urban infrastructure,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "particularly in response to climate change.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Originally from Smithborough,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "WI,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "he relocated to East Lisaberg over a decade ago.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Outside of his professional career,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Christopher volunteers with a youth STEM mentorship program and has participated in historical restoration work in Prague.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/christopher-little-ps",
+        "https://urbanbuildpodcast.com/episode11"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "He also enjoys restoring vintage cars,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://jjmstructurals.com/blog/meet-the-team-christopher-little"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "cycling in charity events across the PS region,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://archinews.net/features/spotlight/christopher-little-structural-vision"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and hiking in the Lisaberg peaks.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "His contact information includes the address 4567 Miller Isle Suite 668,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Smithborough,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "WI 70315,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "phone number 683-469-9043x70800,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "and email myersgregory@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/christopher-little-ps",
+      "citation_number": 1,
+      "text": "Christopher Little is a Structural Engineer at Johnson, Jefferson and Morton, where he contributes to complex infrastructure projects in the greater East Lisaberg area. With a background in marketing from Russell-Frank University, Christopher excels at bridging the technical and client-facing aspects of his work. He’s particularly interested in innovative architectural solutions and has recently completed a course in sustainable building design. Outside of work, Christopher volunteers with a local youth STEM mentorship program."
+    },
+    "2": {
+      "url": "https://jjmstructurals.com/blog/meet-the-team-christopher-little",
+      "citation_number": 2,
+      "text": "As part of our ongoing 'Meet the Team' series, today we’re spotlighting Christopher Little, one of our talented structural engineers. Based in East Lisaberg, Christopher’s drive and attention to detail have been evident since he joined Johnson, Jefferson and Morton two years ago. He holds a BS in Marketing, which gives him a unique perspective when working alongside architects and project managers. In his free time, Christopher enjoys restoring vintage cars and exploring new urban design trends."
+    },
+    "3": {
+      "url": "https://lisabergdailynews.com/business/local-engineer-christopher-little-shares-insight",
+      "citation_number": 3,
+      "text": "In an interview with Lisaberg Daily News, Christopher Little provided insights into the challenges facing modern city infrastructure. Having relocated to East Lisaberg over a decade ago, Little now applies both his marketing education from Russell-Frank University and structural engineering expertise to large commercial developments. He emphasized the importance of reactive design strategies in adapting to climate change. Outside of his professional life, Christopher is passionate about hiking the Lisaberg peaks."
+    },
+    "4": {
+      "url": "https://urbanbuildpodcast.com/episode11",
+      "citation_number": 4,
+      "text": "\"My approach blends practicality with creativity,\" says Christopher Little during our Urban Build episode on city transformation. Christopher, a structural engineer with Johnson, Jefferson and Morton, talked candidly about collaborating with architects and the value of diverse academic backgrounds—his being in marketing from Russell-Frank University. He’s become known for his proactive problem-solving style, especially on East Lisaberg’s fast-paced development sites. Fun fact: Christopher once spent a summer doing historical restoration work in Prague."
+    },
+    "5": {
+      "url": "https://archinews.net/features/spotlight/christopher-little-structural-vision",
+      "citation_number": 5,
+      "text": "Structural engineer Christopher Little has recently gained attention for his influential role in several high-profile projects around East Lisaberg. Drawing on his interest in architectural innovation, Little blends traditional engineering approaches with creative solutions. A graduate of Russell-Frank University, he emphasizes teamwork and adaptability as keys to project success. Christopher is also an avid cyclist, regularly taking part in charity rides across the PS region."
+    }
+  }
+}

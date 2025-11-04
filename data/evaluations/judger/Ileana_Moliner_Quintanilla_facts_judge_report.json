@@ -1,54 +1,78 @@
 {
   "entity_name": "Ileana Moliner Quintanilla",
-  "evaluation_date": "2025-11-03T19:16:40.710095",
-  "total_facts": 6,
-  "accurately_cited": 6,
+  "evaluation_date": "2025-11-04T01:10:15.487929",
+  "total_facts": 9,
+  "accurately_cited": 9,
   "fact_results": [
     {
-      "fact_id": "fact_002",
-      "fact": "She works as a glass cutter at Leocadio Alvarado Enr\u00edquez S.L., where she has spent the past six years focusing on optimizing production workflows and integrating centralized processes on the shop floor",
-      "is_accurately_cited": true,
-      "reasoning": "The cited source explicitly states that Ileana Moliner Quintanilla has spent the past six years as a glass cutter at Leocadio Alvarado Enr\u00edquez S.L. It also mentions her focus on workflow optimization and leveraging centralized processes to improve efficiency on the shop floor. These details directly support all components of the fact, including her role, employer, duration, and focus areas.",
-      "missing_support": [],
-      "excess_citations": []
-    },
-    {
-      "fact_id": "fact_003",
-      "fact": "Ileana holds a BS in Office Management from Miner\u00eda TAHZ S.A. University, supporting her combination of administrative and technical skills",
-      "is_accurately_cited": true,
-      "reasoning": "Source [1] explicitly states that Ileana Moliner Quintanilla has a BS in Office Management from Miner\u00eda TAHZ S.A. University and connects this education to her foundation in workflow optimization, which aligns with administrative and technical skills. Source [5] confirms she earned a degree from the same university and describes how she blended administrative skills with technical know-how, directly supporting the claim. Both sources consistently support all elements of the fact without contradiction.",
-      "missing_support": [],
-      "excess_citations": []
-    },
-    {
       "fact_id": "fact_004",
-      "fact": "She has introduced digital tracking for custom orders and implemented process improvements in supply chain and quality control at her company",
+      "fact": "currently resides in Valencia,",
       "is_accurately_cited": true,
-      "reasoning": "Source [2] explicitly states that Ileana Moliner Quintanilla introduced digital tracking for custom orders and emphasizes her focus on centralized techniques for quality control. Source [3] discusses her role in implementing process improvements in the supply chain at her company. Together, these sources directly support all components of the fact: digital tracking for custom orders, supply chain improvements, and quality control enhancements.",
-      "missing_support": [],
-      "excess_citations": []
-    },
-    {
-      "fact_id": "fact_005",
-      "fact": "Ileana's experience includes a prior internship with an industrial design firm",
-      "is_accurately_cited": true,
-      "reasoning": "Source [3] explicitly states that Ileana Moliner Quintanilla joined the team bringing a unique vision from her studies and a prior internship with an industrial design firm. This directly supports the fact that her experience includes such an internship. There are no contradictions or missing elements relative to the claim.",
-      "missing_support": [],
-      "excess_citations": []
-    },
-    {
-      "fact_id": "fact_006",
-      "fact": "She is active in a local chess club and teaches basic manufacturing concepts to high school students",
-      "is_accurately_cited": true,
-      "reasoning": "Source [1] explicitly states that Ileana Moliner Quintanilla is active in a local chess club, directly supporting the first part of the fact. Source [3] clearly mentions that she volunteer-teaches basic manufacturing concepts to local high school students, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or missing details.",
+      "reasoning": "Multiple sources (1\u20135) consistently associate Ileana Moliner Quintanilla with Valencia, specifically through her employment at Leocadio Alvarado Enr\u00edquez S.L. in Valencia. Source [5] further notes that residents of Valencia recognize her from local events, implying she lives there. While none explicitly state 'she currently resides in Valencia,' the repeated and current professional and community context in Valencia strongly supports that she resides there at present.",
       "missing_support": [],
       "excess_citations": []
     },
     {
       "fact_id": "fact_007",
-      "fact": "Ileana is also recognized locally for participating in sustainability talks and early-morning cycling along the Turia Gardens",
+      "fact": "She works as a glass cutter at Leocadio Alvarado Enr\u00edquez S.L.",
       "is_accurately_cited": true,
-      "reasoning": "Source [5] explicitly states that residents of Valencia may recognize Ileana Moliner Quintanilla from sustainability talks at neighborhood events and that her colleagues mention her early-morning bike rides along the Turia Gardens. These details directly support both components of the fact: her local recognition for sustainability talks and her early-morning cycling along the Turia Gardens.",
+      "reasoning": "All cited sources consistently identify Ileana Moliner Quintanilla as being employed at Leocadio Alvarado Enr\u00edquez S.L. and working in the field of glass cutting. Source [1] explicitly states she has spent six years as a glass cutter at that company. Source [3] refers to her as 'cortador de vidrio' (glass cutter) at the same firm. Sources [2] and [4] describe her role in glasswork and glass cutting at Leocadio Alvarado Enr\u00edquez S.L., and [5] reinforces her association with the company and her prominence in glasswork. Together, these provide direct and consistent support for the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "where she has spent the past six years focusing on optimizing production workflows and integrating centralized processes on the shop floor.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source explicitly states that Ileana Moliner Quintanilla has spent the past six years sharpening her expertise as a glass cutter and that she is passionate about leveraging centralized processes to drive efficiency on the shop floor. It also mentions her strong foundation in workflow optimization. These details directly support the claim that she has spent the past six years focusing on optimizing production workflows and integrating centralized processes on the shop floor.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Ileana holds a BS in Office Management from Miner\u00eda TAHZ S.A. University",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Ileana Moliner Quintanilla has a BS in Office Management from Miner\u00eda TAHZ S.A. University. This directly supports the fact without requiring inference. All elements of the fact\u2014the degree type (BS), the field (Office Management), and the institution (Miner\u00eda TAHZ S.A. University)\u2014are clearly mentioned in the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "supporting her combination of administrative and technical skills.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [5] explicitly states that Ileana Moliner Quintanilla 'blended administrative skills with technical know-how to carve out a niche in the sector.' This directly supports the claim that she combines administrative and technical skills. The source provides clear and sufficient evidence for this fact, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She has introduced digital tracking for custom orders and implemented process improvements in supply chain and quality control at her company.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Ileana Moliner Quintanilla introduced digital tracking for custom orders and emphasizes her focus on quality control. Source [3] discusses her role in implementing process improvements in the supply chain at her company. Together, these sources directly support all components of the fact: digital tracking for custom orders, supply chain improvements, and quality control initiatives.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Ileana's experience includes a prior internship with an industrial design firm.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Ileana Moliner Quintanilla joined the team bringing a unique vision from her studies and a prior internship with an industrial design firm. This directly supports the fact that she has experience including a prior internship with such a firm. The citation clearly and sufficiently supports the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She is active in a local chess club and teaches basic manufacturing concepts to high school students.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Ileana Moliner Quintanilla is active in a local chess club, directly supporting the first part of the fact. Source [3] clearly mentions that she volunteer-teaches basic manufacturing concepts to local high school students, which supports the second part of the fact. Both elements of the claim are directly confirmed by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Ileana is also recognized locally for participating in sustainability talks and early-morning cycling along the Turia Gardens.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that residents of Valencia may recognize Ileana Moliner Quintanilla from sustainability talks at neighborhood events and that her colleagues mention her early-morning bike rides along the Turia Gardens. These details directly support both components of the fact: her local recognition for sustainability talks and her cycling activity in the Turia Gardens.",
       "missing_support": [],
       "excess_citations": []
     }

@@ -1,0 +1,112 @@
+{
+  "entity_name": "Martyn Blackburn",
+  "evaluation_date": "2025-11-04T01:09:28.822683",
+  "total_facts": 13,
+  "accurately_cited": 13,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Martyn Blackburn,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 4, and 6) explicitly mention Martyn Blackburn by name and provide consistent biographical and professional details about him. Since the fact only asserts the existence or identification of Martyn Blackburn, the citations sufficiently and accurately support it. There are no contradictions or irrelevant sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 59-year-old marine scientist based in New Kate,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly identifies Martyn Blackburn as a marine scientist based in New Kate, GN. Source [3] states that he has recently marked his 59th birthday, confirming his age, and also reinforces his connection to New Kate\u2019s marine science community. Together, these citations directly support all components of the fact: his profession (marine scientist), age (59 years old), and location (based in New Kate).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Blackburn works at Birch and Sons,",
+      "is_accurately_cited": true,
+      "reasoning": "Each cited source explicitly states that Martyn Blackburn works at or is associated with Birch and Sons. Source [1] identifies him as a marine scientist at Birch and Sons. Source [3] mentions his work balancing profit goals with ocean sustainability at Birch and Sons. Source [4] refers to him as being 'from Birch and Sons.' Source [5] again calls him a marine scientist at Birch and Sons. Source [6] confirms he is currently working with Birch and Sons. All sources consistently support the claim that Blackburn works at Birch and Sons, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "where he specializes in integrating sustainable business solutions with marine ecosystem management and transition initiatives.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Martyn Blackburn specializes in integrating sustainable business solutions with marine ecosystem management, directly supporting the first part of the fact. Source [2] mentions that he has led transition initiatives aimed at reducing environmental impact, which supports the 'transition initiatives' portion. Sources [5] and [6] reinforce his focus on combining business and environmental goals and promoting sustainable transitions, aligning with the overall claim. Together, these sources consistently and sufficiently support the stated specialization.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "He holds a degree in Interior from Miles Inc University and utilizes his design-thinking background to optimize marine research facilities and spatial layouts in laboratories.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Martyn Blackburn studied at Miles Inc University and that his education there provided him with a design-thinking perspective, which he applies to optimize marine research facilities. Source [6] further supports this by noting his background in interior studies from Miles Inc University and his application of spatial optimization in laboratory settings. Together, these sources confirm both his educational background and his use of design-thinking in optimizing marine research and laboratory spaces.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Blackburn has led numerous cross-departmental projects at the New Kate branch of Birch and Sons,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Martyn Blackburn has led several cross-departmental projects at the Birch and Sons New Kate branch. This directly supports the claim that he has led numerous cross-departmental projects at that branch. The wording 'several' aligns closely with 'numerous' in meaning, and the branch name matches exactly. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "focusing on reducing the environmental impact of marine studies and implementing data-driven strategies for ocean health.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Martyn Blackburn has led initiatives aimed at reducing the environmental impact of marine studies and that his latest project focuses on data-driven strategies for ocean health. These statements directly support both components of the fact: the environmental impact reduction focus and the implementation of data-driven strategies for ocean health. There are no contradictions or missing elements relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "He is a certified diver,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that 'Martyn is also a certified diver,' which directly supports the fact being verified. The statement is clear, specific, and unambiguous, leaving no need for inference. There are no contradictions or missing elements relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "conducting on-site marine analyses,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Martyn Blackburn is a certified diver who often conducts site analyses first-hand offshore. This directly supports the claim that he conducts on-site marine analyses, as 'site analyses first-hand offshore' clearly refers to in-person, marine-related analytical work. The citation sufficiently and accurately supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "and has consulting experience with coastal restoration firms.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Martyn Blackburn's passion for practical solutions stems from his consulting experience with coastal restoration firms. This directly supports the fact that he has consulting experience with such firms. The citation is both specific and sufficient to verify the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "Blackburn volunteers with the local conservation council,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Martyn Blackburn volunteers with the local conservation council. This directly supports the fact without requiring inference. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "mentors young engineers in New Kate",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Martyn Blackburn enjoys mentoring young engineers in New Kate. This directly supports the fact without requiring inference. All elements of the fact\u2014the activity (mentoring), the group (young engineers), and the location (New Kate)\u2014are clearly mentioned in the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_022",
+      "fact": "and is a founding member of the Annual GN Marine Expo Steering Committee.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] explicitly states that Martyn Blackburn is a founding member of the Annual GN Marine Expo Steering Committee. This directly supports the fact without requiring inference or additional context. There are no contradictions or missing elements between the fact and the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

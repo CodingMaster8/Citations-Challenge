@@ -1,0 +1,249 @@
+{
+  "entity_id": "tere_blanco_silva",
+  "entity_name": "Tere Blanco Silva",
+  "evaluation_date": "2025-11-04T01:06:42.305879",
+  "total_facts": 21,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Tere Blanco Silva,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on May 28,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1982,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "currently resides in Burgos,",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/tere-blanco-silva-83718225",
+        "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Spain,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "with an address at Acceso de Patricio Mayo 94 Apt.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "81,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Badajoz,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "26585.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "She is 43 years old and can be reached at +34 842 593 766 or aznaraurelia@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Tere is employed as an Empleado de servicios de transporte at Maxi Leal Carrión S.Com.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/tere-blanco-silva-83718225",
+        "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": ",",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "where she has worked for four years,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://maxilealcarion.com/blog/meet-tere-blanco"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "bringing over a decade of experience in the transportation sector.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://maxilealcarion.com/blog/meet-tere-blanco"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "She holds a BS in Dinamitero from Hermanos Velasco S.L. University.",
+      "validated_sources": [
+        1,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/tere-blanco-silva-83718225",
+        "https://burgosactual.com/economia/2024/05/17/empleados-transporte-blanco-silva",
+        "https://puntoradio.es/podcast/carreteras-extras-seguras-tere-blanco-silva"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "At Maxi Leal Carrión S.Com.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/tere-blanco-silva-83718225",
+        "https://maxilealcarion.com/blog/meet-tere-blanco",
+        "https://burgosactual.com/economia/2024/05/17/empleados-transporte-blanco-silva",
+        "https://puntoradio.es/podcast/carreteras-extras-seguras-tere-blanco-silva",
+        "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": ",",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Tere has led projects to improve managed transportation operations,",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://burgosactual.com/economia/2024/05/17/empleados-transporte-blanco-silva",
+        "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "including implementing technological upgrades in routing software and spearheading a cross-company syndicate initiative to streamline logistics in Castilla y León.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://burgosactual.com/economia/2024/05/17/empleados-transporte-blanco-silva",
+        "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Her technical expertise includes previous experience with heavy machinery and a strong understanding of risk management in transport operations.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://burgosactual.com/economia/2024/05/17/empleados-transporte-blanco-silva",
+        "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "Tere regularly participates in syndicate approaches to logistics and volunteers with a community cycling initiative in her region.",
+      "validated_sources": [
+        2,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://maxilealcarion.com/blog/meet-tere-blanco",
+        "https://burgosactual.com/economia/2024/05/17/empleados-transporte-blanco-silva",
+        "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/tere-blanco-silva-83718225",
+      "citation_number": 1,
+      "text": "Tere Blanco Silva is an experienced professional currently serving as an Empleado de servicios de transporte at Maxi Leal Carrión S.Com. Based in Burgos, Tere leverages a strong academic background from Hermanos Velasco S.L. University, where a BS in Dinamitero was obtained. Tere is particularly interested in syndicate approaches and creative solutions for managed logistics. Known for a proactive attitude, colleagues often commend Tere’s ability to disintermediate complex operational processes."
+    },
+    "2": {
+      "url": "https://maxilealcarion.com/blog/meet-tere-blanco",
+      "citation_number": 2,
+      "text": "In our ongoing 'Team Spotlight' series, we’re thrilled to introduce Tere Blanco Silva, who joined Maxi Leal Carrión S.Com. four years ago. Bringing over a decade of transportation sector experience to our Burgos operations, Tere is passionate about managed logistics and fostering industry innovation. Outside of work, Tere enjoys participating in local syndicate initiatives and recently helped coordinate a charity transport event. Tere’s unique background in Dinamitero studies gives valuable insights into safe handling and efficiency for our specialized routes."
+    },
+    "3": {
+      "url": "https://burgosactual.com/economia/2024/05/17/empleados-transporte-blanco-silva",
+      "citation_number": 3,
+      "text": "Tere Blanco Silva, 43, has become a familiar figure within Burgos’s transport industry for her pragmatic approach at Maxi Leal Carrión S.Com. With a robust education in Dinamitero from Hermanos Velasco S.L. University, Tere demonstrates a keen understanding of risk management on the road. Colleagues highlight her enthusiasm for disintermediation and her knack for implementing managed service protocols. Recently, Tere spearheaded a cross-company syndicate project to streamline shared logistics throughout Castilla y León."
+    },
+    "4": {
+      "url": "https://puntoradio.es/podcast/carreteras-extras-seguras-tere-blanco-silva",
+      "citation_number": 4,
+      "text": "HOST: 'Tere Blanco Silva, we’re glad to have you. Tell us, what helps you stay effective in such a highly managed environment at Maxi Leal Carrión S.Com.?' TERE: 'Well, it’s important to keep communication open with both drivers and clients. My background in Dinamitero from Hermanos Velasco S.L. University taught me a lot about balancing risk and efficiency. I also try to syndicate resources whenever possible, especially when coordinating with local partners.' Tere is known among peers not just for professionalism but also for an interest in mentoring newcomers to the sector."
+    },
+    "5": {
+      "url": "https://trasportistashoy.es/articulos/blanco-silva-transforma-servicios-logistica-burgos",
+      "citation_number": 5,
+      "text": "Since joining Maxi Leal Carrión S.Com. as an Empleado de servicios de transporte, Tere Blanco Silva has championed improvements in managed transportation operations. Based out of Burgos, Tere combines technical expertise—stemming from prior work with heavy machinery—with ongoing efforts to disintermediate outdated processes. Her interest in collaborative projects has led to recent technological upgrades in the company’s routing software. Tere also volunteers regularly with a community cycling initiative in the region."
+    }
+  }
+}

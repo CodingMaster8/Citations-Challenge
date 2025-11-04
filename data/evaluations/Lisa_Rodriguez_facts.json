@@ -1,0 +1,260 @@
+{
+  "entity_id": "lisa_rodriguez",
+  "entity_name": "Lisa Rodriguez",
+  "evaluation_date": "2025-11-04T01:06:14.205889",
+  "total_facts": 20,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Lisa Rodriguez,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lisa-rodriguez-onealplc",
+        "https://blog.onealplc.com/meet-our-team-lisa-rodriguez",
+        "https://www.marcburynewsdaily.com/business/lisa-rodriguez-oneal-print-leader-profile",
+        "https://www.efficiencypodcast.com/episodes/191-lisa-rodriguez-streamlining-in-print",
+        "https://marcburyalchamber.org/articles/lisa-rodriguez-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on January 27,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1984,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a print production planner at Oneal PLC in Marcbury,",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lisa-rodriguez-onealplc",
+        "https://www.efficiencypodcast.com/episodes/191-lisa-rodriguez-streamlining-in-print"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Alabama.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She holds a Bachelor of Science in Media from Hogan PLC University and resides in Marcbury,",
+      "validated_sources": [
+        1,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lisa-rodriguez-onealplc",
+        "https://www.efficiencypodcast.com/episodes/191-lisa-rodriguez-streamlining-in-print",
+        "https://hoganuniversityalumni.com/success-stories/lisa-rodriguez"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "AL.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "With over 15 years of experience,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lisa-rodriguez-onealplc"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Rodriguez coordinates production schedules and leads initiatives to optimize print production efficiency and quality,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lisa-rodriguez-onealplc"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "including streamlining workflows and reducing waste by 20%.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lisa-rodriguez-onealplc"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "She has spearheaded a transition to eco-friendly materials and regularly sets quarterly workflow improvement goals for her team.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.marcburynewsdaily.com/business/lisa-rodriguez-oneal-print-leader-profile",
+        "https://www.efficiencypodcast.com/episodes/191-lisa-rodriguez-streamlining-in-print"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Rodriguez is currently pursuing a Six Sigma Green Belt certification and has served as a panelist for the Chamber’s Quality in Print seminar series.",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.marcburynewsdaily.com/business/lisa-rodriguez-oneal-print-leader-profile",
+        "https://marcburyalchamber.org/articles/lisa-rodriguez-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She mentors junior staff in operations management and teaches weekend photography workshops at the local community center.",
+      "validated_sources": [
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.printerstodaymag.com/interviews/lisa-rodriguez-on-evolving-production",
+        "https://marcburyalchamber.org/articles/lisa-rodriguez-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Additionally,",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://blog.onealplc.com/meet-our-team-lisa-rodriguez",
+        "https://www.marcburynewsdaily.com/business/lisa-rodriguez-oneal-print-leader-profile",
+        "https://www.printerstodaymag.com/interviews/lisa-rodriguez-on-evolving-production",
+        "https://www.efficiencypodcast.com/episodes/191-lisa-rodriguez-streamlining-in-print",
+        "https://marcburyalchamber.org/articles/lisa-rodriguez-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Rodriguez volunteers with a local literacy program and gives guest lectures at Hogan PLC University.",
+      "validated_sources": [
+        1,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lisa-rodriguez-onealplc",
+        "https://hoganuniversityalumni.com/success-stories/lisa-rodriguez"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "She can be contacted at PSC 7719,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Box 5269,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "APO AE 37428,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "by phone at (724)895-3683x19548,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "or via email at awilson@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/lisa-rodriguez-onealplc",
+      "citation_number": 1,
+      "text": "Lisa Rodriguez is a skilled print production planner at Oneal PLC, where she coordinates production schedules to maximize efficiency and ensure top-quality results. A graduate of Hogan PLC University with a BS in Media, Lisa brings over 15 years of experience and a strong commitment to evolving print technology. She is passionate about streamlining workflows and has recently led an initiative to reduce waste by 20%. Outside of work, Lisa volunteers with a local literacy program in Marcbury, AL."
+    },
+    "2": {
+      "url": "https://blog.onealplc.com/meet-our-team-lisa-rodriguez",
+      "citation_number": 2,
+      "text": "Meet Lisa Rodriguez, one of the driving forces behind our print production planning team at Oneal PLC. Lisa's focus on quality has elevated our print standards, and her expertise in workflow optimization sets her apart in the industry. Holding a degree from Hogan PLC University, she's an advocate for continuous improvement, regularly proposing new methods for streamlining our processes. Lisa is also an avid runner and recently completed her fourth half-marathon."
+    },
+    "3": {
+      "url": "https://www.marcburynewsdaily.com/business/lisa-rodriguez-oneal-print-leader-profile",
+      "citation_number": 3,
+      "text": "As Marcbury's print industry continues to innovate, Lisa Rodriguez stands out as a leader fostering change at Oneal PLC. With over a decade of print production planning under her belt, she blends a quality-focused mindset with adaptive strategies, having spearheaded a recent transition to eco-friendly materials. Rodriguez, a proud Hogan PLC University alumna, is currently studying for a Six Sigma Green Belt certification. Her ability to anticipate industry trends has been recognized by statewide business groups."
+    },
+    "4": {
+      "url": "https://www.printerstodaymag.com/interviews/lisa-rodriguez-on-evolving-production",
+      "citation_number": 4,
+      "text": "In a recent interview, Lisa Rodriguez of Oneal PLC shared insights on evolving the print production process. 'It's about more than just meeting deadlines—it's about creating value for our clients while finding ways to streamline and improve everything we do,' she explained. Lisa, a Marcbury resident, credits her media studies background for her holistic approach to challenges on the production floor. Lisa also takes time to mentor junior staff interested in operational management."
+    },
+    "5": {
+      "url": "https://www.efficiencypodcast.com/episodes/191-lisa-rodriguez-streamlining-in-print",
+      "citation_number": 5,
+      "text": "HOST: Today’s guest is Lisa Rodriguez, Print Production Planner at Oneal PLC in Marcbury, Alabama. Lisa, with a background in media from Hogan PLC University, is known for challenging her team to evolve their processes. LISA: 'Every quarter, I set a goal to streamline at least one workflow, even if it’s just small tweaks. I believe incremental improvements build up to big quality gains.' Lisa loves traveling to print expos and always brings back new ideas for her team."
+    },
+    "6": {
+      "url": "https://marcburyalchamber.org/articles/lisa-rodriguez-feature",
+      "citation_number": 6,
+      "text": "Lisa Rodriguez, 41, is making waves in the Marcbury manufacturing scene through her role at Oneal PLC. With a strategic eye for evolving production models, Lisa has recently been on the panel for the Chamber’s Quality in Print seminar series. She’s a firm believer in the importance of adaptable planning and emphasizes staff training to keep pace with the latest industry developments. Outside the office, Lisa teaches weekend photography workshops at the local community center."
+    },
+    "7": {
+      "url": "https://hoganuniversityalumni.com/success-stories/lisa-rodriguez",
+      "citation_number": 7,
+      "text": "Our alumna Lisa Rodriguez has built her career around her passion for quality-focused print production. Now at Oneal PLC, she’s taken her Media degree from Hogan PLC University and applied it to pioneering more efficient processes on her team. Lisa regularly returns to Hogan for guest lectures, sharing her experience with students interested in creative industries. She’s also an advocate for women in manufacturing leadership roles."
+    }
+  }
+}

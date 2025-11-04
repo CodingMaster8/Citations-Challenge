@@ -1,0 +1,97 @@
+{
+  "entity_name": "Miss Rebecca O'Brien",
+  "evaluation_date": "2025-11-04T01:08:07.318727",
+  "total_facts": 10,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a transport planner based in Port Diane,",
+      "is_accurately_cited": true,
+      "reasoning": "Sources [1], [3], and [5] all explicitly identify Rebecca O'Brien as a transport planner associated with Knight, Walton and Jones and directly link her work to Port Diane, indicating she is based there. Source [6] mentions she works as a transport planner in southern TG but also leads workshops in Port Diane, which does not contradict the claim but provides less direct support. Overall, the majority of sources clearly support that she is a transport planner based in Port Diane.",
+      "missing_support": [],
+      "excess_citations": [
+        6
+      ]
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "O'Brien has spent the last decade at Knight,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources specify how long Rebecca O'Brien has been at Knight, Walton and Jones. They confirm her current employment there and describe her work and contributions, but there is no mention of a ten-year tenure or any timeframe that would substantiate 'the last decade.' Therefore, the claim about duration is unsupported by the provided citations.",
+      "missing_support": [
+        "Duration of employment (ten years)"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Walton and Jones,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 4, and 6) explicitly mention that Rebecca O'Brien works at or is associated with 'Knight, Walton and Jones.' This directly supports the fact referencing 'Walton and Jones.' There are no contradictions or missing elements, and each citation consistently identifies the same firm name.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "leading multiple infrastructure and public transit projects in the Port Diane area.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Rebecca O'Brien has led several infrastructure projects in the Port Diane area and that she is passionate about leveraging technology to optimize public transit systems. This directly supports the claim that she has led multiple infrastructure and public transit projects in that area. The source provides sufficient and specific evidence for both the 'infrastructure' and 'public transit' aspects of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She holds an engineering degree from Ahmed LLC University and has also completed short courses in behavioral economics.",
+      "is_accurately_cited": true,
+      "reasoning": "Sources [1], [3], and [4] all explicitly state that Rebecca O'Brien studied engineering at Ahmed LLC University, confirming the first part of the fact. Source [6] directly mentions that she has taken short courses in behavioral economics, supporting the second part. Together, these citations fully substantiate the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Her work includes developing data-driven transport simulations,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Rebecca O'Brien led an initiative on data-driven transport simulations, which directly supports the claim that her work includes developing such simulations. Source [5] reinforces her involvement in data-driven transport planning through mention of a route optimization program leveraging data analytics, which aligns with the concept of data-driven transport simulations. Both sources are consistent and complementary, providing sufficient and accurate support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "implementing a new route optimization program leveraging extended data analytics,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Miss Rebecca O'Brien recently unveiled a new route optimization program that leverages extended data analytics. This directly supports the claim that she is implementing such a program. The wording in the source aligns closely with the fact, and no elements of the fact are missing or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "and establishing community partnerships for urban mobility projects.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions that Rebecca O'Brien is 'extending partnerships with community groups' as part of her work on new transport projects. This directly supports the claim that she is involved in establishing community partnerships for urban mobility projects. The context of her role as a transport planner and her focus on sustainable transport solutions further aligns with the 'urban mobility projects' aspect of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "O'Brien has presented at regional conferences on sustainable transportation and conducts annual workshops for local planners.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that O'Brien has presented at several regional conferences on sustainable transportation, directly supporting the first part of the fact. Source [6] confirms that she leads an annual workshop for local planners in Port Diane, which supports the second part. Both elements of the fact are clearly and directly supported by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "She is also known for her contributions to modeling techniques and for mentoring junior engineers at her firm.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly mentions Rebecca O'Brien's 'love of extending our modeling capabilities' and her initiative on 'data-driven transport simulations,' which directly supports her contributions to modeling techniques. Source [5] clearly states that she is 'known for her mentorship of junior engineers,' confirming the mentoring aspect. Source [6] further reinforces her modeling expertise by describing her 'innovative use of whiteboard strategies in complex systems modeling.' Together, these sources provide consistent and sufficient evidence for both parts of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

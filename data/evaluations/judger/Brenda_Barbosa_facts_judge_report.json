@@ -1,0 +1,128 @@
+{
+  "entity_name": "Brenda Barbosa",
+  "evaluation_date": "2025-11-04T01:10:50.732265",
+  "total_facts": 15,
+  "accurately_cited": 15,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a web designer based in Mato Grosso (MT).",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Brenda Barbosa as a web designer and indicate that she is based in Mato Grosso (MT). Source [2] explicitly calls her a 'web designer here at Barros - ME in Mato Grosso.' Source [3] confirms she is 'now based in MT' and works as a web designer. Source [4] identifies her as a 'web designer at Barros - ME' and references her work in MT. Source [5] states she is 'based in MT' and a 'web designer.' Source [7] also notes she is a 'web designer at Barros - ME' and a member of a guild 'based out of MT.' Together, these sources directly and sufficiently support both elements of the fact: her occupation (web designer) and her location (Mato Grosso/MT).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "She currently serves as the lead web designer at Barros - ME,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Brenda Barbosa is a passionate web designer currently working at Barros - ME and that she leads innovative website projects. This directly supports the claim that she currently serves as the lead web designer at Barros - ME. The phrasing 'leads innovative website projects' aligns with the role of a lead web designer, and the source confirms both her current employment and leadership role in web design at that company.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where she manages innovative website projects with an emphasis on user experience and accessibility.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] states that Brenda Barbosa leads innovative website projects with a focus on user experience, directly supporting the 'innovative website projects' and 'user experience' parts of the fact. Source [5] adds that she specializes in crafting accessible websites, supporting the 'accessibility' component. Together, these sources sufficiently and accurately support the full claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Brenda holds a Bachelor of Science in Patinador from Dias University",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] explicitly states that Brenda Barbosa graduated with a BS in Patinador from Dias University. This directly supports the claim that she holds a Bachelor of Science in that field from that institution. All elements of the fact\u2014the degree type (Bachelor of Science), the field (Patinador), and the university (Dias University)\u2014are clearly confirmed by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "graduating in 1994.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] explicitly identifies Brenda Barbosa as 'Alumna Brenda Barbosa (Class of 1994)', which directly supports the claim that she graduated in 1994. There is no contradiction or ambiguity in the source regarding the graduation year.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "With over a decade of experience,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Brenda Barbosa has 'over a decade of experience,' which directly supports the fact being verified. The claim is fully and clearly supported by the source without need for inference.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "she has played a key role in attracting new clients to Barros - ME by implementing modern frameworks and accessible design strategies.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Barros - ME's web presence improvements are largely thanks to web designer Brenda Barbosa, who specializes in accessible websites using the latest frameworks. It also notes that her innovative approach has helped attract several new clients. These details directly support all parts of the fact: her key role, the use of modern frameworks and accessible design, and the resulting attraction of new clients.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She is actively involved in the region's digital design community,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] describes Brenda Barbosa co-founding a local coding club and focusing on community impact through digital design, which demonstrates active engagement in the regional digital design community. Source [7] further supports this by noting her membership in the Web Designers Guild based in MT, participation in regional conferences, and collaboration with other designers on local nonprofit projects. Together, these sources provide clear and sufficient evidence that she is actively involved in the region\u2019s digital design community.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "including mentoring students,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Brenda Barbosa volunteers as a mentor for students breaking into digital design. This directly supports the claim that her activities include mentoring students. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "co-founding a local coding club",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Brenda Barbosa co-founded a local coding club, describing her motivation and context for doing so. This directly supports the fact without requiring inference. There are no contradictions or missing elements related to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "and conducting responsive design workshops for her alma mater\u2019s alumni network.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Brenda Barbosa remains active in her university\u2019s alumni network and offers workshops about responsive design. This directly supports the claim that she conducts responsive design workshops for her alma mater\u2019s alumni network. All elements of the fact are covered by the citation, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Brenda is also a member of the Web Designers Guild in MT and regularly presents at regional conferences on leveraging technology for small business growth.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Brenda Barbosa is a respected member of the Web Designers Guild based out of MT, which supports the membership claim. It also notes that she often participates in regional conferences, sharing insights on leveraging emerging technologies within small businesses, which aligns closely with the claim that she regularly presents at regional conferences on leveraging technology for small business growth. The phrasing and content of the source directly support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Her collaborative work extends to pro bono projects for local nonprofits.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Brenda Barbosa enjoys collaborating with fellow designers on pro bono projects that support local nonprofits. This directly supports the claim that her collaborative work extends to pro bono projects for local nonprofits. The source aligns with both the 'collaborative work' and 'pro bono projects for local nonprofits' elements of the fact, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Outside of her professional activities,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources include information about Brenda Barbosa\u2019s activities beyond her professional work. Source [1] explicitly states that she volunteers as a mentor for students outside of her professional work. Source [3] mentions her co-founding a local coding club, which is an extracurricular or community activity. Source [7] notes her collaboration on pro bono projects supporting local nonprofits, which also falls outside her professional duties. Together, these citations sufficiently and accurately support the claim that she engages in activities outside her professional work.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "she pursues hiking on regional trails.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Brenda Barbosa enjoys hiking regional trails outside of work. This directly supports the claim that she pursues hiking on regional trails. The source clearly attributes this activity to her and provides context linking it to her personal interests, leaving no part of the fact unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

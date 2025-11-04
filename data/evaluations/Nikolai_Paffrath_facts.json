@@ -1,0 +1,254 @@
+{
+  "entity_id": "nikolai_paffrath",
+  "entity_name": "Nikolai Paffrath",
+  "evaluation_date": "2025-11-04T01:06:37.327473",
+  "total_facts": 21,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Nikolai Paffrath,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/",
+        "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/",
+        "https://blog.oestrovsky.de/2024/03/meet-our-fleischer-nikolai-paffrath/",
+        "https://foodinnovatepodcast.org/episodes/episode47-nikolai-paffrath-oestrovsky/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 27,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1990,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "resides in Erding,",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/",
+        "https://blog.oestrovsky.de/2024/03/meet-our-fleischer-nikolai-paffrath/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Germany,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "with an address at Ute-Pieper-Ring 6/3,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "17779 Lübz.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "He serves as a Fleischer and heads operations at Oestrovsky butchery in Erding,",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/",
+        "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "where he has worked for the past five years.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Paffrath holds a Bachelor of Science in Altenpfleger from Pohl AG University,",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/",
+        "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/",
+        "https://foodinnovatepodcast.org/episodes/episode47-nikolai-paffrath-oestrovsky/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "a background which informs his detail-oriented approach to meat processing.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/",
+        "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/",
+        "https://blog.oestrovsky.de/2024/03/meet-our-fleischer-nikolai-paffrath/",
+        "https://foodinnovatepodcast.org/episodes/episode47-nikolai-paffrath-oestrovsky/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "At Oestrovsky,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/",
+        "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/",
+        "https://blog.oestrovsky.de/2024/03/meet-our-fleischer-nikolai-paffrath/",
+        "https://foodinnovatepodcast.org/episodes/episode47-nikolai-paffrath-oestrovsky/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "he has implemented updated curing and processing techniques and engages with suppliers,",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/",
+        "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "customers,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and local farmers to improve sustainability in food production.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://foodinnovatepodcast.org/episodes/episode47-nikolai-paffrath-oestrovsky/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "His role also includes participation in collaborative projects such as a recent exchange program with Austrian meat producers.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://foodinnovatepodcast.org/episodes/episode47-nikolai-paffrath-oestrovsky/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Paffrath frequently attends and volunteers at local food fairs to maintain connections with community trends.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://blog.oestrovsky.de/2024/03/meet-our-fleischer-nikolai-paffrath/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "He is interested in connecting with professionals in food science,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nikolai-paffrath-68943b11/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "supply chain,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "and retail to further collaborative opportunities for sustainable change.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "Nikolai Paffrath can be contacted at seidelcalogero@example.org or 03136960421.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/nikolai-paffrath-68943b11/",
+      "citation_number": 1,
+      "text": "As a dedicated Fleischer at Oestrovsky in Erding, I’ve spent the past five years honing my craft and exploring innovative techniques to improve meat quality and sustainability. During my studies at Pohl AG University where I earned a BS in Altenpfleger, I learned the value of precision and care—skills I now bring daily to my role in food production. My professional journey has been shaped by a passion to revolutionize traditional processes through a multi-lateral approach, engaging with suppliers, customers, and team members alike. Open to connecting with professionals in food science, supply chain, and retail to further target collaborative opportunities for sustainable change."
+    },
+    "2": {
+      "url": "https://newsfeed.bavaria.de/erding-local-butchers-modernization-drive/",
+      "citation_number": 2,
+      "text": "Nikolai Paffrath, who heads operations at the well-known Oestrovsky butchery in Erding, has become a local advocate for sustainable sourcing. Drawing from his education in patient care at Pohl AG University, Paffrath applies a unique empathy-driven perspective to his work, prioritizing both product quality and community health. In a notable shift, the butchery has updated several of its curing and processing techniques in the past year, thanks largely to his efforts. Friends say Paffrath has a keen interest in blending time-honored traditions with cutting-edge technology."
+    },
+    "3": {
+      "url": "https://blog.oestrovsky.de/2024/03/meet-our-fleischer-nikolai-paffrath/",
+      "citation_number": 3,
+      "text": "Meet Nikolai Paffrath, a key member of our dedicated Oestrovsky team here in Erding. With a background in Altenpflege studies, Nikolai brings a detail-oriented mindset and compassion to every stage of the butchering process. He is always targeting ways to improve customer service and regularly volunteers at local food fairs to stay connected with community trends. Outside of work, Nikolai enjoys hiking in the Bavarian Alps and experimenting with traditional recipes at home."
+    },
+    "4": {
+      "url": "https://foodinnovatepodcast.org/episodes/episode47-nikolai-paffrath-oestrovsky/",
+      "citation_number": 4,
+      "text": "\"When I joined Oestrovsky, my goal was to help the company revolutionize not just the products, but also our process of engaging with customers and local farmers,\" Nikolai Paffrath shared during Episode 47. As someone who trained at Pohl AG University and later specialized in meat processing, Nikolai believes that a multi-lateral perspective is key to driving positive change in the food industry. During the interview, he also revealed his passion for collaborative cross-border projects, mentioning a recent exchange program with Austrian producers. Host Maria Keller described Nikolai as 'forward-looking and refreshingly open-minded.'"
+    }
+  }
+}

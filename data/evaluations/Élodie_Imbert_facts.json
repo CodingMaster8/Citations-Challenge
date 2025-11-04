@@ -1,0 +1,194 @@
+{
+  "entity_id": "élodie_imbert",
+  "entity_name": "Élodie Imbert",
+  "evaluation_date": "2025-11-04T01:19:20.068268",
+  "total_facts": 14,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Élodie Imbert,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on April 2,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1999,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 26-year-old sellier based in MT.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.lemtjournal.com/artisan-culture/2024/03/15/elodie-imbert-saddles-modern-mt/",
+        "https://www.lehavreindustriel.fr/2024/04/interview-elodie-imbert-atelier-olivier/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "She currently works at Olivier SA,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elodie-imbert-oliviersa/",
+        "https://www.oliviersa.com/blog/elodie-imbert-profile/",
+        "https://www.lemtjournal.com/artisan-culture/2024/03/15/elodie-imbert-saddles-modern-mt/",
+        "https://equinetalks.fm/episode122/",
+        "https://www.lehavreindustriel.fr/2024/04/interview-elodie-imbert-atelier-olivier/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where she specializes in the crafting and restoration of fine leather goods,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elodie-imbert-oliviersa/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "including custom saddlery and bespoke tack designs.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.oliviersa.com/blog/elodie-imbert-profile/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Imbert joined Olivier SA two years ago after studying culinary arts at Lamy Bouvet S.A. University.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.oliviersa.com/blog/elodie-imbert-profile/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She has incorporated techniques from her culinary background to optimize atelier workflows and technical processes.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elodie-imbert-oliviersa/",
+        "https://www.lemtjournal.com/artisan-culture/2024/03/15/elodie-imbert-saddles-modern-mt/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Imbert is a certified competitive rider,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://equinetalks.fm/episode122/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "which informs her work designing leather goods tailored to client needs.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://equinetalks.fm/episode122/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "She recently completed a course in sustainable materials and integrates recycled materials into her collections.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elodie-imbert-oliviersa/",
+        "https://www.lemtjournal.com/artisan-culture/2024/03/15/elodie-imbert-saddles-modern-mt/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Imbert is involved in the 'Unleash' makers’ collective and regularly leads workshops for colleagues.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elodie-imbert-oliviersa/",
+        "https://www.oliviersa.com/blog/elodie-imbert-profile/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She has been nominated for the regional Young Talent award and frequently participates in local artisan fairs.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.lehavreindustriel.fr/2024/04/interview-elodie-imbert-atelier-olivier/"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/elodie-imbert-oliviersa/",
+      "citation_number": 1,
+      "text": "At Olivier SA, Élodie Imbert showcases her skills as a dedicated sellier, specializing in the crafting and restoration of fine leather goods. With a background in culinary arts from Lamy Bouvet S.A. University, she brings a unique attention to detail and a keen understanding of technical processes to her current role. Élodie is passionate about optimizing workflow on the atelier floor and regularly leads short workshops for her colleagues. She recently completed a course in sustainable materials, reflecting her commitment to innovation in traditional craft."
+    },
+    "2": {
+      "url": "https://www.oliviersa.com/blog/elodie-imbert-profile/",
+      "citation_number": 2,
+      "text": "This month, we're spotlighting Élodie Imbert, one of our skilled artisans whose work with custom saddlery has garnered special praise from clients. After joining Olivier SA two years ago, Élodie has brought a creative spark influenced by her studies at Lamy Bouvet S.A. University. Outside of work, she’s actively involved in the 'Unleash' makers’ collective and has a knack for finding new ways to enhance our product line. Her favorite recent project involved collaborating with a local equestrian center on bespoke tack designs."
+    },
+    "3": {
+      "url": "https://www.lemtjournal.com/artisan-culture/2024/03/15/elodie-imbert-saddles-modern-mt/",
+      "citation_number": 3,
+      "text": "Élodie Imbert, a sellier based in MT, is quickly gaining recognition in artisan circles for her precision and modern sensibility. Trained as a culinary chef, Imbert made a career pivot that surprised friends and family, yet her sharp eye for aesthetics now defines her work at Olivier SA. She credits her early experience in restaurant kitchens for teaching her the value of optimizing small team operations. Imbert’s latest collection integrates recycled materials, a practice she hopes will become more common across the industry."
+    },
+    "4": {
+      "url": "https://equinetalks.fm/episode122/",
+      "citation_number": 4,
+      "text": "\"When I start a new commission, I focus on how to bring l'avantage—meaning the upper hand—to the rider,\" says Élodie Imbert during our Equine Talks podcast. Now in her third year as a sellier with Olivier SA, Élodie credits her innovative approach to her time studying at Lamy Bouvet S.A. University. She's also a certified competitive rider herself, which gives her unique insight into the needs of clients. 'Every design challenge is a chance to optimize and learn,' she reflects."
+    },
+    "5": {
+      "url": "https://www.lehavreindustriel.fr/2024/04/interview-elodie-imbert-atelier-olivier/",
+      "citation_number": 5,
+      "text": "In a recent interview, Élodie Imbert shared her journey from studying gastronomy to mastering leatherwork at Olivier SA in MT. At just 26, Imbert has made a name for herself by championing modern production techniques without losing sight of tradition. She regularly participates in local artisan fairs and has just been nominated for the regional Young Talent award. Her dedication to both craft and innovation helps position Olivier SA at the forefront of the industry."
+    }
+  }
+}

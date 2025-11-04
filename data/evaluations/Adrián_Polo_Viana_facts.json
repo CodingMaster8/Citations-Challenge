@@ -1,0 +1,227 @@
+{
+  "entity_id": "adrián_polo_viana",
+  "entity_name": "Adrián Polo Viana",
+  "evaluation_date": "2025-11-04T01:19:06.736518",
+  "total_facts": 17,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Adrián Polo Viana,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on April 23,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1968,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 57-year-old museum curator currently based in OM.",
+      "validated_sources": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/adrian-polo-viana-8a97015a",
+        "https://culturayarteom.com/noticias/adrian-polo-viana-pionero-curaduria",
+        "https://omdailynews.om/culture/innovative-curation-mir-scp",
+        "https://arteyculturaom.com/perfil/adrian-polo-viana"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He serves as the principal curator at Mir y asociados S.C.P.,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.miryasociados.com/blog/curador-adrian-polo-viana-transforma-exposicion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where he has implemented multi-tiered systems to optimize visitor experience and improve access to collections.",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.miryasociados.com/blog/curador-adrian-polo-viana-transforma-exposicion",
+        "https://omcultural.fm/podcast/artistas-memoria-episodio-47-transcript"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Polo Viana holds a Bachelor of Science in Peletero from Servicios Pereira y asociados S.Coop.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/adrian-polo-viana-8a97015a"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "University.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He has been recognized for integrating new technologies into exhibition design and management,",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://centrohistoriaom.org/memorias/congreso2023-adrian-polo-viana"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "as well as for leading record-attendance exhibitions such as 'Raíces Modernas.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.miryasociados.com/blog/curador-adrian-polo-viana-transforma-exposicion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "' Throughout his career,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "he has been involved in mentoring emerging curators and consulting for both private and public collections.",
+      "validated_sources": [
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://omdailynews.om/culture/innovative-curation-mir-scp",
+        "https://arteyculturaom.com/perfil/adrian-polo-viana"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "His international experience includes a period of residence in Lisbon,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://culturayarteom.com/noticias/adrian-polo-viana-pionero-curaduria"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "contributing to his approach to community-driven and experimental projects.",
+      "validated_sources": [
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://omdailynews.om/culture/innovative-curation-mir-scp",
+        "https://arteyculturaom.com/perfil/adrian-polo-viana"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "In 2021,",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://centrohistoriaom.org/memorias/congreso2023-adrian-polo-viana"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "he received the Innovador Cultural OM award.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://centrohistoriaom.org/memorias/congreso2023-adrian-polo-viana"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Polo Viana regularly participates in local art symposiums and has presented his work at events such as the Congreso de Historia y Arte 2023.",
+      "validated_sources": [
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://arteyculturaom.com/perfil/adrian-polo-viana",
+        "https://centrohistoriaom.org/memorias/congreso2023-adrian-polo-viana"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/adrian-polo-viana-8a97015a",
+      "citation_number": 1,
+      "text": "Adrián Polo Viana is a seasoned museum curator at Mir y asociados S.C.P., currently based in OM. With a BS in Peletero from Servicios Pereira y asociados S.Coop. University, Adrián brings a unique sensibility to collection management and multi-layered exhibition design. He is recognized for his skill in cultivating partnerships with regional artists and prioritizing cutting-edge disintermediation strategies in museum outreach. Outside the museum, Adrián enjoys hiking and is an avid chess enthusiast."
+    },
+    "2": {
+      "url": "https://www.miryasociados.com/blog/curador-adrian-polo-viana-transforma-exposicion",
+      "citation_number": 2,
+      "text": "En nuestro blog destacamos el trabajo de Adrián Polo Viana, el curador principal de Mir y asociados S.C.P. Desde su llegada, Adrián ha impulsado la integración de sistemas multi-tiered para optimizar la experiencia del visitante y facilitar el acceso a las colecciones. Graduado de Servicios Pereira y asociados S.Coop. University, aporta una perspectiva renovadora con énfasis en la eliminación de intermediarios, permitiendo una interacción más directa entre el público y el arte. Recientemente lideró la exposición 'Raíces Modernas', que atrajo récord de asistencia."
+    },
+    "3": {
+      "url": "https://culturayarteom.com/noticias/adrian-polo-viana-pionero-curaduria",
+      "citation_number": 3,
+      "text": "Adrián Polo Viana, curador de museos en Mir y asociados S.C.P. en OM, ha sido pionero en adaptar nuevas tecnologías a la museografía local. Con formación en peletería, Polo Viana aboga por prácticas que desintermedian los procesos curatoriales, acercando las obras a públicos diversos. En declaraciones recientes, expresó su entusiasmo por cultivar colaboraciones con colectivos independientes. Cabe destacar que ha residido parte de su carrera en Lisboa, lo que ha enriquecido su visión cosmopolita."
+    },
+    "4": {
+      "url": "https://omcultural.fm/podcast/artistas-memoria-episodio-47-transcript",
+      "citation_number": 4,
+      "text": "\"Como dice Adrián Polo Viana, nuestra misión es abrir canales directos entre las piezas y los visitantes, sin barreras innecesarias\", compartió el anfitrión durante la charla. Polo Viana, actual curador de Mir y asociados S.C.P., enfatizó la importancia del enfoque multi-tiered como herramienta para democratizar el acceso al arte. Su experiencia en la gestión de archivos históricos fue otro punto clave de la conversación. Además, Adrián mencionó su afición por la botánica y cómo ha influido en su visión curatorial."
+    },
+    "6": {
+      "url": "https://omdailynews.om/culture/innovative-curation-mir-scp",
+      "citation_number": 6,
+      "text": "The recent overhaul of Mir y asociados S.C.P.’s permanent collection, under the guidance of curator Adrián Polo Viana, reflects his commitment to fostering multi-faceted collaborations within OM’s cultural sector. A graduate in Peletero studies, Polo Viana brings an artisanal perspective to his curatorial approach and is known for spearheading community-driven projects. Notably, at the age of 57, he is mentoring emerging curators to cultivate experimental practice. In addition to his institutional work, Adrián is a frequent contributor to local art symposiums."
+    },
+    "7": {
+      "url": "https://arteyculturaom.com/perfil/adrian-polo-viana",
+      "citation_number": 7,
+      "text": "Adrián Polo Viana se desempeña como curador en Mir y asociados S.C.P. en OM, integrando técnicas innovadoras que promueven la participación activa. Graduado en Peletería, ha sido consultor para colecciones privadas y públicas, combinando estrategias multi-tiered y compromiso comunitario. Adrián participa regularmente en programas de mentoría para jóvenes promesas del arte. Le apasionan el ciclismo urbano y la arqueología amateur, actividades que muchas veces inspiran sus proyectos expositivos."
+    },
+    "8": {
+      "url": "https://centrohistoriaom.org/memorias/congreso2023-adrian-polo-viana",
+      "citation_number": 8,
+      "text": "Durante el Congreso de Historia y Arte 2023, Adrián Polo Viana de Mir y asociados S.C.P. presentó una ponencia sobre la desintermediación en los museos contemporáneos. Proveniente de una formación en peletería, subrayó la relevancia de adaptarse a estructuras multi-tiered para responder a las demandas del público. Polo Viana también explicó cómo ha implementado herramientas digitales en la gestión de colecciones. Entre sus reconocimientos, destaca el premio Innovador Cultural OM 2021."
+    }
+  }
+}

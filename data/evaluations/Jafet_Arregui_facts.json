@@ -1,0 +1,236 @@
+{
+  "entity_id": "jafet_arregui",
+  "entity_name": "Jafet Arregui",
+  "evaluation_date": "2025-11-04T01:19:22.034557",
+  "total_facts": 19,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Jafet Arregui,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on October 29,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1983,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 42-year-old operator based in Murcia,",
+      "validated_sources": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jafetarregui",
+        "https://blog.fabregasycarnero.com/2024/03/employee-spotlight-jafet-arregui",
+        "https://www.aguatechmurcia.es/expert-voices/jafet-arregui-insights",
+        "https://www.waterandwasteworld.eu/articles/2024/06/murcia-operator-integrates-smart-tech"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "BT.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He resides at Camino Alexandra Torrecilla 50,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Asturias,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "35617,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "and can be contacted at +34 881 993 174 or jpavon@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Arregui works at Fábregas y Carnero S.L.N.E.,",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jafetarregui",
+        "https://www.murciatoday.es/news/jafet-arregui-boosts-sustainability-efforts-at-local-firm-2412",
+        "https://podcasts.spainindustrytalks.es/ep48-optimizing-resources-with-jafet-arregui",
+        "https://www.aguatechmurcia.es/expert-voices/jafet-arregui-insights",
+        "https://www.waterandwasteworld.eu/articles/2024/06/murcia-operator-integrates-smart-tech"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "where he specializes in incinerator operations and water treatment infrastructure.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jafetarregui",
+        "https://podcasts.spainindustrytalks.es/ep48-optimizing-resources-with-jafet-arregui"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "He holds a degree in economics from Soluciones Álamo y asociados S.A.U University and is fluent in both English and Spanish.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jafetarregui"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "His role includes developing and implementing innovative maintenance protocols,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.fabregasycarnero.com/2024/03/employee-spotlight-jafet-arregui"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "resulting in a 12% reduction in facility downtime over a recent quarter.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.fabregasycarnero.com/2024/03/employee-spotlight-jafet-arregui"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Arregui has also led projects involving the integration of smart sensors and real-time data dashboards,",
+      "validated_sources": [
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.aguatechmurcia.es/expert-voices/jafet-arregui-insights",
+        "https://www.waterandwasteworld.eu/articles/2024/06/murcia-operator-integrates-smart-tech"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "as well as proposals for advanced monitoring systems piloted across the site.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.murciatoday.es/news/jafet-arregui-boosts-sustainability-efforts-at-local-firm-2412"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "He regularly collaborates with engineers and management to enhance operational efficiency and shares insights on sustainability practices with colleagues.",
+      "validated_sources": [
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://blog.fabregasycarnero.com/2024/03/employee-spotlight-jafet-arregui",
+        "https://www.murciatoday.es/news/jafet-arregui-boosts-sustainability-efforts-at-local-firm-2412",
+        "https://www.aguatechmurcia.es/expert-voices/jafet-arregui-insights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Outside of work hours,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Arregui volunteers with a local water conservation group in Murcia.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://www.aguatechmurcia.es/expert-voices/jafet-arregui-insights"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/jafetarregui",
+      "citation_number": 1,
+      "text": "Jafet Arregui is a highly skilled operator specializing in waste incineration and water treatment infrastructure at Fábregas y Carnero S.L.N.E. Based in Murcia, BT, he combines his background in economics from Soluciones Álamo y asociados S.A.U University with hands-on technical expertise. Jafet is known for his versatile problem-solving approach and dedication to integrating innovative practices to boost operational efficiency. He is also fluent in English and Spanish, facilitating collaboration across diverse teams."
+    },
+    "2": {
+      "url": "https://blog.fabregasycarnero.com/2024/03/employee-spotlight-jafet-arregui",
+      "citation_number": 2,
+      "text": "This month’s Employee Spotlight features Jafet Arregui, who has played a pivotal role as an incinerator operator at our Murcia facilities. Jafet’s commitment to innovation has helped streamline maintenance protocols, reducing downtime by 12% over the past quarter. In addition to his operational duties, Jafet leads informal lunchtime seminars, sharing insights about integrating sustainability practices into daily tasks. Outside of work, he’s an avid cyclist and nature enthusiast."
+    },
+    "3": {
+      "url": "https://www.murciatoday.es/news/jafet-arregui-boosts-sustainability-efforts-at-local-firm-2412",
+      "citation_number": 3,
+      "text": "Murcia-based Fábregas y Carnero has ramped up its sustainability initiatives, thanks in part to operator Jafet Arregui's drive for continuous improvement. With a university education in economics, Arregui has brought analytical rigor to the site's water treatment operations. Colleagues describe him as a bridge between technical teams and management, fostering collaboration around efficient resource use. His recent proposal for advanced monitoring systems is being piloted across the facility."
+    },
+    "5": {
+      "url": "https://podcasts.spainindustrytalks.es/ep48-optimizing-resources-with-jafet-arregui",
+      "citation_number": 5,
+      "text": "Host: 'Today we're joined by Jafet Arregui from Fábregas y Carnero. Jafet, your role bridges incinerator operations and water treatment—how does your background influence your daily strategies?' Jafet: 'My academic background in economics helps me quantify impact and prioritize innovations with the best returns, both environmentally and financially. I’m passionate about integrating systems and fostering versatility, as every day brings new challenges.' His proactive mindset has led to multiple pilot projects on-site."
+    },
+    "6": {
+      "url": "https://www.aguatechmurcia.es/expert-voices/jafet-arregui-insights",
+      "citation_number": 6,
+      "text": "Jafet Arregui, currently an operator at Fábregas y Carnero S.L.N.E in Murcia, leverages his analytical skills to drive facility improvements. His thirst for knowledge keeps him up-to-date with water industry trends, earning him respect among newer staff. Jafet recently collaborated with engineers to integrate a real-time data dashboard, significantly enhancing response times during peak operations. During weekends, he volunteers with a local water conservation group."
+    },
+    "7": {
+      "url": "https://www.waterandwasteworld.eu/articles/2024/06/murcia-operator-integrates-smart-tech",
+      "citation_number": 7,
+      "text": "At 42 years old, Jafet Arregui stands out not only for his technical abilities at Murcia's Fábregas y Carnero S.L.N.E, but also for his keen interest in integrating smart technologies. With a degree in economics and over a decade in the sector, Arregui’s recent smart sensor installation project has been highlighted as a model for similar installations across Spain. His leadership style promotes open communication and practical innovation, and he's widely regarded as a mentor among junior staff."
+    }
+  }
+}

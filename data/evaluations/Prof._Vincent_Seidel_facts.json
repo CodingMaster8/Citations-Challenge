@@ -1,0 +1,254 @@
+{
+  "entity_id": "prof._vincent_seidel",
+  "entity_name": "Prof. Vincent Seidel",
+  "evaluation_date": "2025-11-04T01:19:06.870275",
+  "total_facts": 20,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Prof. Vincent Seidel,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on March 23,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1962,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 63-year-old Altenpfleger based in Ansbach,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/vincent-seidel-ansbach/",
+        "https://www.weltgesundheit.de/news/gesellschaft/innovative-pflege-seidel-interview/",
+        "https://www.pflegemagazin.de/artikel/vincent-seidel-besten-praktiken-im-altenpflege/",
+        "https://www.nordbayern.de/region/ansbach/portrat-vincent-seidel-pionier-der-altenpflege-1.11035780"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "ZM,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "residing at Weinholdallee 19/48,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "77946 Schwandorf.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "He works at Schönland Geißler AG in Ansbach,",
+      "validated_sources": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://blog.schoenland-geissler.de/employee-spotlight/prof-vincent-seidel/",
+        "https://www.pflegemagazin.de/artikel/vincent-seidel-besten-praktiken-im-altenpflege/",
+        "https://www.gesundheitundzukunft.de/podcasts/episode-42-digitalisierung-in-der-pflege",
+        "https://karriere.schoenland-geissler.de/testimonials/vincent-seidel",
+        "https://www.nordbayern.de/region/ansbach/portrat-vincent-seidel-pionier-der-altenpflege-1.11035780"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "where he has introduced digital record-keeping systems,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.weltgesundheit.de/news/gesellschaft/innovative-pflege-seidel-interview/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "implemented organizational improvements,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.nordbayern.de/region/ansbach/portrat-vincent-seidel-pionier-der-altenpflege-1.11035780"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "and structured group activities for residents.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.nordbayern.de/region/ansbach/portrat-vincent-seidel-pionier-der-altenpflege-1.11035780"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Seidel holds a BS in Augenoptiker from Koch Zobel AG University,",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/vincent-seidel-ansbach/",
+        "https://karriere.schoenland-geissler.de/testimonials/vincent-seidel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "which informs his approach to vision care in elder care settings.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.gesundheitundzukunft.de/podcasts/episode-42-digitalisierung-in-der-pflege"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "He trains new staff on process documentation and has started a cross-team think tank to standardize best practices in the organization.",
+      "validated_sources": [
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.gesundheitundzukunft.de/podcasts/episode-42-digitalisierung-in-der-pflege",
+        "https://karriere.schoenland-geissler.de/testimonials/vincent-seidel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Outside his primary role,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Seidel volunteers as a coordinator for local wellness events and supports community gardening initiatives for seniors.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/vincent-seidel-ansbach/",
+        "https://www.weltgesundheit.de/news/gesellschaft/innovative-pflege-seidel-interview/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "He also mentors students from a technical school and gives lectures at a local community college.",
+      "validated_sources": [
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.pflegemagazin.de/artikel/vincent-seidel-besten-praktiken-im-altenpflege/",
+        "https://karriere.schoenland-geissler.de/testimonials/vincent-seidel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "In his personal time,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "he participates in hiking in the Franconian forests and attends local arts events.",
+      "validated_sources": [
+        2,
+        7
+      ],
+      "source_urls": [
+        "https://blog.schoenland-geissler.de/employee-spotlight/prof-vincent-seidel/",
+        "https://www.nordbayern.de/region/ansbach/portrat-vincent-seidel-pionier-der-altenpflege-1.11035780"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Prof. Seidel can be contacted by phone at (07001) 87999 or via email at annegret73@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/vincent-seidel-ansbach/",
+      "citation_number": 1,
+      "text": "Prof. Vincent Seidel is a compassionate Altenpfleger at Schönland Geißler AG, recognized for his commitment to implementing innovative care practices. With a BS in Augenoptiker from Koch Zobel AG University, Vincent blends clinical knowledge with people-focused solutions. He is known for his ability to productize organizational processes in elder care. Outside of work, Vincent volunteers as a coordinator for local wellness events in Ansbach. His colleagues value his rigor and strategic mindset."
+    },
+    "2": {
+      "url": "https://blog.schoenland-geissler.de/employee-spotlight/prof-vincent-seidel/",
+      "citation_number": 2,
+      "text": "Today we’re highlighting Prof. Vincent Seidel from our Ansbach branch. With his background in Augenoptiker studies from Koch Zobel AG University, Vincent brings a methodical approach to elder care. Since joining Schönland Geißler AG, he’s introduced several process improvements, making daily routines more organized for both clients and fellow staff. When not at work, Prof. Seidel enjoys hiking in the Franconian forests. His attention to detail consistently raises the bar for patient care."
+    },
+    "3": {
+      "url": "https://www.weltgesundheit.de/news/gesellschaft/innovative-pflege-seidel-interview/",
+      "citation_number": 3,
+      "text": "Prof. Vincent Seidel, recently interviewed in Ansbach, discussed the need to implement technological solutions in nursing facilities. As an Altenpfleger with Schönland Geißler AG, he has championed new digital record-keeping systems, increasing efficiency. Prof. Seidel’s education in Augenoptik provides him with a unique perspective on visual health in older adults. When asked about future plans, Vincent emphasized developing mentorship programs for junior caregivers. He also supports community gardening initiatives for seniors."
+    },
+    "4": {
+      "url": "https://www.pflegemagazin.de/artikel/vincent-seidel-besten-praktiken-im-altenpflege/",
+      "citation_number": 4,
+      "text": "Vincent Seidel exemplifies organizational excellence at Schönland Geißler AG in Ansbach. His everyday work as an Altenpfleger involves not just direct patient assistance but also implementing quality assurance protocols. Trained at Koch Zobel AG University, Seidel is well-versed in both technical and human aspects of care. In his free time, he offers lectures at a local community college. Seidel’s colleagues describe him as a driving force behind more structured workflows."
+    },
+    "5": {
+      "url": "https://www.gesundheitundzukunft.de/podcasts/episode-42-digitalisierung-in-der-pflege",
+      "citation_number": 5,
+      "text": "Host: 'Today's guest is Prof. Vincent Seidel from Schönland Geißler AG in Ansbach. Vincent, as someone with a background in Augenoptik, how has that shaped your work in elder care?' Prof. Seidel: 'My studies helped me understand the importance of individualized approaches—especially in vision care for older adults. At Schönland Geißler, I focus on bringing organized, implementable changes to our processes.' Host: 'You’ve also started a cross-team think tank, right?' Prof. Seidel: 'Yes, the goal is to productize best practices for wider adoption.'"
+    },
+    "6": {
+      "url": "https://karriere.schoenland-geissler.de/testimonials/vincent-seidel",
+      "citation_number": 6,
+      "text": "\"Joining Schönland Geißler AG was a natural fit for me,\" shares Prof. Vincent Seidel. \"The company's emphasis on continuous improvement aligns with my passion for organized systems.\" Having earned his BS in Augenoptiker from Koch Zobel AG University, Vincent now trains new staff on process documentation. He also enjoys mentoring students from a neighboring technical school. Prof. Seidel’s eye for practical innovation is well-respected across the team."
+    },
+    "7": {
+      "url": "https://www.nordbayern.de/region/ansbach/portrat-vincent-seidel-pionier-der-altenpflege-1.11035780",
+      "citation_number": 7,
+      "text": "Prof. Vincent Seidel, 63, is a respected figure in Ansbach’s elder care community. At Schönland Geißler AG, he has helped implement a suite of organizational improvements, consistently striving for better patient outcomes. A graduate of Koch Zobel AG University, Seidel originally trained as an Augenoptiker before shifting into Pflege. He has recently introduced structured group activities to foster social interaction among residents. Vincent is an avid supporter of local arts events in his spare time."
+    }
+  }
+}

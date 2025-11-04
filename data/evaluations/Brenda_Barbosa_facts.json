@@ -1,0 +1,248 @@
+{
+  "entity_id": "brenda_barbosa",
+  "entity_name": "Brenda Barbosa",
+  "evaluation_date": "2025-11-04T01:06:42.056299",
+  "total_facts": 18,
+  "verified_facts": 15,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Brenda Barbosa,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on January 25,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1973,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a web designer based in Mato Grosso (MT).",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://blog.barrosme.com/meet-brenda-barbosa",
+        "https://www.techtimesbr.com/articles/brenda-barbosa-interview",
+        "https://www.mtdigitalpodcast.com/episodes/barbosa-webdesign",
+        "https://noticiasmt.com.br/local/barbosa-innovation-webdesign",
+        "https://webdesignersguild.org/members/barbosa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "She currently serves as the lead web designer at Barros - ME,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brendabarbosa/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where she manages innovative website projects with an emphasis on user experience and accessibility.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brendabarbosa/",
+        "https://noticiasmt.com.br/local/barbosa-innovation-webdesign"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Brenda holds a Bachelor of Science in Patinador from Dias University,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://diasuniversity.edu.br/alumni/brenda-barbosa-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "graduating in 1994.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://diasuniversity.edu.br/alumni/brenda-barbosa-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "With over a decade of experience,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.barrosme.com/meet-brenda-barbosa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "she has played a key role in attracting new clients to Barros - ME by implementing modern frameworks and accessible design strategies.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://noticiasmt.com.br/local/barbosa-innovation-webdesign"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "She is actively involved in the region's digital design community,",
+      "validated_sources": [
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.techtimesbr.com/articles/brenda-barbosa-interview",
+        "https://webdesignersguild.org/members/barbosa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "including mentoring students,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brendabarbosa/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "co-founding a local coding club,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.techtimesbr.com/articles/brenda-barbosa-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "and conducting responsive design workshops for her alma mater’s alumni network.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://diasuniversity.edu.br/alumni/brenda-barbosa-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Brenda is also a member of the Web Designers Guild in MT and regularly presents at regional conferences on leveraging technology for small business growth.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://webdesignersguild.org/members/barbosa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Her collaborative work extends to pro bono projects for local nonprofits.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://webdesignersguild.org/members/barbosa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Outside of her professional activities,",
+      "validated_sources": [
+        1,
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brendabarbosa/",
+        "https://www.techtimesbr.com/articles/brenda-barbosa-interview",
+        "https://webdesignersguild.org/members/barbosa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "she pursues hiking on regional trails.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://noticiasmt.com.br/local/barbosa-innovation-webdesign"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/brendabarbosa/",
+      "citation_number": 1,
+      "text": "Brenda Barbosa is a passionate web designer currently working at Barros - ME, where she leads innovative website projects with a focus on user experience. She holds a BS from Dias University and has a keen eye for detail, ensuring every client’s brand vision is realized online. Brenda is especially interested in using technology to leverage business growth and is always looking to extend her skill set with new tools and frameworks. Outside of her professional work, she volunteers as a mentor for students breaking into digital design."
+    },
+    "2": {
+      "url": "https://blog.barrosme.com/meet-brenda-barbosa",
+      "citation_number": 2,
+      "text": "Meet Brenda Barbosa, our talented web designer here at Barros - ME in Mato Grosso. With over a decade of experience and a background in Patinador from Dias University, Brenda brings both technical expertise and creativity to every project. She's a strong advocate for leveraging accessible design to benefit a broader audience, often pioneering new approaches in our workflow. Brenda’s collaborative spirit inspires the whole team and has been instrumental in streamlining our development process."
+    },
+    "3": {
+      "url": "https://www.techtimesbr.com/articles/brenda-barbosa-interview",
+      "citation_number": 3,
+      "text": "In this exclusive interview, Brenda Barbosa shares her journey from earning a degree at Dias University to her role as a web designer at Barros - ME. Now based in MT, Brenda discusses how her passion for extending learning opportunities led her to co-found a local coding club. 'For me, design is about making technology more inclusive,' she explains, reflecting on her interest in leveraging digital tools for community impact. Brenda also highlights recent projects where accessibility played a central role."
+    },
+    "4": {
+      "url": "https://www.mtdigitalpodcast.com/episodes/barbosa-webdesign",
+      "citation_number": 4,
+      "text": "Host: Today we're joined by Brenda Barbosa, a web designer at Barros - ME with a background in Patinador from Dias University. Brenda, you’ve spoken about how you extend design principles beyond just aesthetics—can you share more about that? Brenda: Absolutely! For me, it’s about creating solutions that really leverage technology for real-world impact. I draw inspiration not just from design trends, but also from observing how people interact with online spaces in MT every day."
+    },
+    "5": {
+      "url": "https://noticiasmt.com.br/local/barbosa-innovation-webdesign",
+      "citation_number": 5,
+      "text": "Barros - ME has seen exciting changes in its web presence, largely thanks to web designer Brenda Barbosa. Based in MT, Brenda specializes in crafting accessible websites that leverage the latest frameworks while keeping user needs front and center. She graduated from Dias University, and since joining the company, her innovative approach has helped attract several new clients. Outside work, Brenda enjoys hiking regional trails—a hobby she says fuels her creativity."
+    },
+    "6": {
+      "url": "https://diasuniversity.edu.br/alumni/brenda-barbosa-profile",
+      "citation_number": 6,
+      "text": "Alumna Brenda Barbosa (Class of 1994) has made significant strides since graduating with a BS in Patinador from Dias University. Currently, she serves as a lead web designer at Barros - ME, where she uses her skills to extend modern web solutions across diverse projects. Brenda is noted among her peers for her ability to leverage team strengths to deliver exceptional digital products. She remains active in the university’s alumni network, offering workshops about responsive design."
+    },
+    "7": {
+      "url": "https://webdesignersguild.org/members/barbosa",
+      "citation_number": 7,
+      "text": "Brenda Barbosa, a respected member of the Web Designers Guild based out of MT, is recognized for her commitment to professional growth and continual learning. As a current web designer at Barros - ME, Brenda is passionate about using innovative design strategies to extend her clients’ reach. She often participates in regional conferences, sharing her insights on leveraging emerging technologies within small businesses. In addition, Brenda enjoys collaborating with fellow designers on pro bono projects that support local nonprofits."
+    }
+  }
+}

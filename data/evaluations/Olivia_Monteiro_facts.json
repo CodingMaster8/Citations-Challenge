@@ -1,0 +1,241 @@
+{
+  "entity_id": "olivia_monteiro",
+  "entity_name": "Olivia Monteiro",
+  "evaluation_date": "2025-11-04T01:06:28.447063",
+  "total_facts": 19,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Olivia Monteiro,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1990,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a Professor at Garcia based in Casa Grande,",
+      "validated_sources": [
+        1,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/olivia-monteiro",
+        "https://www.inspireseries.com/episodes/olivia-monteiro-empowering-minds",
+        "https://www.educatorsunite.org/profile/olivia-monteiro"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "CR.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She holds a degree in Contatology from Gomes das Neves e Filhos University and resides at Conjunto de Machado,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/olivia-monteiro",
+        "https://casagrandenews.cr/local-professor-receives-award",
+        "https://www.educatorsunite.org/profile/olivia-monteiro"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "9,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Pindura Saia,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "49833-469 Moreira / RR.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "At Garcia,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/olivia-monteiro",
+        "https://www.garcia.edu/blog/monteiro-student-engagement",
+        "https://casagrandenews.cr/local-professor-receives-award",
+        "https://www.inspireseries.com/episodes/olivia-monteiro-empowering-minds",
+        "https://www.educatorsunite.org/profile/olivia-monteiro"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Monteiro is known for integrating architectural perspectives into her coursework,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/olivia-monteiro",
+        "https://www.garcia.edu/blog/monteiro-student-engagement",
+        "https://casagrandenews.cr/local-professor-receives-award",
+        "https://www.educatorsunite.org/profile/olivia-monteiro"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "including the development of cross-disciplinary modules and an elective on sustainable design thinking.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://casagrandenews.cr/local-professor-receives-award",
+        "https://www.inspireseries.com/episodes/olivia-monteiro-empowering-minds"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She regularly organizes student-led workshops and interactive lectures that combine architectural theory with educational concepts.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/olivia-monteiro",
+        "https://www.garcia.edu/blog/monteiro-student-engagement"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Monteiro has received the Innovator in Education Award for 2024 in recognition of her creative work at Garcia.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://casagrandenews.cr/local-professor-receives-award"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "She also mentors young educators and participates in professional networks such as Educators Unite,",
+      "validated_sources": [
+        1,
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/olivia-monteiro",
+        "https://www.garcia.edu/blog/monteiro-student-engagement",
+        "https://www.educatorsunite.org/profile/olivia-monteiro"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "focusing on educational innovation.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/olivia-monteiro"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Outside of her academic duties,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Monteiro volunteers with a local urban gardening project and enjoys activities such as hiking the Cerro Verde trails and sketching local architecture.",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.garcia.edu/blog/monteiro-student-engagement",
+        "https://www.educatorsunite.org/profile/olivia-monteiro"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "She can be reached at (071) 5846 6160 or ccavalcanti@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/olivia-monteiro",
+      "citation_number": 1,
+      "text": "Olivia Monteiro is a dynamic Professor at Garcia with a strong foundation in Contatology, having completed her degree at Gomes das Neves e Filhos University. Based in Casa Grande, she has a reputation for integrating architectural thinking into her curriculum, inspiring her students to approach problems from unconventional angles. Olivia is committed to fostering empowerment through education, regularly organizing workshops that encourage student-led initiatives. She is also actively involved in professional networks focused on educational innovation."
+    },
+    "2": {
+      "url": "https://www.garcia.edu/blog/monteiro-student-engagement",
+      "citation_number": 2,
+      "text": "At Garcia, Professor Olivia Monteiro has been recognized for her pioneering approach to student engagement. Using her background in Contatology, Olivia has designed interactive lectures that combine elements of architectural theory, helping students visualize complex concepts. Her passion for empowerment shines through in her mentorship of young educators. Outside the classroom, Olivia volunteers with a local urban gardening project, drawing connections between design thinking and community development."
+    },
+    "3": {
+      "url": "https://casagrandenews.cr/local-professor-receives-award",
+      "citation_number": 3,
+      "text": "Casa Grande's own Olivia Monteiro recently received the Innovator in Education Award for 2024, thanks to her creative work at Garcia. Monteiro, who is 34, has developed unique cross-disciplinary modules that blend her interests in architecture with educational theory. Colleagues cite her collaborative spirit as a key factor in recent program improvements at Garcia. Monteiro is an alumna of Gomes das Neves e Filhos University, where she first discovered her passion for educational leadership."
+    },
+    "4": {
+      "url": "https://www.inspireseries.com/episodes/olivia-monteiro-empowering-minds",
+      "citation_number": 4,
+      "text": "\"I always encourage my students to see themselves as architects, not just of buildings but of ideas,\" says Olivia Monteiro during her insightful interview on the Inspire Series podcast. As a professor at Garcia, Olivia fuses her academic training in Contatology with her philosophy of empowerment. She shared how her early fascination with community spaces in Casa Grande continues to inform her teaching. Olivia recently launched an elective course on sustainable design thinking, aiming to broaden perspectives on what it means to build and empower."
+    },
+    "5": {
+      "url": "https://www.educatorsunite.org/profile/olivia-monteiro",
+      "citation_number": 5,
+      "text": "Olivia Monteiro is an enthusiastic member of Educators Unite, committed to reimagining the future of learning. Currently teaching at Garcia, she has built a reputation for introducing architectural perspectives into standard curricula, sparking curiosity in her students. Olivia earned her BS from Gomes das Neves e Filhos University, where she was an active participant in the university’s debate team. In her free time, Olivia enjoys hiking the Cerro Verde trails and sketching local architecture."
+    }
+  }
+}

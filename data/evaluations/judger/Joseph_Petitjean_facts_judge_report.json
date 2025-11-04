@@ -1,0 +1,88 @@
+{
+  "entity_name": "Joseph Petitjean",
+  "evaluation_date": "2025-11-04T01:11:07.846942",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 61-year-old resident of Sainte Arnaudeboeuf,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Joseph Petitjean is 61 years old and based in Sainte Arnaudeboeuf, PK. Both elements of the fact\u2014the age (61) and the location (Sainte Arnaudeboeuf)\u2014are directly supported by the text. There are no contradictions or missing details relevant to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "He works as a monteur en installations thermiques et climatiques at Carlier in Sainte Arnaudeboeuf,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, and 5) consistently identify Joseph Petitjean as working at Carlier in Sainte Arnaudeboeuf and describe his role as a monteur en installations thermiques et climatiques or equivalent (thermal installation technician). Source [1] explicitly states his position and location. Source [2] confirms his employment at Carlier and his role in thermal installations. Source [3] corroborates his work at Carlier in Sainte Arnaudeboeuf, PK, in climate and heating installations. Source [5] directly repeats the job title and location. Together, these sources fully and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where he has been employed for over fifteen years.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Joseph Petitjean has been with Carlier for over fifteen years. This directly supports the claim about his length of employment. There are no contradictions or missing details relevant to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Petitjean holds a BS in serrurier-m\u00e9tallier from Techer Ramos et Fils University.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [6] explicitly state that Joseph Petitjean holds or graduated with a degree in serrurier-m\u00e9tallier from Techer Ramos et Fils University. Source [1] specifies it as a BS, and source [6] confirms the same field and institution. There are no contradictions, and all elements of the fact (degree type, field, and university) are directly supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "His work experience includes collaborating with architects to incorporate design features,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Joseph Petitjean often collaborates closely with architects to integrate aesthetic design features. This directly supports the claim that his work experience includes collaborating with architects to incorporate design features. The wording in the source aligns closely with the fact, and no part of the fact is unsupported or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "training junior staff on installation practices,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Joseph Petitjean enjoys training junior staff on best installation practices. This directly supports the fact that he is involved in training junior staff on installation practices. The citation is specific and unambiguous, and no part of the fact is unsupported or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "and integrating the latest technologies into climate control systems.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that colleagues note Joseph Petitjean's habit of integrating the latest technologies into climate control systems. This directly supports the fact without requiring inference or additional context. There are no contradictions or missing elements relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "He has contributed to the development of a maintenance checklist widely used by his team and has developed software for real-time heat loss tracking.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Joseph Petitjean helped develop a new maintenance checklist that has been widely adopted by his team, directly supporting the first part of the fact. Source [3] clearly mentions that he developed software that helps teams track heat loss in real time, which supports the second part of the fact. Both elements of the claim are directly and sufficiently supported by the cited sources, and there are no contradictions or missing details relevant to the stated fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Petitjean has also customized installations for projects such as an eco-school that received local recognition.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Joseph Petitjean described a project where he customized an installation for an eco-school that received local recognition. This directly supports both elements of the fact: (1) that he customized installations, and (2) that one such project was an eco-school recognized locally. The citation fully and accurately supports the claim without contradiction or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "he volunteers at a local makerspace and participates in hands-on DIY projects related to fabrication and energy efficiency.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Joseph Petitjean volunteers with a local makerspace, sharing his knowledge in fabrication and energy efficiency, which directly supports both the volunteering and the subject matter of fabrication and energy efficiency. Source [5] adds that he enjoys hands-on DIY projects, reinforcing the participation in practical, hands-on activities. Together, these sources fully substantiate the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

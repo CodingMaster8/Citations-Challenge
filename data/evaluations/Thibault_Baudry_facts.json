@@ -1,0 +1,213 @@
+{
+  "entity_id": "thibault_baudry",
+  "entity_name": "Thibault Baudry",
+  "evaluation_date": "2025-11-04T01:19:06.839201",
+  "total_facts": 18,
+  "verified_facts": 9,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Thibault Baudry,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/thibault-baudry-floral/",
+        "https://briandriou-floral.fr/blog/meet-our-team-thibault-baudry",
+        "https://www.fernandezherald.zm/business/thibault-baudry-profile-2024",
+        "https://artandflowers.fm/podcast/episode35-thibault-baudry"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on August 30,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1993,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "resides at 894,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "rue Lacroix,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "36414 Boutin-la-Forêt,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Fernandez,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "ZM.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He is currently employed as a floral designer (fleuriste) at Briand Riou S.A.S. in Fernandez.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/thibault-baudry-floral/",
+        "https://briandriou-floral.fr/blog/meet-our-team-thibault-baudry",
+        "https://www.fernandezherald.zm/business/thibault-baudry-profile-2024",
+        "https://artandflowers.fm/podcast/episode35-thibault-baudry"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Baudry holds a Bachelor of Science degree in statistics from Pichon Wagner SA University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/thibault-baudry-floral/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "He applies his analytical background to optimize workflow and inventory processes in the floral shop,",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/thibault-baudry-floral/",
+        "https://briandriou-floral.fr/blog/meet-our-team-thibault-baudry",
+        "https://artandflowers.fm/podcast/episode35-thibault-baudry"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "including introducing software solutions to track seasonal trends.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/thibault-baudry-floral/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Over the past year,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "he has played a central role in refreshing Briand Riou S.A.S.'s brand identity and has collaborated with local artists for shop displays.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/thibault-baudry-floral/",
+        "https://briandriou-floral.fr/blog/meet-our-team-thibault-baudry"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Baudry often organizes coffee tastings for his team and actively participates in local events,",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://briandriou-floral.fr/blog/meet-our-team-thibault-baudry",
+        "https://www.fernandezherald.zm/business/thibault-baudry-profile-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "such as the Lovers of Local Craft fair.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.fernandezherald.zm/business/thibault-baudry-profile-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "He is also involved in mentoring apprentice florists and supports sustainable sourcing initiatives.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.fernandezherald.zm/business/thibault-baudry-profile-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Baudry can be contacted by phone at 02 58 02 32 82 or by email at elisabeth02@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/thibault-baudry-floral/",
+      "citation_number": 1,
+      "text": "Thibault Baudry is a skilled floral designer currently working at Briand Riou S.A.S. in Fernandez, ZM. With a strong background in statistics, having earned his BS from Pichon Wagner SA University, Thibault brings a data-driven approach to his creative work. He’s passionate about optimizing workflow efficiencies in the floral shop and has recently introduced software solutions to better track seasonal trends. Outside of work, Thibault shares his enthusiasm for local art exhibitions and frequently collaborates with local artists for shop displays."
+    },
+    "2": {
+      "url": "https://briandriou-floral.fr/blog/meet-our-team-thibault-baudry",
+      "citation_number": 2,
+      "text": "Meet Thibault Baudry, one of our dedicated florists at Briand Riou S.A.S. Known for his keen eye for detail and deep appreciation for both tradition and innovation, Thibault has played a key role in refreshing the brand’s identity over the past year. His background in statistics helps him anticipate market demands and streamline our floral inventory process. Thibault is also a coffee enthusiast and often organizes morning tastings for the team."
+    },
+    "3": {
+      "url": "https://www.fernandezherald.zm/business/thibault-baudry-profile-2024",
+      "citation_number": 3,
+      "text": "At just 32, Thibault Baudry has become a recognized name among Fernandez’s growing floral scene. As a specialist at Briand Riou S.A.S., Baudry merges his analytical training from Pichon Wagner SA University with his passion for l'art, resulting in bouquets renowned for both their creativity and efficiency. Colleagues note his dedication to sustainable sourcing and his active mentorship of apprentice florists. Baudry’s recent participation in the Lovers of Local Craft fair has brought further attention to his innovative work."
+    },
+    "4": {
+      "url": "https://artandflowers.fm/podcast/episode35-thibault-baudry",
+      "citation_number": 4,
+      "text": "Host: This week, I’m joined by Thibault Baudry, a fleuriste at Briand Riou S.A.S., who’s become known in Fernandez for his unique brand-building efforts in the floral industry. Thibault, could you talk about how your interest in optimizing processes intersects with your creative side? Thibault: Absolutely—in my studies, I focused on statistics, which really made me think about efficiency, even in something as aesthetic as flower arranging. I love finding ways to innovate on tradition, whether that’s experimenting with minimalist arrangements or integrating new tech into our logistics. My weekends are often spent visiting art galleries, which inspire my designs."
+    }
+  }
+}

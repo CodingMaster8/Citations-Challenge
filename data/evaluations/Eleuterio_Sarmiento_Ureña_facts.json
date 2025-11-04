@@ -1,0 +1,277 @@
+{
+  "entity_id": "eleuterio_sarmiento_ureña",
+  "entity_name": "Eleuterio Sarmiento Ureña",
+  "evaluation_date": "2025-11-04T01:19:08.212407",
+  "total_facts": 22,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Eleuterio Sarmiento Ureña,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on December 1,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1991,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 33-year-old professional based in Álava,",
+      "validated_sources": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/eleuterio-sarmiento-urena-3b8b5a7b/",
+        "https://www.revistadearte.net/galeria-profesionales/eleuterio-sarmiento-ure%C3%B1a",
+        "https://www.escenaviva.es/noticias/proyectos-ure%C3%B1a-artes-alava",
+        "https://www.periodicoalaves.com/colaboradores/eleuterio-sarmiento-ure%C3%B1a-artes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "País Vasco,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/eleuterio-sarmiento-urena-3b8b5a7b/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Spain,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "residing at Glorieta de Bonifacio Velázquez 84 Puerta 8,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Granada,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "43359.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "He currently serves as a mid-level coordinator for cultural and artistic activities at Distribuciones del Noroeste S.C.P in Álava.",
+      "validated_sources": [
+        1,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/eleuterio-sarmiento-urena-3b8b5a7b/",
+        "https://www.escenaviva.es/noticias/proyectos-ure%C3%B1a-artes-alava",
+        "https://www.periodicoalaves.com/colaboradores/eleuterio-sarmiento-ure%C3%B1a-artes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Eleuterio holds a technical degree from Construcción Avanzadas S.L. University,",
+      "validated_sources": [
+        1,
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/eleuterio-sarmiento-urena-3b8b5a7b/",
+        "https://www.distribucionesnoroeste.com/blog/entrevista-eleuterio-sarmiento-gestion-eventos",
+        "https://www.escenaviva.es/noticias/proyectos-ure%C3%B1a-artes-alava"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "leveraging his background to introduce streamlined processes and efficient methodologies into the management of art events.",
+      "validated_sources": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "source_urls": [
+        "https://www.euskaditoday.com/cultura/2024/06/15/eleuterio-sarmiento-ure%C3%B1a-artes-escenicas",
+        "https://www.distribucionesnoroeste.com/blog/entrevista-eleuterio-sarmiento-gestion-eventos",
+        "https://www.culturabaska.com/reportaje/ure%C3%B1a-distribuciones-creatividad",
+        "https://www.periodicoalaves.com/colaboradores/eleuterio-sarmiento-ure%C3%B1a-artes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Since joining Distribuciones del Noroeste S.C.P three years ago,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.distribucionesnoroeste.com/blog/entrevista-eleuterio-sarmiento-gestion-eventos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "he has played a key role in the implementation of the \"Arte Accesible\" program,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.euskaditoday.com/cultura/2024/06/15/eleuterio-sarmiento-ure%C3%B1a-artes-escenicas"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "collaborated with local institutions,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.euskaditoday.com/cultura/2024/06/15/eleuterio-sarmiento-ure%C3%B1a-artes-escenicas"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and led the adoption of digital collaborative platforms for festivals and collective projects.",
+      "validated_sources": [
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.culturabaska.com/reportaje/ure%C3%B1a-distribuciones-creatividad",
+        "https://www.escenaviva.es/noticias/proyectos-ure%C3%B1a-artes-alava"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Eleuterio has coordinated inclusive workshops and developed a mobile application for cultural workshop registration in 2022.",
+      "validated_sources": [
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.escenaviva.es/noticias/proyectos-ure%C3%B1a-artes-alava",
+        "https://www.periodicoalaves.com/colaboradores/eleuterio-sarmiento-ure%C3%B1a-artes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "He is a member of the Álava Creative Network and actively participates in regional forums,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://www.revistadearte.net/galeria-profesionales/eleuterio-sarmiento-ure%C3%B1a"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "delivering presentations on cultural accessibility.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Additionally,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "he collaborates with a local independent theater group in his free time.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.arteplasma.org/podcast/episodio12-ure%C3%B1a-distribuciones-noroeste"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "Eleuterio can be contacted via phone at +34 824237272 or email at feliciano33@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/eleuterio-sarmiento-urena-3b8b5a7b/",
+      "citation_number": 1,
+      "text": "Eleuterio Sarmiento Ureña is a dedicated mid-level professional specializing in cultural and artistic activities at Distribuciones del Noroeste S.C.P, based in Álava, País Vasco. With a background in technical studies from Construcción Avanzadas S.L. University, Eleuterio has developed a knack for integrating streamlined processes into collaborative projects. Colleagues remark on his passion for embracing customizable solutions in creative settings. Eleuterio is also a member of the Álava Creative Network, where he shares insights on managing dynamic art events."
+    },
+    "2": {
+      "url": "https://www.euskaditoday.com/cultura/2024/06/15/eleuterio-sarmiento-ure%C3%B1a-artes-escenicas",
+      "citation_number": 2,
+      "text": "Distribuciones del Noroeste S.C.P ha ampliado recientemente su cartera de actividades culturales, gracias en parte al ingenio de Eleuterio Sarmiento Ureña. Originario de Álava, Ureña aporta una visión fresca apoyada en su formación técnica, facilitando la logística detrás del programa \"Arte Accesible\". Ha colaborado estrechamente con instituciones locales para implementar soluciones personalizadas que maximicen la participación ciudadana. Su interés en la eficiencia y la adaptación le confiere una ventaja en este sector en constante cambio."
+    },
+    "3": {
+      "url": "https://www.distribucionesnoroeste.com/blog/entrevista-eleuterio-sarmiento-gestion-eventos",
+      "citation_number": 3,
+      "text": "En nuestro último blog, conversamos con Eleuterio Sarmiento Ureña sobre cómo utiliza herramientas digitales para optimizar la gestión de eventos artísticos. Eleuterio destaca la importancia de simplificar procesos y personalizar la experiencia del visitante. Hace tres años, se unió a Distribuciones del Noroeste S.C.P, aportando su experiencia técnica adquirida durante su formación universitaria en Construcción Avanzadas S.L. University. Además, expresa su interés por nuevas metodologías para atraer audiencias más jóvenes."
+    },
+    "4": {
+      "url": "https://www.arteplasma.org/podcast/episodio12-ure%C3%B1a-distribuciones-noroeste",
+      "citation_number": 4,
+      "text": "\"Cuando hablamos de innovación en la gestión cultural, pienso en cómo streamline puede marcar la diferencia, especialmente en organizaciones como Distribuciones del Noroeste,\" comparte Eleuterio Sarmiento Ureña en nuestro reciente podcast. Desde Álava, Ureña resalta los retos de personalizar experiencias artísticas en contextos comunitarios. Destaca el papel de la formación técnica para resolver problemas en tiempo real. En sus ratos libres, Eleuterio colabora con una agrupación local de teatro independiente."
+    },
+    "5": {
+      "url": "https://www.culturabaska.com/reportaje/ure%C3%B1a-distribuciones-creatividad",
+      "citation_number": 5,
+      "text": "El perfil de Eleuterio Sarmiento Ureña ha cobrado protagonismo en Distribuciones del Noroeste, gracias a su enfoque pragmático y creativo. Aunque originalmente estudió en Construcción Avanzadas S.L., ha sabido trasladar principios de ingeniería al mundo cultural. Sus colegas valoran su habilidad para planificar eventos que combinan eficiencia y personalización. El pasado otoño, lideró la transición al uso de plataformas colaborativas para la coordinación de festivales."
+    },
+    "6": {
+      "url": "https://www.revistadearte.net/galeria-profesionales/eleuterio-sarmiento-ure%C3%B1a",
+      "citation_number": 6,
+      "text": "Eleuterio Sarmiento Ureña, de 33 años, se ha posicionado como un profesional esencial en la dinamización artística de Álava. Su trayectoria incluye una formación sólida en el ámbito técnico y un interés marcado por herramientas innovadoras que ayudan a potenciar la participación ciudadana. Actualmente, en Distribuciones del Noroeste S.C.P, promueve la colaboración entre artistas consolidados y emergentes. Eleuterio también ha presentado ponencias sobre accesibilidad cultural en foros regionales."
+    },
+    "7": {
+      "url": "https://www.escenaviva.es/noticias/proyectos-ure%C3%B1a-artes-alava",
+      "citation_number": 7,
+      "text": "Como profesional de rango medio en Distribuciones del Noroeste S.C.P, Eleuterio Sarmiento Ureña ha coordinado recientemente una serie de talleres inclusivos en el casco urbano de Álava. Graduado en un programa técnico en Construcción Avanzadas S.L. University, su enfoque combina pragmatismo y creatividad. Está especialmente interesado en metodologías ágiles y en adaptar proyectos a diversas comunidades. Entre sus logros figura la implementación de plataformas digitales colaborativas para el desarrollo colectivo de eventos."
+    },
+    "8": {
+      "url": "https://www.periodicoalaves.com/colaboradores/eleuterio-sarmiento-ure%C3%B1a-artes",
+      "citation_number": 8,
+      "text": "Eleuterio Sarmiento Ureña se ha consolidado como un referente en la integración de prácticas eficientes dentro de la gestión artística en Álava. Actualmente, lidera la gestión de actividades culturales en Distribuciones del Noroeste S.C.P, donde su formación técnica le ha permitido introducir soluciones adaptables para distintos públicos. Además, Sarmiento es conocido por promover el diálogo entre arte y tecnología en espacios urbanos. En 2022, desarrolló una aplicación móvil para la inscripción de talleres culturales."
+    }
+  }
+}

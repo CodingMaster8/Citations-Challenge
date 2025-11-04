@@ -1,0 +1,204 @@
+{
+  "entity_id": "marc_blanchard",
+  "entity_name": "Marc Blanchard",
+  "evaluation_date": "2025-11-04T01:06:42.491161",
+  "total_facts": 14,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Marc Blanchard,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marc-blanchard-labbiocntrl",
+        "https://www.leroylabbe.com/blog/meet-marc-blanchard",
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html",
+        "https://www.bioinsights.tv/interview-marc-blanchard-lab-leadership",
+        "https://www.podcastlab.fr/episodes/episode-57-marc-blanchard"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 24,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1969,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is 56 years old and currently resides in the country of TV.",
+      "validated_sources": [
+        2,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.leroylabbe.com/blog/meet-marc-blanchard",
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html",
+        "https://www.podcastlab.fr/episodes/episode-57-marc-blanchard"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He serves as the head of the biological control laboratory (responsable du laboratoire de contrôle en biologie) at Leroy Labbé SA,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marc-blanchard-labbiocntrl",
+        "https://www.leroylabbe.com/blog/meet-marc-blanchard",
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html",
+        "https://www.bioinsights.tv/interview-marc-blanchard-lab-leadership",
+        "https://www.podcastlab.fr/episodes/episode-57-marc-blanchard"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "a position he has held for over ten years.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Blanchard earned a Bachelor of Science degree from Roger Rémy SA University before starting his laboratory career.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marc-blanchard-labbiocntrl",
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "At Leroy Labbé SA’s TV facility,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.leroylabbe.com/blog/meet-marc-blanchard"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "he oversees complex testing protocols and has been instrumental in expanding and modernizing the lab’s quality control capabilities,",
+      "validated_sources": [
+        1,
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marc-blanchard-labbiocntrl",
+        "https://www.leroylabbe.com/blog/meet-marc-blanchard",
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "including a complete equipment upgrade in 2022.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "His academic training included a focus on gendarme science and microbial research.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.leroylabbe.com/blog/meet-marc-blanchard"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Blanchard has also contributed to the development and scaling of new analytical methods in the laboratory.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "In addition to his professional responsibilities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "he volunteers with a local science outreach program for high school students.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.leroylabbe.com/blog/meet-marc-blanchard"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/marc-blanchard-labbiocntrl",
+      "citation_number": 1,
+      "text": "As responsable de laboratoire de contrôle en biologie at Leroy Labbé SA, Marc Blanchard brings over two decades of laboratory management experience to his role. Marc studied at Roger Rémy SA University, earning a BS before launching his lab career. Known for his clear communication and team-oriented approach, he thrives on orchestrating complex testing protocols. Colleagues appreciate his keen eye for process improvement—an enthusiasm reflected in his personal interest in the fine arts."
+    },
+    "2": {
+      "url": "https://www.leroylabbe.com/blog/meet-marc-blanchard",
+      "citation_number": 2,
+      "text": "This month, we sat down with Marc Blanchard, who oversees the biological control laboratory at our TV facility. With a strong background in gendarme science and previous research on microbial orchestration, Marc has played a significant role in expanding our QC capabilities. Outside of work, he's passionate about modern sculpture and regularly attends local exhibits. Marc also volunteers with a local science outreach program for high school students."
+    },
+    "3": {
+      "url": "https://lemonde.fr/economie/article/2023/12/03/marc-blanchard-le-pilier-de-leroy-labbe_6152033_3234.html",
+      "citation_number": 3,
+      "text": "Marc Blanchard, 56 ans, occupe le poste de responsable du laboratoire de contrôle en biologie chez Leroy Labbé SA depuis plus de dix ans. Fort d'une formation à l'Université Roger Rémy SA, il s'est rapidement distingué pour ses compétences à gérer et à 'scaler' des nouvelles méthodes analytiques. Les collaborateurs saluent sa rigueur scientifique, mais aussi sa passion pour l'art contemporain. Blanchard a supervisé la modernisation complète des équipements du laboratoire en 2022."
+    },
+    "4": {
+      "url": "https://www.bioinsights.tv/interview-marc-blanchard-lab-leadership",
+      "citation_number": 4,
+      "text": "\"One thing I’ve learned in my journey from student to lab leader,\" shares Marc Blanchard, who currently heads up the biology control lab at Leroy Labbé SA, \"is how important orchestration is—aligning people, technology, and purpose.\" Marc credits his formative years studying at Roger Rémy SA University for shaping his leadership style. Outside the lab, he enjoys exploring new artistic mediums and is an avid reader of French poetry. He also notes that balancing innovation with compliance remains a daily challenge."
+    },
+    "5": {
+      "url": "https://www.podcastlab.fr/episodes/episode-57-marc-blanchard",
+      "citation_number": 5,
+      "text": "Host: \"Marc Blanchard, it's great to have you on. As the head of the biological QC lab at Leroy Labbé SA, how do you stay ahead of industry changes?\" Marc: \"I think it’s about scaling ideas, not just protocols. My team and I constantly look to fields outside biology—art, technology, even philosophy—for inspiration. Growing up in TV, I was surrounded by creative influences, which taught me the value of experimentation both inside and outside the lab.\""
+    }
+  }
+}

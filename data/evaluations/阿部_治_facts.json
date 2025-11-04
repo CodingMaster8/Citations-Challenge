@@ -1,0 +1,79 @@
+{
+  "entity_id": "阿部_治",
+  "entity_name": "阿部 治",
+  "evaluation_date": "2025-11-04T01:06:36.155421",
+  "total_facts": 2,
+  "verified_facts": 2,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "阿部 治（あべ おさむ）は、1993年1月16日生まれの32歳で、印旛郡酒々井町を拠点に活動する小説家である。宮城県山武郡横芝光町北上野11丁目8番9号 パレス柿木沢947に居住しており、電話番号は19-1244-3310、メールアドレスはshohei15@example.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/haru-abe-b1923a9b",
+        "https://news.sbmainichi.com/culture/2024/03/abe-haru",
+        "https://ninomiya-literature.jp/interviews/abe_osamu_2024",
+        "https://organicwriting.jp/community/member-profile-abeosamu",
+        "https://sb-journal.com/feature/people/abeosamu-profile2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "netである。合同会社石川通信に所属し、小説の執筆および執筆ワークショップの主催に携わっている。西村ガス有限会社大学の検察官課程（法学）を修了後、作家としてキャリアを開始した。最新作は『ターゲット』であり、オーガニックな生活や変革をテーマとした作品を多く発表している。印旛郡酒々井町やその自然環境が作品の舞台や執筆活動に大きく関わっている。日常では、ヴィンテージ自転車での散策やサーフィン、ガーデニング、創作料理も行っている。多言語環境と国際的な要素も作品に反映されている。",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/haru-abe-b1923a9b",
+        "https://ishikawatsushin.co.jp/blog/novelist-abeharu-q2",
+        "https://news.sbmainichi.com/culture/2024/03/abe-haru",
+        "https://organicwriting.jp/community/member-profile-abeosamu",
+        "https://sb-journal.com/feature/people/abeosamu-profile2024"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://jp.linkedin.com/in/haru-abe-b1923a9b",
+      "citation_number": 1,
+      "text": "阿部 治 is a novelist at 合同会社石川通信, based in 酒々井町, 千葉県. With a Bachelor of Science in law studies (検察官) from 西村ガス有限会社 University, he brings a unique analytical perspective to his writing. Colleagues praise 阿部 for seamlessly blending organic elements and cutting-edge themes in his novels. He is also multilingual, often incorporating international influences into his work."
+    },
+    "2": {
+      "url": "https://ishikawatsushin.co.jp/blog/novelist-abeharu-q2",
+      "citation_number": 2,
+      "text": "本日の社員インタビューでは、小説家として活躍中の阿部 治さんにご登場いただきました。毎朝、酒々井町の自然の中を散歩することでインスピレーションを得ているそうです。阿部さんは、西村ガス有限会社大学で検察官コースを専攻後、合同会社石川通信に入社。週末には、有機野菜を使った創作料理を楽しむ一面も持っています。"
+    },
+    "3": {
+      "url": "https://news.sbmainichi.com/culture/2024/03/abe-haru",
+      "citation_number": 3,
+      "text": "今月、合同会社石川通信の新進気鋭の小説家、阿部 治が最新作『ターゲット』を発表した。同作は印旛郡酒々井町を舞台に、オーガニックな生活と人格変革（Transform）をテーマに据えている。阿部さんは既に地元で注目される存在で、以前は法律分野での学びも経験している。批評家は彼の筆致のしなやかさと観察力を絶賛している。"
+    },
+    "4": {
+      "url": "https://ninomiya-literature.jp/interviews/abe_osamu_2024",
+      "citation_number": 4,
+      "text": "小説家としてどのような一日を過ごしているのか――インタビューで阿部 治さんは、朝のコーヒーと読書から始めると語ってくれました。彼は合同会社石川通信で新しいジャンルを切り拓いており、検察官への憧れが創作のエネルギー源だそうです。また、印旛郡酒々井町の静けさが創作に大きく影響していると話してくれました。最近では、自宅の庭でハーブを育てることにも熱中しているとのこと。"
+    },
+    "6": {
+      "url": "https://organicwriting.jp/community/member-profile-abeosamu",
+      "citation_number": 6,
+      "text": "会員プロフィール：阿部 治さんは、印旛郡酒々井町出身の小説家です。合同会社石川通信で活動し、ストーリー展開で『Transform』や『Target』といった現代的テーマを積極的に取り入れています。独特のオーガニック志向に加え、地元図書館で執筆ワークショップも主催中。彼の日常には、地元素材を使ったガーデニング時間が欠かせません。"
+    },
+    "7": {
+      "url": "https://sb-journal.com/feature/people/abeosamu-profile2024",
+      "citation_number": 7,
+      "text": "合同会社石川通信で活躍中の阿部 治さん（32）は、地元・酒々井町を拠点に小説の執筆を続けている。西村ガス有限会社大学で検察官課程を修了後、作家活動に転身した異色の経歴を持つ。阿部さんは都市と自然の融合、そして『変化する自分』というテーマにこだわり抜く。休日はサーフィンでリフレッシュしているという一面も。"
+    }
+  }
+}

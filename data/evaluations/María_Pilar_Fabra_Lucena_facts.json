@@ -1,0 +1,251 @@
+{
+  "entity_id": "maría_pilar_fabra_lucena",
+  "entity_name": "María Pilar Fabra Lucena",
+  "evaluation_date": "2025-11-04T01:19:19.802770",
+  "total_facts": 20,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "María Pilar Fabra Lucena,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on January 9,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1999,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a veterinary professional based in León,",
+      "validated_sources": [
+        1,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maria-pilar-fabra-lucena-5721/",
+        "https://www.leonobserver.co.uk/interviews/2024/04/15/maria-fabra-lucena-on-modern-veterinary-practices/",
+        "https://www.pethealthpodcast.com/episodes/ep78-maria-fabra-lucena-empowering-vets/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "GB.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She currently works as a Veterinario at Yolanda Coloma Agustín S.A.,",
+      "validated_sources": [
+        1,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maria-pilar-fabra-lucena-5721/",
+        "https://www.ycolomaagustin.com/blog/maria-fabra-lucena-syndicate-leon-impact/",
+        "https://www.leonobserver.co.uk/interviews/2024/04/15/maria-fabra-lucena-on-modern-veterinary-practices/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where she has introduced optimized treatment procedures and enhanced digital record-keeping processes.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://vetinsight.co.uk/news/maria-fabra-lucena-awarded-innovation-leon/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "María Pilar holds a bachelor's degree from Inmobiliaria PH S.L.N.E University,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maria-pilar-fabra-lucena-5721/",
+        "https://vetinsight.co.uk/news/maria-fabra-lucena-awarded-innovation-leon/",
+        "https://www.leonobserver.co.uk/interviews/2024/04/15/maria-fabra-lucena-on-modern-veterinary-practices/",
+        "https://www.leoncareersfair.com/participants/maria-fabra-lucena-2024/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "which informs her unique organizational approach within the clinic.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "She actively participates in local veterinary syndicate meetings,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maria-pilar-fabra-lucena-5721/",
+        "https://www.ycolomaagustin.com/blog/maria-fabra-lucena-syndicate-leon-impact/",
+        "https://www.leonobserver.co.uk/interviews/2024/04/15/maria-fabra-lucena-on-modern-veterinary-practices/",
+        "https://www.pethealthpodcast.com/episodes/ep78-maria-fabra-lucena-empowering-vets/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "contributing to workflow improvements and fostering collaboration among professionals in the region.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.ycolomaagustin.com/blog/maria-fabra-lucena-syndicate-leon-impact/",
+        "https://www.pethealthpodcast.com/episodes/ep78-maria-fabra-lucena-empowering-vets/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "At Yolanda Coloma Agustín S.A.,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maria-pilar-fabra-lucena-5721/",
+        "https://vetinsight.co.uk/news/maria-fabra-lucena-awarded-innovation-leon/",
+        "https://www.ycolomaagustin.com/blog/maria-fabra-lucena-syndicate-leon-impact/",
+        "https://www.leonobserver.co.uk/interviews/2024/04/15/maria-fabra-lucena-on-modern-veterinary-practices/",
+        "https://www.leoncareersfair.com/participants/maria-fabra-lucena-2024/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "she also mentors junior staff in managing complex cases and regularly implements new clinical care protocols.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.pethealthpodcast.com/episodes/ep78-maria-fabra-lucena-empowering-vets/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Her work includes piloting software for optimized scheduling and medical documentation.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.pethealthpodcast.com/episodes/ep78-maria-fabra-lucena-empowering-vets/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Outside her clinical duties,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "she volunteers at animal shelters and engages in local animal rescue initiatives.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maria-pilar-fabra-lucena-5721/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "María Pilar resides at Ronda Remedios Ferreras 44,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Granada,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "41253,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "and can be reached at lconde@example.com or +34 881 818 634.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/maria-pilar-fabra-lucena-5721/",
+      "citation_number": 1,
+      "text": "María Pilar Fabra Lucena currently serves as a Veterinario at Yolanda Coloma Agustín S.A. in León, GB. She has a practical background in animal welfare and is passionate about optimizing clinical care protocols. María Pilar earned her BS in Operador from Inmobiliaria PH S.L.N.E University. Outside of her clinical work, she volunteers at local animal shelters and actively participates in veterinary syndicate meetings to advocate for industry best practices."
+    },
+    "2": {
+      "url": "https://vetinsight.co.uk/news/maria-fabra-lucena-awarded-innovation-leon/",
+      "citation_number": 2,
+      "text": "In a recent feature, María Pilar Fabra Lucena was recognized for introducing optimized treatment procedures at Yolanda Coloma Agustín S.A., a leading veterinary clinic in León. The clinic credits Fabra Lucena with enhancing digital record-keeping processes, streamlining client communication. Her academic foundation from Inmobiliaria PH S.L.N.E University, although non-traditional for veterinarians, has given her a unique organizational perspective. Staff say her energy and dedication have been vital to the practice’s growth."
+    },
+    "3": {
+      "url": "https://www.ycolomaagustin.com/blog/maria-fabra-lucena-syndicate-leon-impact/",
+      "citation_number": 3,
+      "text": "We’re thrilled to highlight the contributions of María Pilar Fabra Lucena, our dedicated Veterinario here at Yolanda Coloma Agustín S.A. Since joining the team, María Pilar has played an active role in local syndicate activities, helping to foster collaboration among veterinary professionals in León. She frequently suggests innovative, optimized workflows that improve patient care and staff efficiency. Her baking skills have also brought the team together during busy seasons!"
+    },
+    "4": {
+      "url": "https://www.leonobserver.co.uk/interviews/2024/04/15/maria-fabra-lucena-on-modern-veterinary-practices/",
+      "citation_number": 4,
+      "text": "During our recent sit-down with León-based veterinary professional María Pilar Fabra Lucena, she discussed her path from studying at Inmobiliaria PH S.L.N.E University to her current work at Yolanda Coloma Agustín S.A. \"Joining the syndicate helped me understand the broader needs of vets in our region,\" she stated. Fabra Lucena described her commitment to continuing education and regularly attending workshops related to companion animal medicine. She also highlighted her team’s focus on data-driven optimization in everyday workflows."
+    },
+    "5": {
+      "url": "https://www.pethealthpodcast.com/episodes/ep78-maria-fabra-lucena-empowering-vets/",
+      "citation_number": 5,
+      "text": "Host: Today’s guest is María Pilar Fabra Lucena, a veterinary professional practicing in León, GB at Yolanda Coloma Agustín S.A. María, you’re known for championing innovative approaches and working closely with syndicate partners—can you share how that’s influenced your work? María Pilar: Absolutely. We've been piloting a new software to optimize our scheduling and medical documentation, and our syndicate relationships mean we get great feedback for constant improvement. I also mentor junior staff in handling complex cases—training is something I care deeply about."
+    },
+    "6": {
+      "url": "https://www.leoncareersfair.com/participants/maria-fabra-lucena-2024/",
+      "citation_number": 6,
+      "text": "María Pilar Fabra Lucena, age 26, is representing Yolanda Coloma Agustín S.A. at this year’s León Careers Fair. With a bachelor’s degree from Inmobiliaria PH S.L.N.E University, she brings fresh perspectives to modern veterinary practice. She has a keen interest in optimized care and is noted for her involvement in various professional syndicates. Outside the clinic, María Pilar enjoys hiking in the Cantabrian mountains and participates in local animal rescue initiatives."
+    }
+  }
+}

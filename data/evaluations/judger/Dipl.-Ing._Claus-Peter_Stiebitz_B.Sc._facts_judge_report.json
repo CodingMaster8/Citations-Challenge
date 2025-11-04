@@ -1,0 +1,106 @@
+{
+  "entity_name": "Dipl.-Ing. Claus-Peter Stiebitz B.Sc.",
+  "evaluation_date": "2025-11-04T01:10:21.575905",
+  "total_facts": 12,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_007",
+      "fact": "is a 45-year-old winemaker based in Stade,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Claus-Peter Stiebitz is 45 years old and a winzer (winemaker) in Stade, directly supporting both the age and location elements of the fact. Sources [1], [2], and [5] also describe him as a winemaker (Winzer) associated with Schwital in Stade, reinforcing the claim that he is a winemaker based there. No contradictions are present, and the age detail is clearly confirmed by [3]. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Germany,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [5] explicitly refers to Claus-Peter Stiebitz B.Sc. as being part of 'the world of German boutique wineries,' which directly associates him with Germany. This supports the fact that the entity is connected to Germany. There are no contradictions or missing elements for this simple geographic association.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "He currently works as the lead winemaker at Schwital,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Claus-Peter Stiebitz joined Schwital as lead winemaker, which directly supports the claim that he works as the lead winemaker at Schwital. The use of 'having joined' implies current employment, and there is no contradictory information. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "where he has been instrumental in expanding the company\u2019s boutique wine portfolio in northern Lower Saxony.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Claus-Peter Stiebitz has helped expand the company's portfolio of boutique wines in northern Lower Saxony. This directly supports the claim that he has been instrumental in expanding the company\u2019s boutique wine portfolio in that region. The wording 'has helped expand' aligns closely with 'has been instrumental in expanding,' indicating a significant role. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Stiebitz holds a background in educational sciences from Stadelmann Berger AG & Co. OHG University.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [1] states that Claus-Peter Stiebitz has a background in 'Erzieher' from Stadelmann Berger AG & Co. OHG University, which suggests a background in education or pedagogy, but not explicitly 'educational sciences.' Source [4] mentions that he has a background in educational sciences but does not name the institution. Therefore, while each source supports part of the claim, no single source or combination of sources fully supports both the field (educational sciences) and the institution (Stadelmann Berger AG & Co. OHG University) together. The fact as stated is not fully verified.",
+      "missing_support": [
+        "Direct confirmation that his educational sciences background is from Stadelmann Berger AG & Co. OHG University"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "At Schwital,",
+      "is_accurately_cited": true,
+      "reasoning": "Multiple cited sources (specifically [1], [2], [3], [4], and [5]) explicitly mention Claus-Peter Stiebitz\u2019s association with Schwital, confirming that he works there or is part of the organization. Since the fact simply asserts 'At Schwital,' indicating his affiliation or presence at Schwital, the citations sufficiently and accurately support this statement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "he has implemented a vineyard data visualization platform",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Claus-Peter Stiebitz implemented a vineyard visualization platform, describing it as one of his proudest achievements. This directly supports the claim that he has implemented such a platform. The source clearly attributes the action to him and specifies the type of platform, matching the fact\u2019s content.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "significantly enhancing yield predictions and increasing visitor engagement during harvest season.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Claus-Peter Stiebitz\u2019s innovations in visualizing vineyard data have greatly enhanced yield predictions, directly supporting the first part of the fact. Source [5] reports that he implemented a vineyard visualization platform that doubled visitor engagement during harvest season, which supports the second part of the fact. Together, these sources provide clear and specific evidence for both components of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "His mentorship and collaboration with apprentices have led to innovations in sustainable wine production,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly mentions Claus-Peter Stiebitz\u2019s mentorship within the organization leading to innovations in visualizing vineyard data, which enhances yield predictions\u2014an innovation relevant to sustainable viticulture. Source [2] confirms his collaboration with apprentices and his focus on sustainable wine production. Together, these sources substantiate both the mentorship/collaboration aspect and the resulting innovations in sustainable wine production.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "including a pilot program with a regional university testing eco-friendly pesticides.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Claus-Peter Stiebitz collaborated with a regional university on a pilot program testing eco-friendly pesticides on his vineyard. This directly supports the fact, matching both the nature of the collaboration (pilot program) and the subject (eco-friendly pesticides). No parts of the fact are unsupported or contradicted by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "Stiebitz is also known for organizing community tasting events and hosting open cellar days to engage the local public.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions that neighbors recall Stiebitz hosting annual open cellar days to extend wine culture into the wider community, directly supporting the 'hosting open cellar days' portion of the fact. Source [5] states that he frequently initiates community tasting events to help demystify wine appreciation, which supports the 'organizing community tasting events' portion. Together, these two sources fully substantiate the claim that Stiebitz is known for both activities aimed at engaging the local public.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "he is involved in local environmental initiatives and restores old farm equipment on weekends.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Claus-Peter Stiebitz is deeply involved in local environmental initiatives, confirming the first part of the fact. Source [4] directly mentions that he spends his weekends restoring old farm equipment, confirming the second part. Both elements of the fact are clearly and specifically supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

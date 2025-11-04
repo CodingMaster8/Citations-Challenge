@@ -1,0 +1,261 @@
+{
+  "entity_id": "dr_marion_waters",
+  "entity_name": "Dr Marion Waters",
+  "evaluation_date": "2025-11-04T01:06:31.389335",
+  "total_facts": 16,
+  "verified_facts": 14,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Dr Marion Waters,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marion-waters-horticulture",
+        "https://djcitynews.com/features/leading-horticulturist-modernizes-green-spaces",
+        "https://www.greengrowerspodcast.com/episodes/visualizing-possibility-with-marion-waters",
+        "https://cityvisionmag.com/case-studies/the-unleashed-potential-of-public-parks",
+        "https://www.djprofessionalwomen.com/profiles/marion-waters"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 22,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1988,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 37-year-old amenity horticulturist based in DJ.",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marion-waters-horticulture",
+        "https://djcitynews.com/features/leading-horticulturist-modernizes-green-spaces",
+        "https://www.djhortreview.org/interviews/dr-marion-waters-on-city-greenery",
+        "https://cityvisionmag.com/case-studies/the-unleashed-potential-of-public-parks",
+        "https://www.djprofessionalwomen.com/profiles/marion-waters"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "She currently holds the position at Jones,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marion-waters-horticulture",
+        "https://djcitynews.com/features/leading-horticulturist-modernizes-green-spaces",
+        "https://www.greengrowerspodcast.com/episodes/visualizing-possibility-with-marion-waters",
+        "https://www.djhortreview.org/interviews/dr-marion-waters-on-city-greenery",
+        "https://www.djprofessionalwomen.com/profiles/marion-waters"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Fisher and Curtis,",
+      "validated_sources": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marion-waters-horticulture",
+        "https://www.greengrowerspodcast.com/episodes/visualizing-possibility-with-marion-waters",
+        "https://www.djhortreview.org/interviews/dr-marion-waters-on-city-greenery",
+        "https://cityvisionmag.com/case-studies/the-unleashed-potential-of-public-parks",
+        "https://www.djprofessionalwomen.com/profiles/marion-waters"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where she specializes in designing and overseeing innovative urban landscapes and public parks.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marion-waters-horticulture",
+        "https://www.jfc-horticulture.com/blog/harnessing-visualization-in-urban-gardens"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Waters earned her Bachelor’s degree in Production from Long-Perkins University and began her career creating healing gardens at medical centers.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.djprofessionalwomen.com/profiles/marion-waters"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She has led large-scale park refurbishments across the DJ metro area and is known for implementing visualization and digital modeling techniques in urban green space planning.",
+      "validated_sources": [
+        1,
+        2,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marion-waters-horticulture",
+        "https://www.jfc-horticulture.com/blog/harnessing-visualization-in-urban-gardens",
+        "https://gardentrailblazers.org/speakers/dr-marion-waters-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Waters has also consulted on rooftop gardens,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.jfc-horticulture.com/blog/harnessing-visualization-in-urban-gardens"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "organized upcycling workshops for schools,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.djprofessionalwomen.com/profiles/marion-waters"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "and piloted projects such as introducing native and edible plants in recreational zones.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.djhortreview.org/interviews/dr-marion-waters-on-city-greenery"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Her projects have included launching a pilot program for native plants in public parks and leading seasonal walking tours to showcase new plantings.",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://djcitynews.com/features/leading-horticulturist-modernizes-green-spaces",
+        "https://cityvisionmag.com/case-studies/the-unleashed-potential-of-public-parks"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She has shared her research and practical strategies for modernizing urban gardens at events like the Garden Trailblazers conference,",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://gardentrailblazers.org/speakers/dr-marion-waters-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "drawing on her observations of Japan’s urban gardens.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://gardentrailblazers.org/speakers/dr-marion-waters-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Waters is also active in mentoring graduates entering the amenity sector and has volunteered with youth gardening programs in DJ.",
+      "validated_sources": [
+        1,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marion-waters-horticulture",
+        "https://www.djprofessionalwomen.com/profiles/marion-waters"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/marion-waters-horticulture",
+      "citation_number": 1,
+      "text": "As a dedicated amenity horticulturist at Jones, Fisher and Curtis, Dr Marion Waters specializes in innovative urban landscapes. Her background in production horticulture, which she honed at Long-Perkins University, has enabled her to lead large-scale park refurbishments across the DJ metro area. Marion is keenly interested in visualization techniques for green space planning. She actively shares her learnings and mentors new graduates entering the amenity sector."
+    },
+    "2": {
+      "url": "https://www.jfc-horticulture.com/blog/harnessing-visualization-in-urban-gardens",
+      "citation_number": 2,
+      "text": "In our latest blog post, Dr Marion Waters from DJ discusses the value of visualization tools in designing dynamic urban gardens. Marion, currently serving as amenity horticulturist at Jones, Fisher and Curtis, utilizes digital platforms to unleash new creative possibilities for city parks. Having also spent several seasons consulting on rooftop gardens, she advocates for fully-configurable design solutions to accommodate changing community needs."
+    },
+    "3": {
+      "url": "https://djcitynews.com/features/leading-horticulturist-modernizes-green-spaces",
+      "citation_number": 3,
+      "text": "Dr Marion Waters, 37, is transforming the landscape of DJ's public amenities through her role with Jones, Fisher and Curtis. With a Bachelor’s in Production from Long-Perkins University, Waters spearheads the use of advanced horticultural techniques in city planning. An advocate for eco-friendly practices, she recently launched a pilot program encouraging native plants in recreational zones. Her colleagues praise her unique approach blending scientific rigor with creativity."
+    },
+    "4": {
+      "url": "https://www.greengrowerspodcast.com/episodes/visualizing-possibility-with-marion-waters",
+      "citation_number": 4,
+      "text": "\"What excites me most is the potential to fully-configure spaces for versatility,\" Dr Marion Waters reflects during our conversation. Based in DJ, Marion currently oversees amenity projects at Jones, Fisher and Curtis, where she leans into her passion for visualization to help communities reimagine their shared landscapes. She mentions that her experience volunteering with youth gardening programs has been especially rewarding. Marion also highlights the importance of adaptive design in an era of climate change."
+    },
+    "5": {
+      "url": "https://www.djhortreview.org/interviews/dr-marion-waters-on-city-greenery",
+      "citation_number": 5,
+      "text": "We sat down with Dr Marion Waters, amenity horticulturist at Jones, Fisher and Curtis, to discuss her approach to urban greenery in DJ. Marion, an alum of Long-Perkins University, believes that fully-configurable park designs are key to engaging residents of all ages. Outside work, she studies the intersection of art and botany to fuel new ideas. Waters is also piloting a project introducing edible gardens in local playgrounds."
+    },
+    "6": {
+      "url": "https://cityvisionmag.com/case-studies/the-unleashed-potential-of-public-parks",
+      "citation_number": 6,
+      "text": "Dr Marion Waters knows that great amenity horticulture is visual and imaginative. At Jones, Fisher and Curtis, she harnesses her background in production science to visualize usable, beautiful spaces for DJ’s public parks. Marion frequently organizes seasonal walking tours to showcase the latest plantings. Colleagues note her knack for making complex projects approachable and engaging for the community."
+    },
+    "7": {
+      "url": "https://www.djprofessionalwomen.com/profiles/marion-waters",
+      "citation_number": 7,
+      "text": "Dr Marion Waters holds the amenity horticulturist post at Jones, Fisher and Curtis in DJ and is known for her fully-configurable landscape strategies. After earning her BS in Production from Long-Perkins University, Marion started her career designing healing gardens at medical centers. Her upcycling workshops for local schools have inspired dozens of children to connect with nature. She is also an advocate for inclusive, accessible parks."
+    },
+    "8": {
+      "url": "https://gardentrailblazers.org/speakers/dr-marion-waters-2024",
+      "citation_number": 8,
+      "text": "As a featured speaker at this year's Garden Trailblazers conference, Dr Marion Waters from DJ outlined her latest research on visualization in horticulture. Currently with Jones, Fisher and Curtis, Marion integrates digital modeling into the early stages of amenity park design. She credits her global research trip to Japan’s urban gardens for shaping her perspective. Her session was lauded for providing practical advice for municipalities looking to modernize green spaces."
+    }
+  }
+}

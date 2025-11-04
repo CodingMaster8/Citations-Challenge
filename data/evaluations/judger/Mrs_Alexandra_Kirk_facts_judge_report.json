@@ -1,0 +1,141 @@
+{
+  "entity_name": "Mrs Alexandra Kirk",
+  "evaluation_date": "2025-11-04T01:10:48.719533",
+  "total_facts": 16,
+  "accurately_cited": 15,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 26-year-old Arts Administrator based in East Dennisburgh,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] confirms that Alexandra Kirk works as an Arts Administrator based in East Dennisburgh, SR. Source [6] explicitly states that she is 26 years old and also identifies her as an Arts Administrator in East Dennisburgh. Together, these sources directly support all components of the fact: her age (26), occupation (Arts Administrator), and location (East Dennisburgh). There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She currently works for Dawson and Sons,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 6, and 8) explicitly state that Alexandra Kirk works at Dawson and Sons, often describing her as an Arts Administrator or core member of the administration team. The language in each source is present-tense, indicating current employment. There are no contradictions or irrelevant citations. Therefore, the fact that she currently works for Dawson and Sons is fully supported by the provided sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "where she has led the implementation of new art installation projects and high-profile art auctions,",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [4] confirms that Alexandra Kirk has managed several high-profile art auctions, which supports part of the claim. However, there is no mention of her leading the implementation of new art installation projects. Therefore, the citation only partially supports the fact and does not sufficiently verify the entire statement.",
+      "missing_support": [
+        "led the implementation of new art installation projects"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "as well as helped streamline the delivery of major art fairs and annual exhibitions.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [8] explicitly states that Alexandra Kirk has helped streamline the delivery of major art fairs, directly supporting that portion of the fact. Source [3] mentions that she helped launch two new annual exhibitions, which supports the 'annual exhibitions' part of the claim. Together, the two sources sufficiently and accurately support the full fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Alexandra earned her BS from Ross,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Alexandra Kirk earned her BS from Ross, which directly supports the fact. The source clearly attributes the degree and institution to Alexandra, matching the claim without contradiction or ambiguity.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Ward and Brown University,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 5, and 7) explicitly mention that Alexandra Kirk studied or graduated from 'Ross, Ward and Brown University.' This directly supports the fact that she is associated with 'Ward and Brown University.' While the sources include 'Ross' as part of the full institution name, the portion 'Ward and Brown University' is consistently present and accurately supported by all citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "specializing in Buyer studies.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Mrs Alexandra Kirk has a background in Buyer studies from Ross, Ward and Brown University. This directly supports the claim that she specializes in Buyer studies. There are no contradictions or missing elements related to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "she has focused on scaling creative projects,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources explicitly describe Alexandra Kirk\u2019s focus on scaling or expanding creative or artistic projects. Source [1] states she 'thrives on scaling creative projects efficiently.' Source [4] quotes her discussing 'finding new ways to scale artistic events for broad audiences.' Source [5] mentions her 'interest in project scalability.' These statements directly and consistently support the claim that she has focused on scaling creative projects.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "operational efficiency,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Alexandra Kirk focuses on operational efficiency in her role at Dawson and Sons. This directly supports the fact being verified. There are no contradictions or missing elements, and the citation clearly provides sufficient evidence for the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "and modernizing event planning strategies,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Alexandra Kirk has led several initiatives to help the company modernize its event planning strategies. This directly supports the fact that she is involved in modernizing event planning strategies. The citation is specific and unambiguous, and no part of the fact is unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "including the integration of digital ticketing and tech-forward workflow solutions.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly mentions that Alexandra Kirk is interested in using tech-forward solutions to improve workflow, which supports the 'tech-forward workflow solutions' part of the fact. Source [8] states that she champions digital ticketing initiatives, directly supporting the 'integration of digital ticketing' portion. Together, these citations sufficiently and accurately support the full fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Alexandra played a key role in last autumn\u2019s gallery renovation and has launched initiatives such as new annual exhibitions that have drawn record attendance.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Alexandra Kirk was dedicated to seamless delivery during last autumn\u2019s gallery renovation, confirming her key role in that project. Source [3] reports that she helped launch two new annual exhibitions that drew record attendance, directly supporting the second part of the fact. Together, these citations fully substantiate both elements of the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "She volunteers with a local arts education nonprofit and has completed a certificate in nonprofit management.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Alexandra Kirk volunteers with a local arts education nonprofit, directly supporting the first part of the fact. Source [6] clearly mentions that she completed a certificate in nonprofit management last spring, supporting the second part. Together, the two sources fully and accurately substantiate the entire fact without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "Alexandra is active in the East Dennisburgh community,",
+      "is_accurately_cited": true,
+      "reasoning": "Multiple sources explicitly connect Alexandra Kirk to East Dennisburgh and describe her active involvement in the local arts and creative community. Source [3] states that her administrative strategies are reshaping East Dennisburgh's creative scene, directly indicating community engagement. Source [5] mentions that she grew up in East Dennisburgh and is fostering connections among creative communities there. Source [6] identifies her as working in East Dennisburgh and being dedicated to local arts projects. Together, these sources sufficiently support the claim that she is active in the East Dennisburgh community.",
+      "missing_support": [],
+      "excess_citations": [
+        2,
+        7
+      ]
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "hosts panel discussions for the regional arts council,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [8] explicitly states that Alexandra Kirk recently hosted a panel discussion on sustainable event practices for the regional arts council. This directly supports the claim that she hosts panel discussions for the regional arts council. While the source mentions a specific instance rather than an ongoing role, it still provides sufficient evidence that she has hosted such discussions.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "and is planning a mentorship program for emerging arts administrators.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Alexandra Kirk\u2019s next big goal is launching a mentorship program for emerging arts administrators in the region. This directly supports the claim that she is planning such a program. The phrasing 'next big goal' clearly indicates a plan or intention, which aligns with 'is planning' in the fact. No parts of the fact are unsupported, and the citation directly addresses the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

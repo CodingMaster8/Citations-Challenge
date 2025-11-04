@@ -1,0 +1,266 @@
+{
+  "entity_id": "marine_cohen",
+  "entity_name": "Marine Cohen",
+  "evaluation_date": "2025-11-04T01:06:44.648290",
+  "total_facts": 17,
+  "verified_facts": 15,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Marine Cohen,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/marine-cohen-a6b234",
+        "https://www.david-solutions.jp/blog/integration-experts-marine-cohen",
+        "https://www.japanbusinesstimes.jp/articles/2024/05/07/marine-cohen-david-consultant-innovation",
+        "https://www.expertintegration.com/interviews/2024/04/15/marine-cohen-david",
+        "https://www.japan-hr-connect.jp/community/marine-cohen-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on August 12,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1965,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a consultant en solutions intégrées at David,",
+      "validated_sources": [
+        1,
+        2,
+        6
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/marine-cohen-a6b234",
+        "https://www.david-solutions.jp/blog/integration-experts-marine-cohen",
+        "https://www.japan-hr-connect.jp/community/marine-cohen-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "currently based in Japan.",
+      "validated_sources": [
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/marine-cohen-a6b234",
+        "https://www.techleaderspodcast.jp/episodes/marine-cohen-integrated-solutions",
+        "https://www.expertintegration.com/interviews/2024/04/15/marine-cohen-david",
+        "https://www.tokyoindustrynews.jp/2024/06/feature-marine-cohen-consultant-david",
+        "https://www.bruneaualumni.net/profiles/marine-cohen"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She holds a Bachelor of Science in conducteur from Bruneau University.",
+      "validated_sources": [
+        1,
+        8
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/marine-cohen-a6b234",
+        "https://www.bruneaualumni.net/profiles/marine-cohen"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Cohen began her professional career in France before relocating to Japan approximately twenty years ago.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.expertintegration.com/interviews/2024/04/15/marine-cohen-david"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "With over thirty years of industry experience,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/marine-cohen-a6b234"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "she specializes in integrated solution consulting,",
+      "validated_sources": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/marine-cohen-a6b234",
+        "https://www.david-solutions.jp/blog/integration-experts-marine-cohen",
+        "https://www.expertintegration.com/interviews/2024/04/15/marine-cohen-david",
+        "https://www.japan-hr-connect.jp/community/marine-cohen-spotlight",
+        "https://www.tokyoindustrynews.jp/2024/06/feature-marine-cohen-consultant-david"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "focusing on process integration and operational maximization for clients.",
+      "validated_sources": [
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.techleaderspodcast.jp/episodes/marine-cohen-integrated-solutions",
+        "https://www.japan-hr-connect.jp/community/marine-cohen-spotlight",
+        "https://www.tokyoindustrynews.jp/2024/06/feature-marine-cohen-consultant-david"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "She has led numerous complex deployments at David,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.david-solutions.jp/blog/integration-experts-marine-cohen"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "including spearheading a cross-industry partnership to digitalize legacy logistics systems in the Japanese market.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.japanbusinesstimes.jp/articles/2024/05/07/marine-cohen-david-consultant-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Cohen is fluent in both English and Japanese and participates actively in local business strategy groups and Tokyo tech meetups.",
+      "validated_sources": [
+        1,
+        7
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/marine-cohen-a6b234",
+        "https://www.tokyoindustrynews.jp/2024/06/feature-marine-cohen-consultant-david"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She is also involved in mentoring junior consultants,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.david-solutions.jp/blog/integration-experts-marine-cohen"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "leading internal workshops,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.david-solutions.jp/blog/integration-experts-marine-cohen"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "guest lecturing at Kyoto Tech,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.expertintegration.com/interviews/2024/04/15/marine-cohen-david"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "and organizing professional networking events for alumni in Tokyo.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://www.bruneaualumni.net/profiles/marine-cohen"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://jp.linkedin.com/in/marine-cohen-a6b234",
+      "citation_number": 1,
+      "text": "Marine Cohen is a seasoned consultant en solutions intégrées at David, leveraging over three decades of hands-on experience in the industry. After graduating with a BS in conducteur from Bruneau University, Marine built a reputation for streamlining processes and championing tech-enabled workflows. Based in Japan, Marine actively participates in local business strategy groups, with a special focus on integration and operational maximization. Colleagues praise her fluency in both English and Japanese, a skill she believes is essential for successful cross-cultural project management."
+    },
+    "2": {
+      "url": "https://www.david-solutions.jp/blog/integration-experts-marine-cohen",
+      "citation_number": 2,
+      "text": "At David, we are proud to highlight the contributions of Marine Cohen, consultant en solutions intégrées, who has been instrumental in several of our most complex deployments. Marine's passion for integration goes beyond technology; she ensures that every solution fits seamlessly into clients’ daily routines. She is known for guiding teams through transitions with patience and creativity. Marine enjoys mentoring junior consultants and frequently leads our \"Maximize Your Impact\" internal workshops."
+    },
+    "3": {
+      "url": "https://www.japanbusinesstimes.jp/articles/2024/05/07/marine-cohen-david-consultant-innovation",
+      "citation_number": 3,
+      "text": "According to industry insiders, Marine Cohen is a driving force behind David's integration successes in the Japanese market. With a background in conducting multidisciplinary project management, Cohen is praised for her holistic approach, merging technical and operational excellence. Her clients say she brings an unmatched attention to detail to every engagement. Recently, she spearheaded a cross-industry partnership aimed at digitalizing legacy logistics systems."
+    },
+    "4": {
+      "url": "https://www.techleaderspodcast.jp/episodes/marine-cohen-integrated-solutions",
+      "citation_number": 4,
+      "text": "Host: 'So, Marine Cohen, what motivates you to keep pushing boundaries in your field?' Marine: 'For me, it’s about helping organizations maximize their resources through smart integration—making complex systems actually work together to produce real value. My years at David have shown me that the best solutions are those that adapt to people’s real needs. I’m excited by projects where I can collaborate with diverse teams, especially here in Japan.' Marine also spoke about her hobby of hiking in the Tama Hills as a source of inspiration."
+    },
+    "5": {
+      "url": "https://www.expertintegration.com/interviews/2024/04/15/marine-cohen-david",
+      "citation_number": 5,
+      "text": "Marine Cohen of David brings deep expertise to every integration project she leads. A graduate of Bruneau University, Cohen began her career in France before relocating to Japan two decades ago. She believes that continuous learning—whether it’s about the newest software platforms or change management—is vital for success. Outside of work, Marine volunteers as a guest lecturer at Kyoto Tech, helping students understand the practicalities of integrated solutions."
+    },
+    "6": {
+      "url": "https://www.japan-hr-connect.jp/community/marine-cohen-spotlight",
+      "citation_number": 6,
+      "text": "This month, we spotlight Marine Cohen, an expert in integrated solution consulting at David. Marine's unique blend of technical background and interpersonal savvy has made her a trusted advisor for multinational teams. She's especially interested in maximizing team efficiency through smart process integration. Recently, Marine organized a bilingual workshop on collaborative decision-making for leaders from several major Tokyo firms."
+    },
+    "7": {
+      "url": "https://www.tokyoindustrynews.jp/2024/06/feature-marine-cohen-consultant-david",
+      "citation_number": 7,
+      "text": "At 60, Marine Cohen continues to break new ground in integrated solution consultancy at David. She credits her early education in conduction at Bruneau University for sparking her interest in systemic thinking. Marine is a familiar face at Tokyo tech meetups, where she shares best practices for aligning IT and business goals. Her recent article on leveraging AI in process integration sparked wide discussion among local professionals."
+    },
+    "8": {
+      "url": "https://www.bruneaualumni.net/profiles/marine-cohen",
+      "citation_number": 8,
+      "text": "Marine Cohen, an alumna of Bruneau University's BS in conducteur program, exemplifies lifelong learning and adaptability. With a thriving career as a consultant en solutions intégrées at David in Japan, Marine stays at the forefront of integration trends. Her professional interests center on maximizing the value of existing infrastructures through innovative thinking. In her spare time, Marine explores culinary arts and hosts monthly networking dinners for fellow alumni in Tokyo."
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "entity_name": "Patricia Jones",
+  "evaluation_date": "2025-11-04T01:08:38.418557",
+  "total_facts": 15,
+  "accurately_cited": 15,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 34-year-old microbiologist based in Brownbury,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Patricia Jones is 34 years old, works as a microbiologist at Walker-Khan in Brownbury. Sources [1] and [3] both confirm that she is a microbiologist based in Brownbury, though they do not mention her age. Together, the citations fully support all elements of the fact: her age (from [5]), her profession (from [1], [3], [5]), and her location (from [1], [3], [5]).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She currently works at Walker-Khan as a Microbiologist",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [3], [4], and [5]) explicitly identify Patricia Jones as a Microbiologist at Walker-Khan. Each source uses present-tense language such as 'currently a Microbiologist at Walker-Khan' or 'now at Walker-Khan,' indicating her current employment status. There are no contradictions or missing elements relative to the fact. The citations consistently support both her role and her employer.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "where she specializes in streamlining deployment processes for new laboratory methodologies and optimizing lab technologies.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Patricia Jones specializes in streamlining deployment processes for new laboratory methodologies. Source [5] confirms that she focuses on deploying and optimizing lab technologies. Together, these citations directly support both components of the fact \u2014 her specialization in streamlining deployment processes and her focus on optimizing lab technologies. There are no contradictions or unsupported elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Patricia holds a bachelor's degree from Ali,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 4, and 5) consistently state that Patricia Jones studied or holds a bachelor's degree from Ali, Edwards and Moore University. Source [1] explicitly mentions she holds a bachelor's degree from that institution, while sources [2], [4], and [5] confirm her education there. The fact as written is slightly truncated ('from Ali,'), but the intended meaning is clearly supported by the sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Edwards and Moore University",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [2], [4], [5]) explicitly state that Patricia Jones studied at or holds a degree from Ali, Edwards and Moore University. This directly supports the fact that she is associated with Edwards and Moore University. There are no contradictions or missing elements related to this fact, and all citations consistently reference the same institution.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "with a background in administrative sciences,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Patricia Jones has a background in administrative sciences from Ali, Edwards and Moore University. This directly supports the fact that she has a background in administrative sciences. There are no contradictions or missing elements relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "and was involved in the university\u2019s robotics club.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Patricia Jones credited her extracurricular involvement in the university\u2019s robotics club as an early inspiration for her focus on engineering solutions. This directly supports the claim that she was involved in the university\u2019s robotics club. The citation is both accurate and sufficient to verify the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "she has introduced open-source analytical tools",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Patricia Jones is spearheading her company's move towards open-source analytical tools, which directly supports the claim that she has introduced such tools. The phrasing 'spearheading the company\u2019s move towards open-source analytical tools' clearly implies her active role in introducing or implementing them. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "engineered workflows that have improved test accuracy and team collaboration,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Patricia Jones led efforts to engineer open-source workflows that improved test accuracy and team collaboration. This directly supports the fact as written, with no need for inference or additional evidence.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "and led a team focused on process innovation.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Patricia Jones is 'leading a team focused on process innovation,' which directly supports the claim that she led a team focused on process innovation. The wording in the source matches the fact closely, confirming that the citation accurately supports the statement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Patricia has organized an internal hackathon on sustainability in microbiology,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Patricia organized an internal hackathon focused on sustainability in microbiology. This directly supports the fact as written, including both the action (organized) and the topic (sustainability in microbiology). There are no discrepancies or missing elements between the fact and the source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "co-authored a paper on automation in microbial diagnostics",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Patricia Jones talked about her recent work co-authoring a paper on automation in microbial diagnostics. This directly supports the claim that she co-authored such a paper. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "and frequently contributes to technical forums on process engineering.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Patricia Jones 'often contributes to technical forums on process engineering,' which directly supports the fact. The wording 'often contributes' aligns with 'frequently contributes,' and the topic 'technical forums on process engineering' matches exactly. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "She is an active member of several professional science organizations and regularly speaks at regional science events.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Patricia Jones is an active member of several professional science organizations, directly supporting the first part of the fact. Source [3] states that she is a frequent speaker at regional science events, directly supporting the second part. Both parts of the fact are clearly and specifically supported by the cited sources, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "Patricia supports STEM initiatives in local schools and maintains involvement with her university mentorship program.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Patricia supports STEM initiatives in local schools, directly confirming the first part of the fact. Source [5] clearly mentions that she stays connected with her university mentorship program, supporting the second part. Both elements of the fact are directly supported by the cited sources, and there are no contradictions or missing details relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

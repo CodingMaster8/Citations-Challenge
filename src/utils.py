@@ -1,23 +1,91 @@
 import json
-from typing import List, Dict
+import logging
+from typing import List, Dict, Optional
+from pathlib import Path
 from src.models import Entity, EnrichedEntity
-from langchain_openai import OpenAIEmbeddings
+from src.config import SphinxConfig
 import os
+import asyncio
+
+logger = logging.getLogger(__name__)
 
 
 def load_entity(file_path: str) -> Entity:
-    """Load an entity profile from a JSON file and return an Entity model instance."""
-    with open(file_path, "r") as f:
-        profile = json.load(f)
-    return Entity(**profile)
+    """Load an entity profile from a JSON file and return an Entity model instance.
+    
+    Args:
+        file_path: Path to the JSON file containing entity data
+        
+    Returns:
+        Entity: Parsed entity model instance
+        
+    Raises:
+        FileNotFoundError: If the file doesn't exist
+        json.JSONDecodeError: If the file contains invalid JSON
+        ValueError: If the JSON doesn't match Entity schema
+    """
+    try:
+        path = Path(file_path)
+        if not path.exists():
+            raise FileNotFoundError(f"Entity file not found: {file_path}")
+        
+        with open(path, "r", encoding="utf-8") as f:
+            profile = json.load(f)
+        
+        return Entity(**profile)
+    except json.JSONDecodeError as e:
+        logger.error(f"Invalid JSON in {file_path}: {e}")
+        raise
+    except Exception as e:
+        logger.error(f"Failed to load entity from {file_path}: {e}")
+        raise
 
 
-def calculate_embedding(text: str) -> list[float]:
-    """Calculate the vector embedding for a given text using OpenAI embeddings."""
-    embedding_model = OpenAIEmbeddings()
-    embedding = embedding_model.embed_query(text)
-    return embedding
+def calculate_embedding(text: str, config: SphinxConfig) -> list[float]:
+    """Calculate the vector embedding for a given text using OpenAI embeddings.
+    
+    Args:
+        text: Text to embed
+        
+    Returns:
+        list[float]: Vector embedding
+        
+    Raises:
+        ValueError: If text is empty
+        Exception: If embedding calculation fails
+    """
+    if not text or not text.strip():
+        raise ValueError("Cannot calculate embedding for empty text")
+    
+    try:
+        embedding_model = config.embedding_model
+        embedding = embedding_model.embed_query(text)
+        return embedding
+    except Exception as e:
+        logger.error(f"Failed to calculate embedding for text: {text[:100]}... Error: {e}")
+        raise
 
+async def calculate_embeddings_batch(texts: List[str], config: SphinxConfig) -> List[list[float]]:
+    """Calculate embeddings for multiple texts in a single API call.
+    
+    Args:
+        texts: List of texts to embed
+        config: SphinxConfig with embedding model
+        
+    Returns:
+        List of embeddings in same order as texts
+    """
+    if not texts:
+        return []
+    
+    try:
+        # OpenAI supports batching up to 2048 texts per request
+        embedding_model = config.embedding_model
+        embeddings = await asyncio.to_thread(embedding_model.embed_documents, texts)
+        return embeddings
+    except Exception as e:
+        logger.error(f"Failed to calculate batch embeddings: {e}")
+        raise
 
 def save_enriched_entity(enriched_entity: EnrichedEntity, entity_name: str, folder_path: str) -> None:
     """Save an enriched entity to a JSON file.
@@ -26,17 +94,33 @@ def save_enriched_entity(enriched_entity: EnrichedEntity, entity_name: str, fold
         enriched_entity: EnrichedEntity model instance to save
         entity_name: Name of the entity (used for filename)
         folder_path: Folder path where the JSON file should be saved
+        
+    Raises:
+        OSError: If directory creation or file writing fails
+        ValueError: If entity_name is invalid
     """
+    if not entity_name or not entity_name.strip():
+        raise ValueError("Entity name cannot be empty")
     
-    # Create folder if it doesn't exist
-    os.makedirs(folder_path, exist_ok=True)
-    
-    # Create filename from entity name
-    filename = f"{entity_name.replace(' ', '_')}.json"
-    output_path = os.path.join(folder_path, filename)
-    
-    with open(output_path, "w") as f:
-        json.dump(enriched_entity.model_dump(), f, indent=2, ensure_ascii=False)
+    try:
+        # Create folder if it doesn't exist
+        os.makedirs(folder_path, exist_ok=True)
+        
+        # Create filename from entity name (sanitize filename)
+        safe_name = "".join(c if c.isalnum() or c in (' ', '_', '-') else '_' for c in entity_name)
+        filename = f"{safe_name.replace(' ', '_')}.json"
+        output_path = os.path.join(folder_path, filename)
+        
+        with open(output_path, "w", encoding="utf-8") as f:
+            json.dump(enriched_entity.model_dump(), f, indent=2, ensure_ascii=False)
+        
+        logger.info(f"Saved enriched entity to: {output_path}")
+    except OSError as e:
+        logger.error(f"Failed to save enriched entity {entity_name}: {e}")
+        raise
+    except Exception as e:
+        logger.error(f"Unexpected error saving entity {entity_name}: {e}")
+        raise
     
 
 def save_fact_source_mappings(

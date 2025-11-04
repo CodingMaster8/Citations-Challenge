@@ -1,0 +1,62 @@
+{
+  "entity_id": "鈴木_太一",
+  "entity_name": "鈴木 太一",
+  "evaluation_date": "2025-11-04T01:19:06.297346",
+  "total_facts": 2,
+  "verified_facts": 1,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "鈴木 太一（すずき たいち、1964年1月26日生、61歳）は、埼玉県印西市鳥越36丁目12番3号に在住し、荒川区を拠点として活動する合同会社小林鉱業のアナウンサーである。小林銀行株式会社大学で理系学部を卒業し、工学と演奏芸術の両分野を学んだ経歴を持つ。社内外で評価される産業リポートや現場レポートを多数担当し、特に鉱業分野におけるsyndicateのトレンド分析や温泉掘削プロジェクトの現場取材などが知られている。荒川区オフィスから最新の産業ニュースを発信し、テクニカルな知識と取材力で注目されている。日本語に加えて英語にも堪能で、地域向けラジオ番組のレギュラー出演やワークショップ講師の経験もある。過去には舞台演奏家として活動経験を持ち、現在も週末には地域の歴史研究サークルに参加し、古地図の収集を趣味としている。主な連絡先は電話番号89-5241-2320、メールアドレスysaito@example.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/taichi-suzuki-295a981b",
+        "https://kobayashi-mining.co.jp/blog/taichi-suzuki-perspectives",
+        "https://news.nikkei.com/people/2024/taichi-suzuki",
+        "https://podcasts.apple.com/jp/podcast/mining-lives-episode35",
+        "https://tokyo-news.net/feature/2024/taichi-suzuki-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "netである。",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://jp.linkedin.com/in/taichi-suzuki-295a981b",
+      "citation_number": 1,
+      "text": "鈴木 太一 is a seasoned announcer at 合同会社小林鉱業, based in 荒川区. With a background in エンジニア演奏家 from 小林銀行株式会社 University, he brings a unique blend of technical expertise and communication skills to his role. Taichi’s fascination with complex syndicate structures has led to some insightful coverage in his recent broadcasts. He is fluent in both Japanese and conversational English, regularly volunteering as a guest lecturer for local radio workshops."
+    },
+    "2": {
+      "url": "https://kobayashi-mining.co.jp/blog/taichi-suzuki-perspectives",
+      "citation_number": 2,
+      "text": "社内アナウンサーの鈴木 太一は、荒川区オフィスから最新の産業ニュースをお届けしています。エンジニアリングと演奏芸術を融合した学歴を持ち、異色の視点で話題を深堀りするのが鈴木の魅力です。最近、鉱業分野での『syndicate』のトレンドについて独自に取材し、社内外から高い評価を得ました。愛猫家でもあり、採掘現場の安全管理にも意欲的に取り組んでいます。"
+    },
+    "3": {
+      "url": "https://news.nikkei.com/people/2024/taichi-suzuki",
+      "citation_number": 3,
+      "text": "合同会社小林鉱業でアナウンサーとして活動する鈴木 太一氏は、技術的な知見と根気強い取材力で注目されています。小林銀行株式会社大学卒、工学と芸術の両方に精通する稀有な存在です。最近ではサステナビリティやイノベーションに関心を持ち、自ら実地調査を行うなど積極的な姿勢を見せています。過去には舞台演奏家としても活躍した経験があり、多才さが光ります。"
+    },
+    "5": {
+      "url": "https://podcasts.apple.com/jp/podcast/mining-lives-episode35",
+      "citation_number": 5,
+      "text": "『Mining Lives』第35回では、合同会社小林鉱業のアナウンサー鈴木 太一さんにご登場いただきました。鈴木さんは小林銀行株式会社大学でエンジニア演奏家として学び、その経験を活かしてユニークな視点から業界の最新動向を発信しています。「私が興味をもったのは“exploit”という技術です」と語り、技術と人の両方に深く切り込むトークが印象的でした。最近では温泉掘削プロジェクトの現場レポートも担当されました。"
+    },
+    "6": {
+      "url": "https://tokyo-news.net/feature/2024/taichi-suzuki-profile",
+      "citation_number": 6,
+      "text": "鈴木 太一さん（61）は荒川区を拠点に、合同会社小林鉱業でアナウンサーとして活躍中です。小林銀行株式会社大学での理系学部卒業後、同社に入社し、多彩な切り口の産業リポートを届けてきました。特に鉱業界におけるsyndicateの動向分析や独自取材が高く評価されています。週末は地域の歴史研究サークルに参加し、古地図の収集も趣味という一面を持っています。"
+    }
+  }
+}

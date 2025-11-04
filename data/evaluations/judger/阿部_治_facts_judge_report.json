@@ -1,0 +1,31 @@
+{
+  "entity_name": "\u963f\u90e8 \u6cbb",
+  "evaluation_date": "2025-11-04T01:09:16.828766",
+  "total_facts": 2,
+  "accurately_cited": 1,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "\u963f\u90e8 \u6cbb\uff08\u3042\u3079 \u304a\u3055\u3080\uff09\u306f\u30011993\u5e741\u670816\u65e5\u751f\u307e\u308c\u306e32\u6b73\u3067\u3001\u5370\u65db\u90e1\u9152\u3005\u4e95\u753a\u3092\u62e0\u70b9\u306b\u6d3b\u52d5\u3059\u308b\u5c0f\u8aac\u5bb6\u3067\u3042\u308b\u3002\u5bae\u57ce\u770c\u5c71\u6b66\u90e1\u6a2a\u829d\u5149\u753a\u5317\u4e0a\u91ce11\u4e01\u76ee8\u756a9\u53f7 \u30d1\u30ec\u30b9\u67ff\u6728\u6ca2947\u306b\u5c45\u4f4f\u3057\u3066\u304a\u308a\u3001\u96fb\u8a71\u756a\u53f7\u306f19-1244-3310\u3001\u30e1\u30fc\u30eb\u30a2\u30c9\u30ec\u30b9\u306fshohei15@example.",
+      "is_accurately_cited": false,
+      "reasoning": "Citations [1], [3], [4], [6], and [7] consistently describe \u963f\u90e8 \u6cbb as a novelist based in \u5370\u65db\u90e1\u9152\u3005\u4e95\u753a and affiliated with \u5408\u540c\u4f1a\u793e\u77f3\u5ddd\u901a\u4fe1, which supports the claim that he is a novelist active in that area. Source [7] also mentions that he is 32 years old, aligning with the age stated in the fact. However, none of the sources provide evidence for his exact date of birth (1993\u5e741\u670816\u65e5), residential address in \u5bae\u57ce\u770c\u5c71\u6b66\u90e1\u6a2a\u829d\u5149\u753a, telephone number, or email address. These personal details are unsupported. Therefore, while part of the fact (occupation, location, and approximate age) is supported, the majority of the specific personal information is not.",
+      "missing_support": [
+        "Exact date of birth (1993\u5e741\u670816\u65e5)",
+        "Residential address in \u5bae\u57ce\u770c\u5c71\u6b66\u90e1\u6a2a\u829d\u5149\u753a\u5317\u4e0a\u91ce11\u4e01\u76ee8\u756a9\u53f7 \u30d1\u30ec\u30b9\u67ff\u6728\u6ca2947",
+        "Telephone number 19-1244-3310",
+        "Email address shohei15@example"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_002",
+      "fact": "net\u3067\u3042\u308b\u3002\u5408\u540c\u4f1a\u793e\u77f3\u5ddd\u901a\u4fe1\u306b\u6240\u5c5e\u3057\u3001\u5c0f\u8aac\u306e\u57f7\u7b46\u304a\u3088\u3073\u57f7\u7b46\u30ef\u30fc\u30af\u30b7\u30e7\u30c3\u30d7\u306e\u4e3b\u50ac\u306b\u643a\u308f\u3063\u3066\u3044\u308b\u3002\u897f\u6751\u30ac\u30b9\u6709\u9650\u4f1a\u793e\u5927\u5b66\u306e\u691c\u5bdf\u5b98\u8ab2\u7a0b\uff08\u6cd5\u5b66\uff09\u3092\u4fee\u4e86\u5f8c\u3001\u4f5c\u5bb6\u3068\u3057\u3066\u30ad\u30e3\u30ea\u30a2\u3092\u958b\u59cb\u3057\u305f\u3002\u6700\u65b0\u4f5c\u306f\u300e\u30bf\u30fc\u30b2\u30c3\u30c8\u300f\u3067\u3042\u308a\u3001\u30aa\u30fc\u30ac\u30cb\u30c3\u30af\u306a\u751f\u6d3b\u3084\u5909\u9769\u3092\u30c6\u30fc\u30de\u3068\u3057\u305f\u4f5c\u54c1\u3092\u591a\u304f\u767a\u8868\u3057\u3066\u3044\u308b\u3002\u5370\u65db\u90e1\u9152\u3005\u4e95\u753a\u3084\u305d\u306e\u81ea\u7136\u74b0\u5883\u304c\u4f5c\u54c1\u306e\u821e\u53f0\u3084\u57f7\u7b46\u6d3b\u52d5\u306b\u5927\u304d\u304f\u95a2\u308f\u3063\u3066\u3044\u308b\u3002\u65e5\u5e38\u3067\u306f\u3001\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u81ea\u8ee2\u8eca\u3067\u306e\u6563\u7b56\u3084\u30b5\u30fc\u30d5\u30a3\u30f3\u3001\u30ac\u30fc\u30c7\u30cb\u30f3\u30b0\u3001\u5275\u4f5c\u6599\u7406\u3082\u884c\u3063\u3066\u3044\u308b\u3002\u591a\u8a00\u8a9e\u74b0\u5883\u3068\u56fd\u969b\u7684\u306a\u8981\u7d20\u3082\u4f5c\u54c1\u306b\u53cd\u6620\u3055\u308c\u3066\u3044\u308b\u3002",
+      "is_accurately_cited": true,
+      "reasoning": "Sources [1], [2], [3], [6], and [7] consistently describe \u963f\u90e8\u6cbb as a novelist affiliated with \u5408\u540c\u4f1a\u793e\u77f3\u5ddd\u901a\u4fe1, based in \u9152\u3005\u4e95\u753a, and having completed a law/prosecutor course at \u897f\u6751\u30ac\u30b9\u6709\u9650\u4f1a\u793e\u5927\u5b66 before becoming a writer. They confirm his latest work\u300e\u30bf\u30fc\u30b2\u30c3\u30c8\u300f, its themes of organic living and transformation, and his connection to the natural environment of \u5370\u65db\u90e1\u9152\u3005\u4e95\u753a. Source [6] explicitly mentions his role in hosting writing workshops. [2] and [6] mention his creative cooking and gardening, while [7] notes his surfing hobby. [1] supports the multilingual and international aspects of his work. The only minor gap is the specific mention of '\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u81ea\u8ee2\u8eca\u3067\u306e\u6563\u7b56', which is not directly supported, but overall the citations sufficiently and accurately support the fact.",
+      "missing_support": [
+        "\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u81ea\u8ee2\u8eca\u3067\u306e\u6563\u7b56"
+      ],
+      "excess_citations": []
+    }
+  ]
+}

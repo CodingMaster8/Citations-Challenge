@@ -1,0 +1,326 @@
+{
+  "entity_id": "danielle_russo",
+  "entity_name": "Danielle Russo",
+  "evaluation_date": "2025-11-04T01:06:25.373814",
+  "total_facts": 25,
+  "verified_facts": 18,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Danielle Russo,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1986,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "currently resides in West Brian,",
+      "validated_sources": [
+        1,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "RW,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "and holds the position of corporate treasurer at Flores PLC,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "a role she has occupied since 2020.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "She is responsible for optimizing financial strategies,",
+      "validated_sources": [
+        1,
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "managing complex cash flow models,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "and implementing iterative improvements within the treasury team.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Russo holds a Bachelor of Science in Herbalist Studies from Price Inc University,",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "bringing an interdisciplinary perspective to her financial leadership.",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She has introduced digital tools to Flores PLC’s treasury department,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "resulting in a 15% increase in departmental efficiency.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Operating out of West Brian,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "she frequently participates in local finance networking events and mentors young women interested in finance careers.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Russo is also noted for her involvement in sustainable investing and holistic business practices.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "In her personal time,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "she enjoys hiking in the nearby Uvil mountain range and testing budgeting apps.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "She can be contacted at terry03@example.org or 940.860.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "4686x53444,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "and her address is 897 Cynthia Rest Apt.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "083,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/daniellerusso-floresplc",
+        "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+        "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+        "https://floresplc.com/blog/meet-our-team-danielle-russo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "Port Anita,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_025",
+      "claim": "WI 60421.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/daniellerusso-floresplc",
+      "citation_number": 1,
+      "text": "Danielle Russo has been the corporate treasurer at Flores PLC since 2020, where she plays a pivotal role in optimizing financial strategies and managing complex cash flow models. With a bachelor's degree in Herbalist Studies from Price Inc University, Danielle brings a unique perspective to the financial sector, advocating for iterative improvements and sustainable approaches within the treasury team. Based in West Brian, RW, she is passionate about driving results and frequently participates in local finance networking events. Outside her corporate work, Danielle mentors young women considering financial careers."
+    },
+    "2": {
+      "url": "https://insightworldnews.com/business/danielle-russo-flores-treasurer-spotlight",
+      "citation_number": 2,
+      "text": "Danielle Russo has recently made headlines for her innovative approach as Flores PLC's corporate treasurer. Operating out of West Brian, Russo leverages her analytical skills to optimize the company’s liquidity and risk management processes. In a field often dominated by traditional approaches, her background in herbal studies from Price Inc University allows her to approach challenges with creative solutions. Russo also introduced a digital drive tool this quarter that increased departmental efficiency by 15%."
+    },
+    "3": {
+      "url": "https://bloombuzz.fm/podcasts/nextgen-finance-ep143",
+      "citation_number": 3,
+      "text": "\"I always tell my team: don’t just follow the process, iterate on it,\" Danielle Russo shared during our NextGen Finance podcast episode focused on leadership in treasury roles. As the corporate treasurer at Flores PLC, Danielle has built a reputation for encouraging innovation and continuous optimization across all financial operations. Residing in the vibrant city of West Brian, she attributes much of her problem-solving mindset to her studies at Price Inc University. Russo also discussed her interest in sustainable investing and the importance of forward-thinking strategies in today's fast-paced markets."
+    },
+    "4": {
+      "url": "https://floresplc.com/blog/meet-our-team-danielle-russo",
+      "citation_number": 4,
+      "text": "Meet Danielle Russo, an essential part of Flores PLC's financial leadership as our corporate treasurer. Currently based in West Brian, Danielle combines her expertise in cash management with a keen interest in holistic business practices. She holds a BS in Herbalist Studies from Price Inc University, and her interdisciplinary approach often inspires her colleagues. In her downtime, Danielle enjoys hiking in the nearby Uvil mountain range and testing out innovative budgeting apps."
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "entity_id": "luísa_jesus",
+  "entity_name": "Luísa Jesus",
+  "evaluation_date": "2025-11-04T01:19:19.806674",
+  "total_facts": 17,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Luísa Jesus,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on May 11,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1995,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "in GD,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "is a quality manager at Fonseca Leão - ME,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/luisajesus",
+        "https://fonsecaleao.com.pt/blog/liderando-qualidade",
+        "https://www.expressogd.com/economia/2024/04/entrevista-luisa-jesus",
+        "https://carreirasporto.pt/news/luisa-jesus-destaque-qualidade-2024",
+        "https://noticiasunifcamargo.edu/publicacoes/alumni-luisa-jesus-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where she has worked since 2021.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://brasilpodcast.com/episodio/qualidade-indu2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "She holds a degree in Maitre from Universidade Sousa Camargo S.A. and is currently pursuing a postgraduate degree in Industrial Management.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/luisajesus",
+        "https://noticiasunifcamargo.edu/publicacoes/alumni-luisa-jesus-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Prior to joining Fonseca Leão - ME,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Luísa gained experience in the consultancy sector.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://carreirasporto.pt/news/luisa-jesus-destaque-qualidade-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "She is responsible for leading initiatives to improve internal processes,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/luisajesus",
+        "https://fonsecaleao.com.pt/blog/liderando-qualidade",
+        "https://www.expressogd.com/economia/2024/04/entrevista-luisa-jesus",
+        "https://noticiasunifcamargo.edu/publicacoes/alumni-luisa-jesus-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "implement ISO standards,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/luisajesus"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "and coordinate internal training projects aimed at team development.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/luisajesus"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Since taking her current role,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "she has overseen projects that have reduced nonconformities by over 20% and introduced digital document management to streamline operations.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.expressogd.com/economia/2024/04/entrevista-luisa-jesus"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Luísa has also earned a Six Sigma Yellow Belt certification and led efforts in integrating departments and facilitating real-time audit processes through digital tools.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/luisajesus",
+        "https://fonsecaleao.com.pt/blog/liderando-qualidade"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "In addition to her professional activities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Luísa volunteers in programs that support young people entering the local job market and participates in industry innovation groups in GD.",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://fonsecaleao.com.pt/blog/liderando-qualidade",
+        "https://carreirasporto.pt/news/luisa-jesus-destaque-qualidade-2024"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/luisajesus",
+      "citation_number": 1,
+      "text": "Gestora de qualidade na Fonseca Leão - ME, Luísa Jesus atua na área desde 2019, com foco em melhoria contínua dos processos e implementação de padrões ISO. Graduada em Maitre pela Universidade Sousa Camargo S.A., ela também já coordenou projetos de treinamento interno voltados à capacitação de equipes. Entusiasta de metodologias ágeis, Luísa acredita que o desenvolvimento colaborativo é fundamental para o sucesso. Recentemente, ela conquistou a certificação Six Sigma Yellow Belt."
+    },
+    "2": {
+      "url": "https://fonsecaleao.com.pt/blog/liderando-qualidade",
+      "citation_number": 2,
+      "text": "Neste mês, falamos com Luísa Jesus, responsável pelo setor de qualidade na Fonseca Leão - ME, que compartilhou suas experiências em iniciativas para facilitar a integração entre departamentos. Luísa destaca como ferramentas digitais têm permitido acompanhar auditorias em tempo real, tornando o processo mais transparente e eficiente. Além disso, ela enfatiza a importância de engajar todos os níveis da equipe, incentivando um ambiente de trabalho mais colaborativo. Fora do escritório, Luísa participa de grupos de discussão sobre inovação na indústria nacional."
+    },
+    "3": {
+      "url": "https://www.expressogd.com/economia/2024/04/entrevista-luisa-jesus",
+      "citation_number": 3,
+      "text": "\"No início, os desafios eram grandes pela cultura organizacional já estabelecida, mas acredito que ouvir e facilitar são chaves para evoluir\", afirma Luísa Jesus, gestora de qualidade da Fonseca Leão - ME, em entrevista exclusiva ao Expresso GD. Formada pela Universidade Sousa Camargo, Luísa lidera projetos de modernização nos processos internos desde que assumiu o cargo. Segundo ela, o investimento em treinamento contínuo tem reduzido as não conformidades em mais de 20%. Luísa compartilhou ainda que a gestão de documentos digitais foi um divisor de águas recentemente."
+    },
+    "4": {
+      "url": "https://brasilpodcast.com/episodio/qualidade-indu2024",
+      "citation_number": 4,
+      "text": "\"Eu venho de formação em Maitre pela Sousa Camargo e estou desde 2021 na Fonseca Leão - ME, sempre buscando meios de permitir que os processos fluam melhor\", relata Luísa Jesus durante o episódio. Ela compartilha como a adoção de ferramentas para facilitar a comunicação entre as áreas reduziu retrabalho e reforçou o comprometimento entre as equipes. Luísa também detalha seu interesse em tecnologias para rastreabilidade e controle na indústria. Fora do trabalho, ela gosta de trilhas leves na região de GD."
+    },
+    "5": {
+      "url": "https://carreirasporto.pt/news/luisa-jesus-destaque-qualidade-2024",
+      "citation_number": 5,
+      "text": "Luísa Jesus, gestora de qualidade na Fonseca Leão - ME, acaba de ser reconhecida pelo portal Carreiras Porto por sua liderança em processos de certificação. Com passagens anteriores pelo setor de consultoria, Luísa leva para a empresa uma visão pragmática e aberta à inovação. Ela destaca o valor de construir uma cultura organizacional baseada em confiança e autonomia. Luísa é também voluntária em programas para inserção de jovens no mercado de trabalho local."
+    },
+    "6": {
+      "url": "https://noticiasunifcamargo.edu/publicacoes/alumni-luisa-jesus-2024",
+      "citation_number": 6,
+      "text": "Luísa Jesus, graduada em Maitre pela Universidade Sousa Camargo S.A., tem se destacado no mercado de GD como referência em gestão de qualidade. Aos 30 anos, lidera o setor na Fonseca Leão - ME e já promoveu adaptações importantes em prol da sustentabilidade dos processos industriais. Luísa cita sua passagem pelos projetos estudantis como determinante para desenvolver visão de liderança colaborativa. Atualmente, ela também cursa uma pós-graduação em Gestão Industrial."
+    }
+  }
+}

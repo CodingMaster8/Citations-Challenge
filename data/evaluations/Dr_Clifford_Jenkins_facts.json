@@ -1,0 +1,205 @@
+{
+  "entity_id": "dr_clifford_jenkins",
+  "entity_name": "Dr Clifford Jenkins",
+  "evaluation_date": "2025-11-04T01:06:31.612087",
+  "total_facts": 16,
+  "verified_facts": 8,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Dr Clifford Jenkins (born 1966-10-11) is a mining surveyor based in South Louisemouth,",
+      "validated_sources": [
+        1,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clifford-jenkins-46215a/",
+        "https://industryexplained.com/interview/dr-clifford-jenkins-evans-goodwin-hodgson",
+        "https://marshallalumni.org/spotlight/alumnus-dr-clifford-jenkins"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "IQ.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "He is currently employed at Evans,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clifford-jenkins-46215a/",
+        "https://www.evansgoodwinhodgson.com/blog/team-member-spotlight-dr-clifford-jenkins",
+        "https://southlouisemouthchronicle.com/news/increased-mining-activity-calls-for-expert-surveyors",
+        "https://industryexplained.com/interview/dr-clifford-jenkins-evans-goodwin-hodgson",
+        "https://minetechpodcast.com/episodes/episode17-dr-jenkins-historic-innovations"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "Goodwin and Hodgson,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "where he has built a career of over 30 years in mining surveyance.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://marshallalumni.org/spotlight/alumnus-dr-clifford-jenkins"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Jenkins holds a BS in Analytical Studies from Marshall and Sons University.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clifford-jenkins-46215a/",
+        "https://marshallalumni.org/spotlight/alumnus-dr-clifford-jenkins"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "He is known for leading exploration projects in South Louisemouth and implementing advanced geospatial and multi-layer mapping techniques to ensure safety and precision in excavation.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.evansgoodwinhodgson.com/blog/team-member-spotlight-dr-clifford-jenkins",
+        "https://southlouisemouthchronicle.com/news/increased-mining-activity-calls-for-expert-surveyors"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Jenkins has contributed to company efforts by advocating digital surveying tools and collaborating with environmental consultants.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://southlouisemouthchronicle.com/news/increased-mining-activity-calls-for-expert-surveyors"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He is a member of the Regional Geological Society and participates in a mentorship program for apprentices.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clifford-jenkins-46215a/",
+        "https://industryexplained.com/interview/dr-clifford-jenkins-evans-goodwin-hodgson"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Outside his professional duties,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Jenkins organizes community outreach for STEM education and volunteers in local heritage preservation and ecological restoration initiatives.",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.evansgoodwinhodgson.com/blog/team-member-spotlight-dr-clifford-jenkins",
+        "https://minetechpodcast.com/episodes/episode17-dr-jenkins-historic-innovations"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "He resides at Flat 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Houghton viaduct,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Port Ireneton,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "B6W 8NY,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and can be contacted at (0131) 496 0467 or ccook@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/clifford-jenkins-46215a/",
+      "citation_number": 1,
+      "text": "Dr Clifford Jenkins is a seasoned mining surveyor at Evans, Goodwin and Hodgson, based in South Louisemouth. With a BS in Analytical Studies from Marshall and Sons University, Dr Jenkins brings analytical precision to every project. His colleagues often cite his commitment to innovative, multi-tiered surveying methods, and he's passionate about enabling teamwork across the department. Clifford is also an active member of the Regional Geological Society."
+    },
+    "2": {
+      "url": "https://www.evansgoodwinhodgson.com/blog/team-member-spotlight-dr-clifford-jenkins",
+      "citation_number": 2,
+      "text": "In this month's Team Member Spotlight, we introduce Dr Clifford Jenkins, an integral part of the Evans, Goodwin and Hodgson surveying team. Since joining us, Dr Jenkins has led several successful exploration projects in South Louisemouth, consistently extending our capabilities in geospatial analysis. Beyond his technical expertise, he frequently organizes community outreach efforts, inspiring local students to pursue STEM careers. We appreciate Dr Jenkins’s innovative spirit and dedication."
+    },
+    "3": {
+      "url": "https://southlouisemouthchronicle.com/news/increased-mining-activity-calls-for-expert-surveyors",
+      "citation_number": 3,
+      "text": "\"Our goal is to ensure safety and accuracy in every excavation,\" said Dr Clifford Jenkins of Evans, Goodwin and Hodgson, one of the leading surveyors overseeing recent operations near South Louisemouth. Drawing on his education from Marshall and Sons University, Jenkins employs advanced multi-layer mapping to mitigate environmental risk. Jenkins recently advocated for new digital tools in the field, a move welcomed by both management and contractors. Local leaders noted his ongoing collaboration with environmental consultants."
+    },
+    "4": {
+      "url": "https://industryexplained.com/interview/dr-clifford-jenkins-evans-goodwin-hodgson",
+      "citation_number": 4,
+      "text": "Interviewer: Dr Clifford Jenkins, as a mining surveyor at Evans, Goodwin and Hodgson, how do you stay current with technological advances?\nClifford Jenkins: A lot of it comes from my own curiosity and the continuous training we do here in South Louisemouth. I aim to extend our team's capabilities by leveraging both established and experimental approaches to surveying. I’m also part of a mentorship program that pairs senior staff with apprentices, which keeps the learning two-way."
+    },
+    "5": {
+      "url": "https://minetechpodcast.com/episodes/episode17-dr-jenkins-historic-innovations",
+      "citation_number": 5,
+      "text": "Host: Today, we're joined by Dr Clifford Jenkins from Evans, Goodwin and Hodgson. Clifford, you’ve been described as someone who enables dynamic collaboration within mining teams—can you share more about this?\nDr Jenkins: Definitely. Over the years, I’ve seen how multi-tiered workflows not only improve efficiency but also spark creativity among team members. My background in analytical studies has really influenced this perspective, and outside work, I volunteer in local heritage preservation."
+    },
+    "6": {
+      "url": "https://marshallalumni.org/spotlight/alumnus-dr-clifford-jenkins",
+      "citation_number": 6,
+      "text": "As a proud Marshall and Sons University alumnus, Dr Clifford Jenkins has built a 30+ year career in mining surveyance. Now 59 and based in South Louisemouth, IQ, he serves as a surveyor for Evans, Goodwin and Hodgson. Jenkins credits his early coursework in analytical techniques with shaping his methodical approach to field work. In his spare time, Clifford maintains a garden of native plants and often participates in ecological restoration initiatives."
+    }
+  }
+}

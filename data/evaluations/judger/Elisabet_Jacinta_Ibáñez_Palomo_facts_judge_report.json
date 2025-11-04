@@ -1,0 +1,114 @@
+{
+  "entity_name": "Elisabet Jacinta Ib\u00e1\u00f1ez Palomo",
+  "evaluation_date": "2025-11-04T01:08:40.146987",
+  "total_facts": 13,
+  "accurately_cited": 12,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 27-year-old specialist in pedagogical methods based in MU.",
+      "is_accurately_cited": true,
+      "reasoning": "The fact has three components: (1) Elisabet Jacinta Ib\u00e1\u00f1ez Palomo is a specialist in pedagogical methods, (2) she is based in MU, and (3) she is 27 years old. Source [1] and [6] confirm her role as 'Especialista en m\u00e9todos pedag\u00f3gicos' at Abascal & Asociados S.C.P. Sources [2] and [7] specify that she is based in the MU metropolitan area. Source [5] explicitly states that she is 27 years old. Together, these citations directly and sufficiently support all parts of the fact without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "She is currently employed as an Especialista en m\u00e9todos pedag\u00f3gicos at Abascal & Asociados S.C.P",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources ([1], [2], [6], and [7]) explicitly state that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo holds the position of 'Especialista en m\u00e9todos pedag\u00f3gicos' at Abascal & Asociados S.C.P. Source [2] mentions she was 'recently welcomed' to the firm, while [6] notes she has been in the role for the past year, both indicating current employment. None of the sources contradict this information. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where she designs and implements innovative educational strategies for enterprise-wide training.",
+      "is_accurately_cited": true,
+      "reasoning": "Sources [4], [5], [6], and [7] consistently describe Elisabet Jacinta Ib\u00e1\u00f1ez Palomo\u2019s role at Abascal & Asociados S.C.P. as one focused on designing and implementing innovative educational or pedagogical strategies across the organization. Source [4] mentions her designing programs that incentivize teacher engagement across the organization, [5] highlights her role in enterprise-wide educational innovation, [6] details her leadership in cross-functional training and data-driven learning strategies company-wide, and [7] emphasizes her integration of technology and learning analytics to revolutionize corporate training. Together, these sources sufficiently and accurately support the claim that she designs and implements innovative educational strategies for enterprise-wide training.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Elisabet holds a bachelor's degree in Representante from Inmobiliaria Pedro S.A. University.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo has a BS (bachelor's degree) in Representante from Inmobiliaria Pedro S.A. University. This directly supports all components of the fact: the degree type (bachelor's), the field (Representante), and the institution (Inmobiliaria Pedro S.A. University). There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "She has completed a certification in digital learning environments and is fluent in French.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo recently completed a certification in digital learning environments, directly supporting the first part of the fact. Source [5] clearly mentions that she is fluent in French, supporting the second part. Both components of the fact are directly confirmed by the cited sources, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "At Abascal & Asociados S.C.P,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 5, and 6) explicitly state that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo is affiliated with or works at Abascal & Asociados S.C.P. Each source directly mentions her role or activities within the firm, confirming the fact that she is at Abascal & Asociados S.C.P. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "she has led cross-functional training sessions",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo 'has led several cross-functional training sessions to incentivize knowledge sharing between departments.' This directly supports the claim that she has led cross-functional training sessions. The source clearly attributes this activity to her, leaving no ambiguity or missing elements in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "developed a digital toolkit for remote learning,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] includes a direct statement from Elisabet Jacinta Ib\u00e1\u00f1ez Palomo expressing excitement about 'our new digital toolkit, which aims to revolutionize remote learning.' This clearly indicates her involvement in developing a digital toolkit intended for remote learning, directly supporting the fact. There are no contradictions or missing elements in the citation relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "and initiated mentorship programs for junior team members.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo\u2019s collaborative approach resulted in a new mentorship initiative for junior team members. This directly supports the claim that she initiated mentorship programs for junior team members. The wording in the source aligns closely with the fact, and no part of the fact is unsupported or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Elisabet has also presented at the National EdTech Forum and is an active member of the regional EdTech Network.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo recently presented at the National EdTech Forum and that she is an active member of the regional EdTech Network. Both components of the fact are directly supported by the cited source, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Her work includes leveraging learning analytics to measure and improve corporate training outcomes",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo advocates for the use of learning analytics to revolutionize corporate training, which directly supports the claim that her work involves leveraging learning analytics to measure and improve corporate training outcomes. The phrasing in the source aligns closely with the fact\u2019s content, and no part of the fact extends beyond what is supported by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "as well as conducting workshop series on active learning techniques and enterprise-wide pilot projects to encourage critical thinking.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo previously led a workshop series on active learning techniques, directly supporting the first part of the fact. Source [3] mentions her recent enterprise-wide pilot project designed to encourage critical thinking, which supports the second part. Together, these two sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "she volunteers with a local youth mentorship program in the MU metropolitan area.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [3] explicitly states that Elisabet Jacinta Ib\u00e1\u00f1ez Palomo volunteers with a local youth mentorship program, which supports part of the claim. However, it does not mention that the program is located in the MU metropolitan area. Therefore, while the volunteering aspect is supported, the geographic detail is not verified by the citation.",
+      "missing_support": [
+        "location of the youth mentorship program (MU metropolitan area)"
+      ],
+      "excess_citations": []
+    }
+  ]
+}

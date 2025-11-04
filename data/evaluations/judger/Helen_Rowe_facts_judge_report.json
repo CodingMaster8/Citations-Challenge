@@ -1,0 +1,98 @@
+{
+  "entity_name": "Helen Rowe",
+  "evaluation_date": "2025-11-04T01:11:05.534511",
+  "total_facts": 11,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a toxicologist based in Lake Roy,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [3], [4], [6], [8]) explicitly identify Helen Rowe as a toxicologist and indicate that she is based in or resides in Lake Roy, Tennessee. Each source consistently supports both elements of the fact: her profession (toxicologist) and her location (Lake Roy). There are no contradictions or irrelevant citations, and the evidence is sufficient and direct.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She works as a senior toxicologist at Hardy-Johnson,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Helen Rowe serves as a senior toxicologist at Hardy-Johnson. This directly supports the fact without ambiguity or contradiction. All elements of the fact\u2014the position title and the employer\u2014are clearly confirmed by the cited source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "bringing over 15 years of experience to lead research in environmental chemical safety,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Helen Rowe 'leverages over 15 years of industry experience to lead research in environmental chemical safety.' This directly supports both components of the fact: the duration of experience (over 15 years) and the leadership role in research related to environmental chemical safety. There are no discrepancies or missing elements between the fact and the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "with a focus on programmable toxicology assessments and the impact of industrial byproducts on community health.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Helen Rowe specializes in programmable toxicology assessments, directly supporting the first part of the fact. Source [3] clearly notes that she focuses on the impact of industrial byproducts on community health, supporting the second part. Together, the two sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Rowe holds a Bachelor of Science in Energy from Smith,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Helen Rowe holds a Bachelor of Science in Energy from Smith, Smith and Foster University. Source [1] mentions she holds a BS in Energy from Smith, Smith and Foster University, and source [7] confirms she graduated with a Bachelor of Science in Energy from the same institution. Therefore, the fact is fully supported by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Smith and Foster University (Class of 2001).",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [7] explicitly states that Helen Rowe is an alumna of Smith and Foster University, Class of 2001. This directly supports both the institution name and the graduation year mentioned in the fact. There are no contradictions or missing elements relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "she has played a key role in optimizing data-driven workflows and has launched a pilot program for real-time lab analytics",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Helen Rowe has been integral in optimizing data-driven workflows and that her interest in innovation led to the launch of a pilot program for real-time lab analytics. These statements directly support both parts of the fact without requiring inference or extrapolation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "as well as developing advanced assessment protocols that have been adopted statewide.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Helen Rowe has introduced advanced assessment protocols that are now being adopted statewide. This directly supports the claim that she developed such protocols and that they have been adopted statewide. The wording in the source closely matches the fact, and no inference beyond what is stated is required.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Rowe also advises the Lake Roy Environmental Council and regularly collaborates with local schools and community organizations through science outreach initiatives.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Helen Rowe serves as an advisor to the Lake Roy Environmental Council, directly supporting the first part of the fact. Source [1] confirms that she actively participates in science-outreach programs for local schools, which supports the second part of the fact regarding collaboration with local schools and community organizations. Together, these sources sufficiently and accurately support all elements of the stated fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "She contributes professional articles on programmable toxicology practices and has presented her work at regional science conferences.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [8] confirms that Helen Rowe contributes articles on programmable toxicology practices, which supports the first part of the fact. However, there is no mention of her presenting work at regional science conferences. Therefore, the citation only partially supports the claim and does not provide sufficient evidence for the full statement.",
+      "missing_support": [
+        "Presented her work at regional science conferences"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "she volunteers at the community maker space and organizes public seminars on chemical safety at the Lake Roy library.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Helen Rowe volunteers at her community maker space, directly supporting the first part of the fact. Source [6] confirms that she frequently hosts public seminars on chemical safety at the local library in Lake Roy, which supports the second part. Both elements of the fact are clearly and directly supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

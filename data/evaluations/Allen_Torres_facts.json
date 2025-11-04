@@ -1,0 +1,199 @@
+{
+  "entity_id": "allen_torres",
+  "entity_name": "Allen Torres",
+  "evaluation_date": "2025-11-04T01:19:16.901847",
+  "total_facts": 16,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Allen Torres,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on May 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1991,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 34-year-old aeronautical engineer based in Bulgaria (BG).",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://newswings.bg/business/2024/03/allen-torres-jones-ltd-expansion",
+        "https://openflypodcast.com/episodes/ep42-allen-torres"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He has been employed at Jones Ltd for over five years,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/allen-torres-4228198b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "progressing within the company’s aeronautical engineering division.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/allen-torres-4228198b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Torres holds a Bachelor of Science in Planning from Davis-Mayo University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/allen-torres-4228198b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Since relocating to BG in 2019,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://newswings.bg/business/2024/03/allen-torres-jones-ltd-expansion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "he has played a key role in building partnerships with local suppliers and has contributed to Jones Ltd’s regional expansion efforts.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://newswings.bg/business/2024/03/allen-torres-jones-ltd-expansion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "His expertise includes rapid prototyping,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://openflypodcast.com/episodes/ep42-allen-torres"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "aircraft systems planning,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.jonesltd.com/blog/innovators-spotlight-allen-torres"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "and the implementation of modular assembly concepts to improve production output and efficiency.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://newswings.bg/business/2024/03/allen-torres-jones-ltd-expansion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Torres has participated in major upgrades to the company's UAV product line and developed an internal tool for streamlining cross-team communication.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.jonesltd.com/blog/innovators-spotlight-allen-torres",
+        "https://openflypodcast.com/episodes/ep42-allen-torres"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "He is also involved in mentoring new hires at Jones Ltd and has led internal knowledge-sharing sessions focused on innovative deployment strategies.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/allen-torres-4228198b",
+        "https://www.jonesltd.com/blog/innovators-spotlight-allen-torres"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Outside of work,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Torres volunteers at local schools in Bulgaria and participates in competitive chess tournaments.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/allen-torres-4228198b",
+        "https://openflypodcast.com/episodes/ep42-allen-torres"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/allen-torres-4228198b",
+      "citation_number": 1,
+      "text": "Allen Torres has been with Jones Ltd for over five years, steadily progressing within the aeronautical engineering division. He holds a Bachelor of Science in Planning from Davis-Mayo University, where he developed an analytical approach to complex systems. Allen is particularly interested in leveraging new methodologies to optimize aircraft manufacturing workflows, and he’s been an active participant in internal knowledge-sharing sessions focused on innovative deployment strategies. Outside of work, Allen occasionally volunteers at local schools in BG, inspiring young students to pursue STEM careers."
+    },
+    "2": {
+      "url": "https://newswings.bg/business/2024/03/allen-torres-jones-ltd-expansion",
+      "citation_number": 2,
+      "text": "In a recent interview regarding Jones Ltd’s regional expansion, aeronautical engineer Allen Torres discussed the firm’s commitment to down-sized, efficient production lines. 'By integrating modular assembly concepts,' Torres explained, 'we've significantly improved output rates without sacrificing quality.' Since relocating to BG in 2019, he has been instrumental in building partnerships with local suppliers. When not at work, Allen is known for organizing weekend hiking trips with colleagues to explore the nearby Rila Mountains."
+    },
+    "3": {
+      "url": "https://www.jonesltd.com/blog/innovators-spotlight-allen-torres",
+      "citation_number": 3,
+      "text": "This month’s Innovator’s Spotlight features Allen Torres, aeronautical engineer at Jones Ltd, whose expertise in aircraft systems planning has enabled the company to deploy agile solutions across global projects. With a strong educational foundation from Davis-Mayo University, Allen is always seeking opportunities to leverage technology for sustainable engineering. His colleagues note his knack for mentoring new hires, guiding them through both technical and project management challenges. Allen has also contributed to the development of an internal tool for streamlining cross-team communication."
+    },
+    "4": {
+      "url": "https://openflypodcast.com/episodes/ep42-allen-torres",
+      "citation_number": 4,
+      "text": "\"I think what drew me to aeronautical engineering was seeing how even down-sized teams, if leveraged right, can tackle huge challenges,\" shared Allen Torres, speaking candidly on OpenFly's 42nd episode. At Jones Ltd, Allen specializes in rapid prototyping and has worked on several major upgrades to their UAV product line. He credits his time at Davis-Mayo University not just for technical skills, but for teaching him the value of cross-disciplinary collaboration. Now based in BG, Allen also enjoys competitive chess, often participating in local tournaments."
+    }
+  }
+}

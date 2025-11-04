@@ -1,0 +1,108 @@
+{
+  "entity_name": "Karen Jackson",
+  "evaluation_date": "2025-11-04T01:09:52.859672",
+  "total_facts": 11,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Karen Jackson,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) consistently describe an individual named Karen Jackson, providing detailed information about her career, education, and location. Since the fact only identifies the name 'Karen Jackson,' the sources clearly confirm her existence and identity. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_003",
+      "fact": "1971,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources mention the year 1971 or provide any information that could confirm or relate to that date. The sources focus on Karen Jackson\u2019s career, education, and current work at Simpson LLC, but do not include any birth year, graduation year, or other temporal details that could support the fact '1971,'. Therefore, the fact is not supported by the provided citations.",
+      "missing_support": [
+        "1971"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She is a magazine journalist at Simpson LLC,",
+      "is_accurately_cited": true,
+      "reasoning": "Multiple sources explicitly identify Karen Jackson as a magazine journalist at Simpson LLC. Source [1] directly states she is an experienced magazine journalist at Simpson LLC. Source [4] also explicitly refers to her as a magazine journalist at Simpson LLC. Sources [2], [3], and [5] describe her as a journalist or writer at Simpson LLC, which is consistent with the claim. There are no contradictions, and all parts of the fact are supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "where she is recognized for her impactful reporting on health and wellness trends that directly affect her community.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Karen Jackson has been recognized with the Regional Excellence Award for her impactful reporting and that she frequently covers health and wellness trends directly affecting her community (West Anthonybury). This directly supports both the recognition and the subject matter described in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Jackson holds a Bachelor of Science in Health from Park Inc University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources ([2] and [5]) explicitly state that Karen Jackson has a BS in Health from Park Inc University. Source [2] mentions 'With a BS in Health from Park Inc University,' and source [5] refers to her as a 'Park Inc University alum' who graduated with a BS in Health. These statements directly confirm the degree type, field, and institution, fully supporting the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "where she also studied behavioral science.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Karen Jackson shared how her courses in behavioral science still influence her writing, which directly supports the claim that she studied behavioral science. The source clearly connects her educational background to behavioral science, satisfying the fact's requirement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "she contributes to the editorial department by implementing innovative and data-backed solutions and has played a role in mentoring new team members.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Karen Jackson is valued for her drive to innovate and implement practical solutions for the editorial department and that she mentors new members of the writing team. Source [5] reinforces her emphasis on creative thinking and data-backed decisions in journalism, confirming the 'innovative and data-backed solutions' aspect. Together, these sources directly support both components of the fact: her contributions through innovation and data-driven methods, and her mentoring role.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Her reporting has earned her the Regional Excellence Award,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Karen Jackson has been recognized with the Regional Excellence Award for her impactful reporting. This directly supports the claim that her reporting earned her the award. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "and she is a key participant in editorial panels,",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [5] mentions that Karen Jackson is a key member of the editorial team at Simpson LLC and that she has contributed to a panel on women's innovation in media. However, it does not state that she is a key participant in editorial panels specifically. Being part of an editorial team and contributing to a single panel are not equivalent to being a key participant in editorial panels in general. Therefore, the citation does not sufficiently support the claim.",
+      "missing_support": [
+        "Evidence that she is a key participant (not just a contributor) in editorial panels (not just one panel)."
+      ],
+      "excess_citations": [
+        5
+      ]
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "including one focused on women\u2019s innovation in media.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Karen Jackson recently contributed to a panel on women\u2019s innovation in media. This directly supports the claim that she was involved in an activity focused on women\u2019s innovation in media. The citation is specific and consistent with the fact, and no additional sources are needed to verify this element.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "she is also involved in community health events in West Anthonybury.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Karen Jackson is based in West Anthonybury and volunteers at local community health events. This directly supports both elements of the fact: her involvement in community health events and the location being West Anthonybury. The citation is therefore accurate and sufficient.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "entity_name": "Prof. Ann Jessel B.Eng.",
+  "evaluation_date": "2025-11-04T01:08:06.551416",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_005",
+      "fact": "is a Medizininformatik specialist and caregiver based in Kelheim,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently describe Prof. Ann Jessel B.Eng. as both a caregiver (Pfleger) and a specialist in Medizininformatik (medical informatics). Source [1] explicitly states she is a Pfleger at Scheibe GmbH in Kelheim with a background in Medizininformatik. Source [3] refers to her as a specialist in medical informatics who has improved processes in Kelheim. Source [4] confirms she is currently a caregiver at Scheibe GmbH with roots in Medizininformatik. Together, these citations directly and sufficiently support the claim that she is a Medizininformatik specialist and caregiver based in Kelheim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "After earning her degree in Medizininformatik from Martin University,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([2], [4], and [7]) explicitly mention that Prof. Ann Jessel earned or has a degree/background in Medizininformatik (medical informatics) from Martin University. Source [2] states she holds a B.S. in Medizininformatiker from Martin University, [4] notes her roots in Medizininformatik from Martin University, and [7] mentions she joined Scheibe GmbH after her degree from Martin University. Together, these confirm that she earned a degree in Medizininformatik from that institution. There are no contradictions or missing elements relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Ann joined Scheibe GmbH,",
+      "is_accurately_cited": true,
+      "reasoning": "Multiple sources explicitly state that Prof. Ann Jessel B.Eng. is employed at or joined Scheibe GmbH. Source [1] identifies her as a Pfleger at Scheibe GmbH, [2] describes her as part of the Scheibe GmbH team, [3] mentions her contributions within the company, [6] notes her third year at Scheibe GmbH, and [7] directly states she joined Scheibe GmbH after her degree. These collectively confirm that Ann joined Scheibe GmbH, fully supporting the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "where she has worked for three years.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Prof. Ann Jessel B.Eng. recently marked her third year at Scheibe GmbH in Kelheim, which directly supports the claim that she has worked there for three years. The information is specific, unambiguous, and matches the entity and duration described in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "At Scheibe GmbH,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [2], [3], [6], [7]) explicitly mention that Prof. Ann Jessel B.Eng. works at or is affiliated with Scheibe GmbH. Each source provides context about her role, contributions, or tenure at the company, confirming her association with Scheibe GmbH. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "she develops and implements digital solutions for patient care,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Prof. Ann Jessel B.Eng. as working at Scheibe GmbH in a role that combines medical informatics and patient care. Source [1] explicitly states she drives innovative patient care solutions and focuses on digital healthcare systems. Source [2] mentions her initiative integrating wearables with patient tracking systems, which is a clear example of developing and implementing digital solutions. Source [4] discusses her work with electronic health record systems and her goal to co-author a whitepaper on bedside data tools, further supporting her involvement in digital patient care solutions. Source [7] notes her introduction of enhanced documentation tools, again indicating implementation of digital solutions. Together, these sources sufficiently and accurately support the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "including the integration of wearables with patient tracking systems and the creation of a dynamic daily scheduling tool.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Prof. Ann Jessel led an initiative to integrate wearables with patient tracking systems, directly supporting the first part of the fact. Source [3] confirms that she developed a dynamic daily scheduling tool for the nursing team, supporting the second part. Together, these two sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Ann has also contributed to the enhancement of electronic health record systems and led the initiative for a monthly 'tech and tea' discussion group within the company.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Ann Jessel initiated a monthly 'tech and tea' discussion group within the company, directly supporting the second part of the fact. Source [4] mentions that Ann has worked hands-on with electronic health record systems and contributed insights toward their improvement, supporting the first part of the fact about enhancing EHR systems. Together, the two sources accurately and sufficiently support both components of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "She has presented at MedTechConnect on sensor analytics in clinical practice and facilitates seminars focusing on technology in patient care.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Prof. Ann Jessel B.Eng. presented at MedTechConnect on integrating sensor analytics into everyday clinical practice, directly supporting the first part of the fact. Source [1] mentions that she enjoys facilitating seminars on technology\u2019s role in patient well-being, which aligns with the second part of the fact about facilitating seminars focusing on technology in patient care. Together, the two sources accurately and sufficiently support all elements of the stated fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "Ann is fluent in French and volunteers at a local community garden in addition to organizing regional coding meetups for young professionals.",
+      "is_accurately_cited": true,
+      "reasoning": "Each element of the fact is directly supported by the cited sources. Source [6] explicitly states that Ann speaks fluent French. Source [2] confirms that she volunteers at a local community garden. Source [5] confirms that she organizes coding meetups for young professionals in the region. Together, these sources fully and accurately support all parts of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

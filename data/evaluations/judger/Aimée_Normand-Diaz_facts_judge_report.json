@@ -1,0 +1,80 @@
+{
+  "entity_name": "Aim\u00e9e Normand-Diaz",
+  "evaluation_date": "2025-11-04T01:10:41.067865",
+  "total_facts": 9,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_009",
+      "fact": "She currently works as an assistant commercial at Buisson,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Aim\u00e9e Normand-Diaz is an experienced assistant commercial at Buisson and has been supporting sales operations there since 2017. This directly supports the claim that she currently works as an assistant commercial at Buisson. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where she has supported sales operations since 2017.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Aim\u00e9e Normand-Diaz has been supporting sales operations since 2017, which directly matches the fact being verified. The timeframe and activity described in the fact are both clearly supported by the source, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Aim\u00e9e holds a BS in conducteur from Marques Jean S.A.R.L. University.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Aim\u00e9e Normand-Diaz holds a BS in 'conducuteur' from Marques Jean S.A.R.L. University, directly supporting both the degree type and the institution. Source [2] confirms that she earned her degree at Marques Jean S.A.R.L. University, reinforcing the educational institution but not specifying the degree type. Source [4] mentions that she is a 'university-trained conducteur,' which supports the field of study but not the specific degree title or institution. Together, these sources sufficiently and consistently support the claim that Aim\u00e9e holds a BS in conducteur from Marques Jean S.A.R.L. University.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "she has led the rollout of a new client management tool that improved customer satisfaction scores and developed team training programs that reduced onboarding time by 30 percent.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Aim\u00e9e Normand-Diaz led the rollout of a new client management tool which improved customer satisfaction scores, directly supporting the first part of the fact. Source [5] clearly mentions that she launched team training programs that reduced onboarding time by 30 percent, supporting the second part. Both elements of the fact are directly and specifically supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She is credited with streamlining commercial workflows and optimizing order fulfillment processes.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Aim\u00e9e Normand-Diaz helped Buisson streamline commercial processes, which supports the 'streamlining commercial workflows' portion of the fact. Source [3] notes that she spearheaded initiatives aimed at optimizing order fulfillment, directly supporting the 'optimizing order fulfillment processes' portion. Together, the two sources provide clear and specific evidence for both elements of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Aim\u00e9e has previous experience as a project assistant in Paris and is an active member of the Legrand Chamber of Commerce.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Aim\u00e9e shared insights from her early days as a project assistant in Paris, directly supporting the first part of the fact. Source [3] clearly mentions that she is an active member of the Legrand Chamber of Commerce, confirming the second part. Both elements of the fact are directly supported by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "She is fluent in French and English,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Aim\u00e9e Normand-Diaz is fluent in French and English, directly supporting the claim. The statement is clear and unambiguous, and no inference is required. All parts of the fact are covered by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "frequently acting as a liaison with international clients.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Aim\u00e9e Normand-Diaz is fluent in French and English, making her a valuable liaison with international clients. This directly supports the claim that she acts as a liaison with international clients. While the source does not quantify 'frequently,' the phrasing implies regular involvement in such liaison activities, which reasonably supports the fact as stated.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "Aim\u00e9e participates in community sustainability initiatives and Buisson charity drives in Legrand.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Aim\u00e9e actively participates in local Legrand community initiatives focused on sustainability, directly supporting the first part of the fact. Source [2] confirms that she is a regular volunteer at Buisson charity drives, supporting the second part. Together, the two sources fully substantiate the claim that Aim\u00e9e participates in both sustainability initiatives and Buisson charity drives in Legrand.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

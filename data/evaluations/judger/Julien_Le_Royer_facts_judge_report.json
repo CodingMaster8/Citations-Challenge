@@ -1,0 +1,104 @@
+{
+  "entity_name": "Julien Le Royer",
+  "evaluation_date": "2025-11-04T01:07:49.919251",
+  "total_facts": 12,
+  "accurately_cited": 12,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 31-year-old writer based in Ferrand-les-Bains,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Julien Le Royer is 31 years old and has made a name for himself in Ferrand-les-Bains as a writer. This directly supports both the age and occupation/location components of the fact. There are no contradictions or missing elements relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "He works as an \u00e9crivain at Pires,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently state that Julien Le Royer works as an \u00e9crivain (writer) at Pires. Source [1] explicitly says he is an \u00e9crivain at Pires, [5] confirms he joined Pires as an \u00e9crivain two years ago, and [6] describes him as a key figure at Pires, reinforcing his employment there. Together, these sources directly and sufficiently support the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "a role in which he draws from his background as a trained parfumeur.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly connect Julien Le Royer\u2019s current role to his background as a trained parfumeur. Source [1] states that he brings a creative vision rooted in his background as a trained parfumeur, directly supporting the claim. Source [5] further reinforces this by describing how his perfumery background influences his literary voice. Together, they provide clear and sufficient evidence that his role draws from his perfumery training.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Le Royer holds a Bachelor of Science from Besnard SA University,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Julien Le Royer graduated with a Bachelor of Science from Besnard SA University. This directly supports the claim that he holds such a degree from that institution. There are no contradictions or missing elements in the citation relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "where he studied the intersection of sensory experiences and narrative.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Julien Le Royer graduated with a Bachelor of Science from Besnard SA University, focusing on the intersection of sensory experiences and narrative. This directly supports the claim that he studied that intersection. The citation is specific and unambiguous, and no part of the fact is left unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "He is known for blending literature and perfumery in his projects",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Julien Le Royer has unveiled a new project combining literature and perfumery and that he is known for his creative work in this area. This directly supports the claim that he is known for blending literature and perfumery in his projects. The source provides both the activity (blending literature and perfumery) and the recognition (he is known for it), making the citation accurate and sufficient.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "including a recent critically acclaimed work accompanied by a sensory installation at the Ferrand-les-Bains municipal library.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Julien Le Royer has unveiled a new project combining literature and perfumery, that his latest work was praised by regional critics, and that it is accompanied by a sensory installation at the municipal library. These details directly support the claim that he has a recent critically acclaimed work with a sensory installation at the Ferrand-les-Bains municipal library.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Le Royer is active in the local innovation community",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources explicitly describe Julien Le Royer\u2019s involvement in local innovation activities. Source [1] states he is active in local innovation circles. Source [3] mentions his engagement with the collective Innovate and his role as a pioneer on the local cultural scene. Source [6] calls him an advocate for local innovation and details his participation in the Innovate network and organization of workshops for young entrepreneurs. Together, these sources consistently and directly support the claim that Le Royer is active in the local innovation community.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "participating in the Innovate network and the Syndicate network",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] and [6] both confirm Julien Le Royer's involvement with the Innovate network\u2014[3] mentions his engagement within the collective Innovate, and [6] describes his passion and organizational role in the Innovate network. Source [5] explicitly states his active participation in the Syndicate network. Together, these sources directly support both parts of the fact, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "as well as organizing storytelling workshops for young entrepreneurs.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Julien Le Royer organized a series of storytelling workshops for young entrepreneurs, which directly supports the fact. The wording in the source matches the claim closely, confirming both the activity (organizing storytelling workshops) and the target group (young entrepreneurs).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "He also volunteers at the community library to promote literary access among youth.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Julien Le Royer volunteers at the community library, promoting access to literature among local youth. This directly supports both elements of the fact: his volunteer activity at the community library and his focus on promoting literary access for young people. The citation fully and accurately supports the claim without contradiction or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "he has contributed as a radio columnist and often draws inspiration from Ferrand-les-Bains' cultural heritage.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Julien Le Royer is a 'chroniqueur radio \u00e0 ses heures,' confirming his contribution as a radio columnist. Source [2] clearly mentions that he lives in Ferrand-les-Bains and 'often draws inspiration from the region\u2019s cultural heritage,' directly supporting the second part of the fact. Together, the two sources fully substantiate both elements of the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

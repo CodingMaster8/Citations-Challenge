@@ -1,0 +1,269 @@
+{
+  "entity_id": "prof._fedor_zahn",
+  "entity_name": "Prof. Fedor Zahn",
+  "evaluation_date": "2025-11-04T01:06:31.419556",
+  "total_facts": 21,
+  "verified_facts": 14,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Prof. Fedor Zahn,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 16,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1998,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is 26 years old and is currently based in Rudolstadt,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.af-educationmag.de/2024/06/prof-fedor-zahn-career-path-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Germany.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He works as an Erzieher at Mülichen GmbH,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/fedorzahn",
+        "https://www.muelichen-gmbh.de/blog/facilitating-growth-with-fedor-zahn",
+        "https://www.af-educationmag.de/2024/06/prof-fedor-zahn-career-path-interview",
+        "https://podcasts.facilitatefuture.de/episode-32-fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where he has introduced projects such as a unique incubator initiative for young learners and a 'Mini Makers' workshop.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://news.rudolstadtblog.de/2024/06/21/local-educator-initiative-fedor-zahn",
+        "https://www.muelichen-gmbh.de/blog/facilitating-growth-with-fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Zahn completed his BS in Bankkaufmann at Walter Möchlichen GmbH & Co. KG University,",
+      "validated_sources": [
+        1,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/fedorzahn",
+        "https://walter-university-alumni.de/profiles/fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "where he also founded the institution’s first interdepartmental debate club and remains active in the alumni network.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://walter-university-alumni.de/profiles/fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Bringing his background in finance to early childhood education,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/fedorzahn",
+        "https://www.muelichen-gmbh.de/blog/facilitating-growth-with-fedor-zahn",
+        "https://www.af-educationmag.de/2024/06/prof-fedor-zahn-career-path-interview",
+        "https://podcasts.facilitatefuture.de/episode-32-fedor-zahn",
+        "https://rudolstadter-zeitung.de/2024/05/27/fedor-zahn-community-program"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Zahn has launched partnerships between local businesses and early learning centers,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://rudolstadter-zeitung.de/2024/05/27/fedor-zahn-community-program"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "as well as a peer mentorship program for educators at Mülichen GmbH.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcasts.facilitatefuture.de/episode-32-fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "He conducts bi-monthly discussion circles for parents and staff,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://news.rudolstadtblog.de/2024/06/21/local-educator-initiative-fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "organizes community youth programs,",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.muelichen-gmbh.de/blog/facilitating-growth-with-fedor-zahn",
+        "https://rudolstadter-zeitung.de/2024/05/27/fedor-zahn-community-program"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and has overseen the integration of technology into classroom activities.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcasts.facilitatefuture.de/episode-32-fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Zahn is fluent in German and English,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/fedorzahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "holds a certification in emotional intelligence,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.af-educationmag.de/2024/06/prof-fedor-zahn-career-path-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and often incorporates local nature walks into the curriculum.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.muelichen-gmbh.de/blog/facilitating-growth-with-fedor-zahn"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "His address is Babett-auch Schlauchin-Straße 1097,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "43406 Höxter,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "and he can be contacted at +49(0)2100 52769 or wthanel@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/fedorzahn",
+      "citation_number": 1,
+      "text": "Prof. Fedor Zahn currently works as an Erzieher at Mülichen GmbH in Rudolstadt. He completed his BS in Bankkaufmann at Walter Möchlichen GmbH & Co. KG University, combining his financial education with a passion for early childhood development. Fedor is particularly interested in facilitating collaborative learning environments and often volunteers his time to community youth programs. He is fluent in both German and English, which helps him engage with diverse groups within the region. Connections are welcome!"
+    },
+    "2": {
+      "url": "https://news.rudolstadtblog.de/2024/06/21/local-educator-initiative-fedor-zahn",
+      "citation_number": 2,
+      "text": "In a recent initiative led by Mülichen GmbH, Prof. Fedor Zahn was praised for introducing a unique incubator project for young learners in Rudolstadt. Zahn, who joined the organization two years ago, emphasizes multi-lateral cooperation between families and educational institutions. Outside his formal duties, he organizes bi-monthly discussion circles for parents and staff. Colleagues note that his analytical background from bank management studies has brought innovative structure to the program."
+    },
+    "3": {
+      "url": "https://www.muelichen-gmbh.de/blog/facilitating-growth-with-fedor-zahn",
+      "citation_number": 3,
+      "text": "\"Our children thrive when given space to explore,\" says Fedor Zahn, a passionate educator at Mülichen GmbH. Prof. Zahn holds a degree in banking from Walter Möchlichen University, but his heart lies in facilitating growth and fostering creativity among the youngest members of our community. He recently spearheaded a 'Mini Makers' workshop, nurturing entrepreneurship in preschoolers. As an outdoor enthusiast, he often incorporates local nature walks into the curriculum."
+    },
+    "4": {
+      "url": "https://www.af-educationmag.de/2024/06/prof-fedor-zahn-career-path-interview",
+      "citation_number": 4,
+      "text": "Prof. Fedor Zahn, now 26, reflects on his unconventional path from banking studies to early childhood education. 'I realized facilitating young minds had a greater impact,' Zahn shares. Based in Rudolstadt, he blends his structured financial background with creative educational strategies at Mülichen GmbH. He is also an advocate for teacher mindfulness workshops, having completed a certification in emotional intelligence last year."
+    },
+    "5": {
+      "url": "https://podcasts.facilitatefuture.de/episode-32-fedor-zahn",
+      "citation_number": 5,
+      "text": "\"When you incubate new ideas in a multi-lateral setting, you really see the best in every child,\" Prof. Fedor Zahn tells us in this week's episode. Having transitioned from a finance-focused university background at Walter Möchlichen GmbH & Co. KG University, Fedor brings a unique lens to his work as Erzieher at Mülichen GmbH. He discusses launching a peer mentorship program for fellow educators and his interest in integrating technology in the classroom. Outside of work, Fedor is a keen chess player."
+    },
+    "6": {
+      "url": "https://rudolstadter-zeitung.de/2024/05/27/fedor-zahn-community-program",
+      "citation_number": 6,
+      "text": "Prof. Fedor Zahn of Mülichen GmbH has been lauded for his commitment to community engagement in Rudolstadt. With roots in finance and a talent for facilitating group initiatives, Zahn launched a new partnership between local businesses and early learning centers this spring. His initiatives focus on developing practical skills among children through hands-on activities. The program recently received funding from a regional foundation."
+    },
+    "7": {
+      "url": "https://walter-university-alumni.de/profiles/fedor-zahn",
+      "citation_number": 7,
+      "text": "As an alumnus of Walter Möchlichen GmbH & Co. KG University, Fedor Zahn stands out for his interdisciplinary approach to education. His foundation in the bankkaufmann program set the stage for his current work as a facilitator at Mülichen GmbH. Known for his organizational skills and empathic teaching style, Zahn also founded the university’s first interdepartmental debate club. He maintains close ties with the alumni network and regularly mentors current students."
+    }
+  }
+}

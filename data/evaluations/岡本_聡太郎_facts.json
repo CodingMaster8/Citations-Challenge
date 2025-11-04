@@ -1,0 +1,271 @@
+{
+  "entity_id": "岡本_聡太郎",
+  "entity_name": "岡本 聡太郎",
+  "evaluation_date": "2025-11-04T01:06:12.268093",
+  "total_facts": 16,
+  "verified_facts": 14,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "岡本 聡太郎,",
+      "validated_sources": [
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://jinseigakuen.jp/interviews/okamotosotaro-craft2024",
+        "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature",
+        "https://www.fj-culture.org/community/okamoto-workshop-review",
+        "https://careerpaths.jp/alumni/okamoto-sotaro-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 3,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1988,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 37-year-old washi artisan based in FJ.",
+      "validated_sources": [
+        1,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://news.fjtimes.jp/local-crafts/2024-okamoto-artisan",
+        "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He currently works at 株式会社松本農林,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://matsumotonorin.co.jp/blog/reinventing-washi-okamoto",
+        "https://jinseigakuen.jp/interviews/okamotosotaro-craft2024",
+        "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature",
+        "https://careerpaths.jp/alumni/okamoto-sotaro-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where he has specialized in traditional Japanese papermaking for over a decade.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "岡本 holds a degree in お笑い芸人 from 株式会社田中水産 University,",
+      "validated_sources": [
+        1,
+        4,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://jinseigakuen.jp/interviews/okamotosotaro-craft2024",
+        "https://careerpaths.jp/alumni/okamoto-sotaro-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "a background that has influenced his creative approach to washi production.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://matsumotonorin.co.jp/blog/reinventing-washi-okamoto",
+        "https://news.fjtimes.jp/local-crafts/2024-okamoto-artisan",
+        "https://podcasts.craftheroes.fm/episode/okamoto-sotaro-fj-washi",
+        "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "At 株式会社松本農林,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://matsumotonorin.co.jp/blog/reinventing-washi-okamoto",
+        "https://news.fjtimes.jp/local-crafts/2024-okamoto-artisan",
+        "https://jinseigakuen.jp/interviews/okamotosotaro-craft2024",
+        "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "he combines ancient and modern techniques and has introduced bespoke patterns inspired by contemporary art and local plant fibers.",
+      "validated_sources": [
+        1,
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://matsumotonorin.co.jp/blog/reinventing-washi-okamoto",
+        "https://news.fjtimes.jp/local-crafts/2024-okamoto-artisan"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "岡本 has participated in collaborations with local artists and calligraphers,",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+        "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "and has been recognized for creating washi installations for exhibitions and custom pieces for a major restaurant opening in FJ.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://news.fjtimes.jp/local-crafts/2024-okamoto-artisan",
+        "https://podcasts.craftheroes.fm/episode/okamoto-sotaro-fj-washi"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "His research includes the use of recycled textiles and natural indigo dyes for sustainable papermaking.",
+      "validated_sources": [
+        6,
+        8
+      ],
+      "source_urls": [
+        "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature",
+        "https://careerpaths.jp/alumni/okamoto-sotaro-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "岡本 also leads workshops on eco-friendly production methods,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "mentors emerging craftspeople,",
+      "validated_sources": [
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://jinseigakuen.jp/interviews/okamotosotaro-craft2024",
+        "https://www.fj-culture.org/community/okamoto-workshop-review"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and was awarded a regional grant for educational outreach in local schools.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://careerpaths.jp/alumni/okamoto-sotaro-profile"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/sotaro-okamoto-4863b3a9",
+      "citation_number": 1,
+      "text": "岡本 聡太郎 is a seasoned washi artisan at 株式会社松本農林, with over a decade of experience specializing in traditional Japanese papermaking. With a background in お笑い芸人 from 株式会社田中水産 University, he brings a unique sense of creativity to his craft. His dedication to synthesizing ancient and modern techniques has made him a sought-after collaborator among local artists. Outside of work, 岡本 is an advocate for environmental sustainability, often leading community workshops on eco-friendly production methods."
+    },
+    "2": {
+      "url": "https://matsumotonorin.co.jp/blog/reinventing-washi-okamoto",
+      "citation_number": 2,
+      "text": "In our latest profile, 岡本 聡太郎 shares his journey at 株式会社松本農林, where he has become known for reinventing washi. Combining traditional craftsmanship with innovative processes, 岡本 credits his time studying at 株式会社田中水産 University for shaping his unconventional approach. 'Washi is more than paper–it's a canvas for reinvention,' he says. He has recently started experimenting with locally sourced plant fibers, pushing the boundaries of what handmade paper can be."
+    },
+    "3": {
+      "url": "https://news.fjtimes.jp/local-crafts/2024-okamoto-artisan",
+      "citation_number": 3,
+      "text": "Local washi artisan 岡本 聡太郎 is making waves in FJ's craft community. His work at 株式会社松本農林 stands out for its synthesis of old and new, especially after he introduced bespoke patterns inspired by contemporary art. A recent exhibit featuring 岡本's paper installations drew attention for their vibrant colors and durability. Colleagues attribute his innovative spirit to his diverse educational background and curiosity for extended creative processes."
+    },
+    "4": {
+      "url": "https://jinseigakuen.jp/interviews/okamotosotaro-craft2024",
+      "citation_number": 4,
+      "text": "Interviewing 岡本 聡太郎 illuminated his passion for both meticulous craft and humor—perhaps influenced by his unusual degree in お笑い芸人 from 株式会社田中水産 University. He spoke about his role at 株式会社松本農林: 'Every sheet of washi is a dialogue between past and future.' Aside from his daily work, 岡本 mentors young craftspersons, encouraging them to synthesize their own perspectives. He also enjoys hiking in the local FJ mountains for inspiration."
+    },
+    "5": {
+      "url": "https://podcasts.craftheroes.fm/episode/okamoto-sotaro-fj-washi",
+      "citation_number": 5,
+      "text": "[Transcript excerpt] '岡本 聡太郎: When I joined 松本農林, I wanted to extend the ideas of traditional washi-making—not only by preserving technique but by inventing new applications.' Co-host Yuka notes 岡本’s background in comedy gives his workshops a unique energy. They discuss how he recently created washi for a major restaurant opening in FJ, using natural indigo dyes. The episode closes with 岡本 reflecting on how reinvention is at the core of his philosophy."
+    },
+    "6": {
+      "url": "https://www.artisansofjapan.jp/2024-sotaro-okamoto-feature",
+      "citation_number": 6,
+      "text": "岡本 聡太郎, a leading artisan from 株式会社松本農林, is quietly shifting perceptions of traditional washi. Inspired by his education at 株式会社田中水産 University, he enjoys synthesizing classical papermaking techniques with unexpected materials, such as recycled textiles.岡本’s recent collaboration with a local calligrapher highlighted the versatility of his approach. He maintains that continual learning is essential for any craftsman."
+    },
+    "7": {
+      "url": "https://www.fj-culture.org/community/okamoto-workshop-review",
+      "citation_number": 7,
+      "text": "'岡本 聡太郎の和紙ワークショップは、創造性を刺激する最高の場でした。株式会社松本農林の職人として、伝統技術を継承しつつ、現代の感覚も巧みに取り入れていました。彼は参加者一人ひとりに合わせて指導する姿勢が魅力的です。噂では岡本さん、地元のカフェ巡りも趣味らしいですよ。'"
+    },
+    "8": {
+      "url": "https://careerpaths.jp/alumni/okamoto-sotaro-profile",
+      "citation_number": 8,
+      "text": "At 37, 岡本 聡太郎 is proof that unconventional education can lead to remarkable careers. After earning a BS degree in お笑い芸人 from 株式会社田中水産 University, he pivoted to papermaking and found his calling at 株式会社松本農林 in FJ. 岡本 is known for his extended research into plant-based dyes and sustainable papermaking methods. Earlier this year, he was awarded a regional grant to support educational outreach in local schools."
+    }
+  }
+}

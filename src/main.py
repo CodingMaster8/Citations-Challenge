@@ -1,14 +1,16 @@
 from sklearn.metrics.pairwise import cosine_similarity
 from typing import Dict, List, Tuple, Literal
-from langchain_openai import ChatOpenAI
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import logging
+import asyncio
 
-from .models import EnrichedEntity
-from .utils import load_entity, calculate_embedding, save_enriched_entity, save_fact_source_mappings
+from .models import EnrichedEntity, Articles
+from .config import SphinxConfig
+from .utils import load_entity, calculate_embedding, save_enriched_entity, save_fact_source_mappings, calculate_embeddings_batch
 from .chunking import agentic_chunker, simple_chunk, advance_chunk
 from .source_validator import source_validator
+
 
 logger = logging.getLogger(__name__)
 
@@ -27,24 +29,47 @@ def create_citation_mappings(sources) -> Tuple[Dict[str, int], Dict[int, str]]:
     return url_to_citation, citation_to_url
 
 
-def calculate_fact_embeddings(facts: List[str]) -> Dict[str, list]:
+def calculate_fact_embeddings(facts: List[str], config: SphinxConfig) -> Dict[str, list]:
     """Calculate embeddings for all facts."""
     facts_embeddings = {}
     for fact in facts:
-        fact_embedding = calculate_embedding(fact)
+        fact_embedding = calculate_embedding(fact, config)
         facts_embeddings[fact] = fact_embedding
     return facts_embeddings
 
 
-def calculate_source_embeddings(sources) -> Dict[str, list]:
+def calculate_source_embeddings(sources, config: SphinxConfig) -> Dict[str, list]:
     """Calculate embeddings for all sources in parallel."""    
     texts = [source.text for source in sources]
     urls = [source.url for source in sources]
     
     with ThreadPoolExecutor() as executor:
-        embeddings = list(executor.map(calculate_embedding, texts))
-        sources_embeddings = dict(zip(urls, embeddings))
+            # Pass the embedding model to each call
+            embeddings = list(executor.map(
+                lambda text: calculate_embedding(text, config), 
+                texts
+            ))
+            sources_embeddings = dict(zip(urls, embeddings))
     return sources_embeddings
+
+
+async def calculate_fact_embeddings_async(facts: List[str], config: SphinxConfig) -> Dict[str, list]:
+    """Calculate embeddings for all facts in a single batch."""
+    from .utils import calculate_embeddings_batch
+    
+    embeddings = await calculate_embeddings_batch(facts, config)
+    return dict(zip(facts, embeddings))
+
+
+async def calculate_source_embeddings_async(sources, config: SphinxConfig) -> Dict[str, list]:
+    """Calculate embeddings for all sources in a single batch."""
+    from .utils import calculate_embeddings_batch
+    
+    texts = [source.text for source in sources]
+    urls = [source.url for source in sources]
+    
+    embeddings = await calculate_embeddings_batch(texts, config)
+    return dict(zip(urls, embeddings))
 
 
 def find_relevant_citations(facts_embeddings: Dict[str, list], 
@@ -101,6 +126,8 @@ def add_citations_to_summary(facts: List[str], fact_citations: Dict[str, List[in
             # Add citations before the period if fact ends with one
             if fact_text.endswith('.'):
                 fact_text = fact_text[:-1] + citation_markers + '.'
+            elif fact_text.endswith(','):
+                fact_text = fact_text[:-1] + citation_markers + ','
             else:
                 fact_text = fact_text + citation_markers
         
@@ -128,7 +155,7 @@ def generate_footnotes(citation_to_url: Dict[int, str]) -> List[str]:
     return footnotes
 
 
-async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic", "advance"] = "advance", top_k: int = 3) -> EnrichedEntity:
+async def enrich_entity(profile_path: str, config: SphinxConfig) -> EnrichedEntity:
     """
     Enrich the output text by adding relevant information from external sources.
     
@@ -140,13 +167,13 @@ async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"
 
     # 2. Enrich the summary using researched articles 
     # 2.1 Split the summary into individual facts
-    llm = ChatOpenAI(model="gpt-5-chat-latest", temperature=0, max_tokens=4096)
 
+    llm = config.llm
     
-    if chunking == "simple":
+    if config.chunking_method == "simple":
         chunks_output = simple_chunk(entity.summary)
         facts = chunks_output.chunks
-    elif chunking == "advance":
+    elif config.chunking_method == "advance":
         chunks_output = advance_chunk(entity.summary)
         facts = chunks_output.chunks
     else:
@@ -157,12 +184,14 @@ async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"
     url_to_citation, citation_to_url = create_citation_mappings(entity.researched)
 
     # 2.3 Calculate embeddings
-    facts_embeddings = calculate_fact_embeddings(facts)
-    sources_embeddings = calculate_source_embeddings(entity.researched)
+    facts_embeddings, sources_embeddings = await asyncio.gather(
+        calculate_fact_embeddings_async(facts, config),
+        calculate_source_embeddings_async(entity.researched, config)
+    )
 
     # 2.4 Find relevant citations for each fact
     fact_citations = find_relevant_citations(
-        facts_embeddings, sources_embeddings, url_to_citation, k=top_k
+        facts_embeddings, sources_embeddings, url_to_citation, k=config.top_k_sources
     )
 
     # 2.5 Feed that to a LLM to decide what sources are relevant to the fact
@@ -191,29 +220,24 @@ async def enrich_entity(profile_path: str, chunking: Literal["simple", "agentic"
 
     validated_fact_citations = {}
 
+    # VALIDATE ALL FACTS IN PARALLEL
+    validation_tasks = []
     for fact in facts:
-        # Get only the potential citations for this fact
         candidate_citations = fact_citations[fact]
-        
-        # Filter sources to only include candidates
         candidate_sources = {
             citation: citation_to_source[citation]
             for citation in candidate_citations
         }
-        
-        validated_sources = await source_validator(
-            llm=llm,
-            original_facts=original_facts,
-            fact=fact,
-            sources=candidate_sources  # Pass only top k candidates
+        validation_tasks.append(
+            source_validator(llm=llm, original_facts=original_facts, fact=fact, sources=candidate_sources)
         )
-        
+    
+    validation_results = await asyncio.gather(*validation_tasks)
+    
+    for fact, validated_sources in zip(facts, validation_results):
         validated_fact_citations[fact] = validated_sources.sources
-
-        # Debug logs (can be removed later)
         logger.info(f"Fact: {fact}")
         logger.info(f"Validated Sources: {validated_sources.sources}")
-        logger.info(f"Source URLs: {[citation_to_url[citation] for citation in validated_sources.sources]}")
 
     # 3. Reconstruct enriched summary with citations
     enriched_summary = add_citations_to_summary(facts, validated_fact_citations)

@@ -1,0 +1,309 @@
+{
+  "entity_id": "anthony_gabriel_vasconcelos",
+  "entity_name": "Anthony Gabriel Vasconcelos",
+  "evaluation_date": "2025-11-04T01:06:31.194345",
+  "total_facts": 24,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Anthony Gabriel Vasconcelos,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on June 8,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1977,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 48-year-old hospitality professional based in Sales da Serra,",
+      "validated_sources": [
+        1,
+        3,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/anthonyvasconcelos",
+        "https://www.salesdaserraonline.com/news/2023/10/01/hotelaria-innovation-anthony-vasconcelos",
+        "https://www.unimarquescorreia.edu.br/alumni/anthony-vasconcelos",
+        "https://regionaltrbrazil.com.br/noticias/2024/04/destaques-da-hotelaria-anthony-gabriel-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "TR,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Brazil.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "He currently works at Cassiano - EI,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/anthonyvasconcelos",
+        "https://blog.cassianoei.com/hospitality-spotlight/meet-anthony-vasconcelos",
+        "https://www.salesdaserraonline.com/news/2023/10/01/hotelaria-innovation-anthony-vasconcelos",
+        "https://hospitalityleaderspodcast.com/episodes/ep57-anthony-gabriel-vasconcelos",
+        "https://hotelsales.com/interviews/anthony-vasconcelos-leadership-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "where he has been recognized for implementing automated systems that improved guest satisfaction and for reducing the company’s energy consumption by 20%.",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.salesdaserraonline.com/news/2023/10/01/hotelaria-innovation-anthony-vasconcelos",
+        "https://hotelsales.com/interviews/anthony-vasconcelos-leadership-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Vasconcelos holds an engineering degree from Marques Correia e Filhos University,",
+      "validated_sources": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/anthonyvasconcelos",
+        "https://hospitalityleaderspodcast.com/episodes/ep57-anthony-gabriel-vasconcelos",
+        "https://www.tradehospitality.org/members/anthony-vasconcelos-profile",
+        "https://www.unimarquescorreia.edu.br/alumni/anthony-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "which informs his systematic approach to hotel management and process optimization.",
+      "validated_sources": [
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.unimarquescorreia.edu.br/alumni/anthony-vasconcelos",
+        "https://regionaltrbrazil.com.br/noticias/2024/04/destaques-da-hotelaria-anthony-gabriel-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "His work includes developing and leading operational changes,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://hotelsales.com/interviews/anthony-vasconcelos-leadership-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "managing apartment-sharing initiatives,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.cassianoei.com/hospitality-spotlight/meet-anthony-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "and actively participating in syndicate and industry-wide projects to enhance business collaboration.",
+      "validated_sources": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://blog.cassianoei.com/hospitality-spotlight/meet-anthony-vasconcelos",
+        "https://www.salesdaserraonline.com/news/2023/10/01/hotelaria-innovation-anthony-vasconcelos",
+        "https://www.tradehospitality.org/members/anthony-vasconcelos-profile",
+        "https://hotelsales.com/interviews/anthony-vasconcelos-leadership-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "He regularly attends syndicate innovation roundtables and has contributed a whitepaper on regional hospitality trends.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.tradehospitality.org/members/anthony-vasconcelos-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Vasconcelos also engages in staff training,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.salesdaserraonline.com/news/2023/10/01/hotelaria-innovation-anthony-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "development programs,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "and supports local youth mentorship initiatives.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.unimarquescorreia.edu.br/alumni/anthony-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Outside of his professional duties,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "he is known to participate in hiking in the Serra hills and attends networking events for regional tourism professionals.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://regionaltrbrazil.com.br/noticias/2024/04/destaques-da-hotelaria-anthony-gabriel-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "He resides at Pátio de Nunes,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "70,",
+      "validated_sources": [
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/anthonyvasconcelos",
+        "https://blog.cassianoei.com/hospitality-spotlight/meet-anthony-vasconcelos",
+        "https://hotelsales.com/interviews/anthony-vasconcelos-leadership-spotlight",
+        "https://www.unimarquescorreia.edu.br/alumni/anthony-vasconcelos",
+        "https://regionaltrbrazil.com.br/noticias/2024/04/destaques-da-hotelaria-anthony-gabriel-vasconcelos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "Gameleira,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "46631098 Cardoso das Pedras / RJ,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "and can be contacted at +55 (081) 0811 3724 or allana09@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/anthonyvasconcelos",
+      "citation_number": 1,
+      "text": "Anthony Gabriel Vasconcelos is a seasoned hospitality professional currently working at Cassiano - EI in Sales da Serra, TR. With a background in engineering from Marques Correia e Filhos University, he brings a unique analytical approach to hotel operations and guest relations. His interests include exploring new syndicate models for boosting hospitality business collaboration. Anthony frequently shares insights on leveraging partnerships to improve guest experiences."
+    },
+    "2": {
+      "url": "https://blog.cassianoei.com/hospitality-spotlight/meet-anthony-vasconcelos",
+      "citation_number": 2,
+      "text": "Meet Anthony Gabriel Vasconcelos, one of our standout professionals at Cassiano - EI. Hailing from Sales da Serra, Anthony's innovative mindset and engineering discipline have greatly enhanced our operational efficiency. He is passionate about syndicate management and recently helped implement a new apartment-sharing initiative in our property portfolio. Outside of work, Anthony enjoys hiking in the local Serra hills."
+    },
+    "3": {
+      "url": "https://www.salesdaserraonline.com/news/2023/10/01/hotelaria-innovation-anthony-vasconcelos",
+      "citation_number": 3,
+      "text": "Anthony Gabriel Vasconcelos, a well-respected name in Sales da Serra’s hospitality sector, has been with Cassiano - EI for several years. A graduate in engineering, Vasconcelos applies his technical expertise to streamline hotel processes, reducing energy consumption by 20% last year. In a recent interview, he mentioned a growing interest in innovative syndicate partnerships across the region. Vasconcelos is also known for his commitment to staff training and development."
+    },
+    "4": {
+      "url": "https://hospitalityleaderspodcast.com/episodes/ep57-anthony-gabriel-vasconcelos",
+      "citation_number": 4,
+      "text": "Host: 'Today we’re joined by Anthony Gabriel Vasconcelos from Cassiano - EI in Sales da Serra, who has a strong engineering background from Marques Correia e Filhos University.' Anthony: 'I believe my technical training helps me leverage data-driven decisions in hospitality. Recently, I've been fascinated by the concept of leverage in resource management, and we’re piloting new tech tools to support that.' Anthony also shares his thoughts on sustainable business models for regional hotels."
+    },
+    "5": {
+      "url": "https://www.tradehospitality.org/members/anthony-vasconcelos-profile",
+      "citation_number": 5,
+      "text": "Anthony Gabriel Vasconcelos is a recognized member of our syndicate innovation circle. Working as a hotel professional at Cassiano - EI, he advocates for industry-wide leverage strategies to share best practices. Vasconcelos’s education in engineering from Marques Correia e Filhos University has been instrumental in his systematic approach to project management. He often attends our quarterly roundtables and has contributed a whitepaper on regional hospitality trends."
+    },
+    "6": {
+      "url": "https://hotelsales.com/interviews/anthony-vasconcelos-leadership-spotlight",
+      "citation_number": 6,
+      "text": "In this interview, Anthony Gabriel Vasconcelos talks about leading operational change at Cassiano - EI in the heart of Sales da Serra. Drawing from his engineering studies, he has implemented automated systems that have improved guest satisfaction scores dramatically. Anthony is especially interested in leveraging community-driven syndicates to elevate local tourism. He’s an avid chess player and believes the game sharpens his strategic thinking."
+    },
+    "7": {
+      "url": "https://www.unimarquescorreia.edu.br/alumni/anthony-vasconcelos",
+      "citation_number": 7,
+      "text": "Alumnus Anthony Gabriel Vasconcelos has built a distinguished career in the hospitality arena, making his mark in Sales da Serra. Vasconcelos credits his engineering education at Marques Correia e Filhos University for his methodical approach to hotel management and logistics. He is keen on fostering leverage points within team dynamics to boost productivity. Anthony also volunteers with a local youth mentorship program in his free time."
+    },
+    "8": {
+      "url": "https://regionaltrbrazil.com.br/noticias/2024/04/destaques-da-hotelaria-anthony-gabriel-vasconcelos",
+      "citation_number": 8,
+      "text": "Aos 48 anos, Anthony Gabriel Vasconcelos se destaca no cenário de hotelaria em Sales da Serra, trabalhando no Cassiano - EI. Engenheiro de formação, ele busca sempre soluções inovadoras para aumentar a eficiência dos processos internos. Sua atuação inclui participação ativa em projetos sindicais do setor, aprimorando as relações trabalhistas e profissionais. Anthony é conhecido por promover encontros de networking entre profissionais de turismo regional."
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "entity_id": "elisabet_jacinta_ibáñez_palomo",
+  "entity_name": "Elisabet Jacinta Ibáñez Palomo",
+  "evaluation_date": "2025-11-04T01:19:20.074885",
+  "total_facts": 17,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Elisabet Jacinta Ibáñez Palomo,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on January 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1998,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 27-year-old specialist in pedagogical methods based in MU.",
+      "validated_sources": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elisabet-ibanez-palomo-abascal",
+        "https://news.profesionaleducacion.es/2024/05/abascal-elije-elisabet-ibanez-palomo-pedagogia",
+        "https://www.educationcareersmu.com/interviews/2024-06-elisabet-ibanez-palomo",
+        "https://www.abascalyasociados.com/blog/experta-mu-elisabet-ibanez-palomo",
+        "https://www.edutechreview.mu/2024/04/elisabet-ibanez-palomo-transforming-corporate-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "She is currently employed as an Especialista en métodos pedagógicos at Abascal & Asociados S.C.P,",
+      "validated_sources": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elisabet-ibanez-palomo-abascal",
+        "https://news.profesionaleducacion.es/2024/05/abascal-elije-elisabet-ibanez-palomo-pedagogia",
+        "https://www.abascalyasociados.com/blog/experta-mu-elisabet-ibanez-palomo",
+        "https://www.edutechreview.mu/2024/04/elisabet-ibanez-palomo-transforming-corporate-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where she designs and implements innovative educational strategies for enterprise-wide training.",
+      "validated_sources": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.podcastcolectivaeducacion.com/episode/22-elisabet-ibanez-palomo",
+        "https://www.educationcareersmu.com/interviews/2024-06-elisabet-ibanez-palomo",
+        "https://www.abascalyasociados.com/blog/experta-mu-elisabet-ibanez-palomo",
+        "https://www.edutechreview.mu/2024/04/elisabet-ibanez-palomo-transforming-corporate-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Elisabet holds a bachelor's degree in Representante from Inmobiliaria Pedro S.A. University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elisabet-ibanez-palomo-abascal"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "She has completed a certification in digital learning environments and is fluent in French.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elisabet-ibanez-palomo-abascal",
+        "https://www.educationcareersmu.com/interviews/2024-06-elisabet-ibanez-palomo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "At Abascal & Asociados S.C.P,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elisabet-ibanez-palomo-abascal",
+        "https://news.profesionaleducacion.es/2024/05/abascal-elije-elisabet-ibanez-palomo-pedagogia",
+        "https://medium.com/abascalblog/pedagogia-transformadora-elisabet-ibanez-palomo-97c2eea0b41f",
+        "https://www.educationcareersmu.com/interviews/2024-06-elisabet-ibanez-palomo",
+        "https://www.abascalyasociados.com/blog/experta-mu-elisabet-ibanez-palomo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "she has led cross-functional training sessions,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://www.abascalyasociados.com/blog/experta-mu-elisabet-ibanez-palomo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "developed a digital toolkit for remote learning,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.podcastcolectivaeducacion.com/episode/22-elisabet-ibanez-palomo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "and initiated mentorship programs for junior team members.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://www.abascalyasociados.com/blog/experta-mu-elisabet-ibanez-palomo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Elisabet has also presented at the National EdTech Forum and is an active member of the regional EdTech Network.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.edutechreview.mu/2024/04/elisabet-ibanez-palomo-transforming-corporate-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Her work includes leveraging learning analytics to measure and improve corporate training outcomes,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.edutechreview.mu/2024/04/elisabet-ibanez-palomo-transforming-corporate-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "as well as conducting workshop series on active learning techniques and enterprise-wide pilot projects to encourage critical thinking.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://news.profesionaleducacion.es/2024/05/abascal-elije-elisabet-ibanez-palomo-pedagogia",
+        "https://medium.com/abascalblog/pedagogia-transformadora-elisabet-ibanez-palomo-97c2eea0b41f"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "In addition to her professional responsibilities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "she volunteers with a local youth mentorship program in the MU metropolitan area.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://medium.com/abascalblog/pedagogia-transformadora-elisabet-ibanez-palomo-97c2eea0b41f"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/elisabet-ibanez-palomo-abascal",
+      "citation_number": 1,
+      "text": "Elisabet Jacinta Ibáñez Palomo is an Especialista en métodos pedagógicos at Abascal & Asociados S.C.P, where she leverages her expertise to design innovative teaching strategies. With a BS in Representante from Inmobiliaria Pedro S.A. University, Elisabet brings a unique perspective to curriculum development, blending educational theory with practical application. Recently, she completed a certification in digital learning environments, further enhancing her ability to revolutionize instructional methodologies. Elisabet is passionate about creating enterprise-wide impact through effective pedagogical frameworks."
+    },
+    "2": {
+      "url": "https://news.profesionaleducacion.es/2024/05/abascal-elije-elisabet-ibanez-palomo-pedagogia",
+      "citation_number": 2,
+      "text": "Abascal & Asociados S.C.P has recently welcomed Elisabet Jacinta Ibáñez Palomo as its latest specialist in pedagogical methods. Based in the metropolitan area of MU, Ibáñez Palomo is known for her drive to incentivize educators towards adopting innovative approaches in the classroom. The firm cited her industry knowledge and hands-on experience as vital for their upcoming enterprise-wide training initiatives. She previously led a workshop series on active learning techniques that received outstanding reviews."
+    },
+    "3": {
+      "url": "https://medium.com/abascalblog/pedagogia-transformadora-elisabet-ibanez-palomo-97c2eea0b41f",
+      "citation_number": 3,
+      "text": "Our team sat down with Elisabet Jacinta Ibáñez Palomo from Abascal & Asociados S.C.P to discuss her approach to transformative pedagogy. Elisabet, who has a background in Representante from Inmobiliaria Pedro S.A. University, highlighted the importance of incentivizing both students and educators to embrace continuous learning. She shared insights from her recent enterprise-wide pilot project, designed to encourage critical thinking across departments. Outside the office, Elisabet volunteers with a local youth mentorship program."
+    },
+    "4": {
+      "url": "https://www.podcastcolectivaeducacion.com/episode/22-elisabet-ibanez-palomo",
+      "citation_number": 4,
+      "text": "Host: 'Today I’m speaking with Elisabet Jacinta Ibáñez Palomo, a specialist in educational methods at Abascal & Asociados S.C.P. Elisabet, could you share how your academic background shapes your daily work?' Elisabet: 'Absolutely. My studies at Inmobiliaria Pedro S.A. University gave me a foundation in innovative thinking which I now apply by designing programs that incentivize teacher engagement across our organization. I’m especially excited about our new digital toolkit, which aims to revolutionize remote learning.' Host: 'That sounds promising!'"
+    },
+    "5": {
+      "url": "https://www.educationcareersmu.com/interviews/2024-06-elisabet-ibanez-palomo",
+      "citation_number": 5,
+      "text": "At just 27, Elisabet Jacinta Ibáñez Palomo has quickly become a pivotal member of Abascal & Asociados S.C.P’s pedagogical innovation team. Her enthusiasm for revolutionizing enterprise-wide educational practices has caught the attention of industry peers in the MU region. Elisabet credits her success to a habit of continuous learning and collaboration with international colleagues. She is also fluent in French, which enables her to access a wider range of pedagogical resources."
+    },
+    "6": {
+      "url": "https://www.abascalyasociados.com/blog/experta-mu-elisabet-ibanez-palomo",
+      "citation_number": 6,
+      "text": "For the past year, Elisabet Jacinta Ibáñez Palomo has played a crucial role as Especialista en métodos pedagógicos at our firm, Abascal & Asociados S.C.P. With her academic roots in Representante from Inmobiliaria Pedro S.A. University, she has led several cross-functional training sessions to incentivize knowledge sharing between departments. Elisabet’s affinity for data-driven strategy is reshaping how we measure learning outcomes company-wide. Her collaborative approach recently resulted in a new mentorship initiative for junior team members."
+    },
+    "7": {
+      "url": "https://www.edutechreview.mu/2024/04/elisabet-ibanez-palomo-transforming-corporate-education",
+      "citation_number": 7,
+      "text": "Elisabet Jacinta Ibáñez Palomo, Especialista en métodos pedagógicos at Abascal & Asociados S.C.P based in MU, is at the forefront of integrating technology into adult learning. Drawing on her degree from Inmobiliaria Pedro S.A. University, she advocates for the use of learning analytics to revolutionize corporate training. Elisabet recently presented at the National EdTech Forum, where her session on incentivizing continuous professional growth drew a record audience. She is also an active member of the regional EdTech Network."
+    }
+  }
+}

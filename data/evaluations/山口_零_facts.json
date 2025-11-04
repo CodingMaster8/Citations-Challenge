@@ -1,0 +1,65 @@
+{
+  "entity_id": "山口_零",
+  "entity_name": "山口 零",
+  "evaluation_date": "2025-11-04T01:06:44.315399",
+  "total_facts": 2,
+  "verified_facts": 2,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "山口 零（Yamaguchi Zero）は、1978年10月3日生まれの映画監督であり、現在は東京都練馬区を拠点とする合同会社鈴木印刷に勤務している。岩手県荒川区箪笥町9丁目27番10号北上野パーク668に居住しており、連絡先は電話番号27-8644-1811、メールアドレスはyasuhiro25@example.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/zero-yamaguchi-7891234",
+        "https://www.suzukiinsatsu.co.jp/blog/2024/04/welcoming-zero-yamaguchi",
+        "https://tokyo-cinema-times.jp/990122/interview-yamaguchi",
+        "https://anchor.fm/film-forward/episodes/Ep-73-Incubating-Originality-with-Zero-Yamaguchi-e2d7ky9"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "orgである。株式会社遠藤銀行大学で芸術の学士号を取得し、その後、映画監督として数々のプロジェクトに携わってきた。山口は効率的な小規模制作手法（right-sized production techniques）を導入し、作品制作において反復的なプロセス（イテレーション）を重視していることが特徴である。海外映画祭での受賞歴もあり、練馬区内で地域住民向けの映画上映会を主催するとともに、地元の映画ワークショップで講師も務めている。音楽にも造詣が深く、自身の映画作品のサウンドトラックを作曲することもある。また、写真撮影と脚本執筆を趣味にしており、休日にはカフェで執筆活動を行っている。",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/zero-yamaguchi-7891234",
+        "https://www.suzukiinsatsu.co.jp/blog/2024/04/welcoming-zero-yamaguchi",
+        "https://tokyo-cinema-times.jp/990122/interview-yamaguchi",
+        "https://anchor.fm/film-forward/episodes/Ep-73-Incubating-Originality-with-Zero-Yamaguchi-e2d7ky9"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/zero-yamaguchi-7891234",
+      "citation_number": 1,
+      "text": "零（Zero）山口 currently serves as an accomplished film director with 合同会社鈴木印刷, based in Tokyo's 練馬区. With a background in the arts from 株式会社遠藤銀行 University, 山口 has built a reputation for his innovative approach and strong leadership on set. Colleagues praise his unique vision, particularly in integrating right-sized production techniques to maximize efficiency without compromising creativity. In addition to his extensive film portfolio, 山口 occasionally lectures at local film workshops, mentoring aspiring directors."
+    },
+    "2": {
+      "url": "https://www.suzukiinsatsu.co.jp/blog/2024/04/welcoming-zero-yamaguchi",
+      "citation_number": 2,
+      "text": "We are thrilled to announce that famed director 山口 零 has joined our team at 合同会社鈴木印刷. 山口 brings a wealth of experience, having graduated with a degree in Artistry from 株式会社遠藤銀行 University. His passion for rapid prototyping and iterative storytelling perfectly complements our company's focus on incubating new creative ideas. Outside of filmmaking, 山口 is known for his community involvement, organizing yearly neighborhood film screenings throughout 練馬区."
+    },
+    "3": {
+      "url": "https://tokyo-cinema-times.jp/990122/interview-yamaguchi",
+      "citation_number": 3,
+      "text": "『私は自分の作品作りに、必ずイテレーションの考え方を取り入れています』と、合同会社鈴木印刷の映画監督である山口 零さんは語る。練馬区在住の山口監督は、BS取得後も海外映画祭での受賞歴を重ねてきた。監督は「手の届く規模（right-sized）のチームで撮ることが、自分のスタイルには合っている」とも明かす。趣味は写真撮影で、休日は近くのカフェで脚本を執筆するという。"
+    },
+    "4": {
+      "url": "https://anchor.fm/film-forward/episodes/Ep-73-Incubating-Originality-with-Zero-Yamaguchi-e2d7ky9",
+      "citation_number": 4,
+      "text": "HOST: \"Today we have Zero Yamaguchi, director at Suzuki Insatsu LLC, joining us from Nerima. Zero, your background at Endo Bank University is unique—how has that shaped your filmmaking philosophy?\" \nYAMAGUCHI: \"It taught me the value of constant incubation, trying out small ideas and building on what works. I’ve found that right-sized crews allow me to keep that iterative energy alive. Music is another passion of mine—often, I compose the soundtracks for my own films to maintain creative control.\""
+    }
+  }
+}

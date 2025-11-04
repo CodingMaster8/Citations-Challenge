@@ -1,0 +1,174 @@
+{
+  "entity_id": "ludwig_heidrich-walter",
+  "entity_name": "Ludwig Heidrich-Walter",
+  "evaluation_date": "2025-11-04T01:06:19.424286",
+  "total_facts": 13,
+  "verified_facts": 9,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Ludwig Heidrich-Walter,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on February 2,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1972,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 53-year-old professional based in Georgia (GA).",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ludwig-heidrich-walter",
+        "https://www.georgiahairstylenews.com/profiles/innovators-ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He is currently employed as a Friseur and master stylist at Fischer KG,",
+      "validated_sources": [
+        1,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ludwig-heidrich-walter",
+        "https://www.georgiahairstylenews.com/profiles/innovators-ludwig-heidrich-walter",
+        "https://podcast.futuresalon.com/episodes/ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where he is recognized for his expertise in innovative hair techniques,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ludwig-heidrich-walter",
+        "https://www.georgiahairstylenews.com/profiles/innovators-ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "including mesh-inspired styles.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ludwig-heidrich-walter",
+        "https://www.georgiahairstylenews.com/profiles/innovators-ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Ludwig holds a Bachelor of Science degree in Pfleger from Drubin University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He regularly leads training sessions for new team members and mentors hires on client service and salon operations.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.georgiahairstylenews.com/profiles/innovators-ludwig-heidrich-walter",
+        "https://podcast.futuresalon.com/episodes/ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "He integrates Envisioneer technology into salon processes and has explored the use of 3D-printed accessories in hairstyles.",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://blog.fischerkg.com/team-spotlight-ludwig-heidrich-walter",
+        "https://podcast.futuresalon.com/episodes/ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Outside of the salon,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "he volunteers at local events focused on health and style and spends time hiking in the Georgia countryside.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ludwig-heidrich-walter",
+        "https://blog.fischerkg.com/team-spotlight-ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "His early experience in his family's barber shop contributed to his skills in the haircare field.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.georgiahairstylenews.com/profiles/innovators-ludwig-heidrich-walter"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/ludwig-heidrich-walter",
+      "citation_number": 1,
+      "text": "Currently working as a Friseur at Fischer KG in Georgia, Ludwig Heidrich-Walter is recognized for his creative flair and strong collaboration skills. Ludwig holds a BS in Pfleger from Drubin University, bringing a unique perspective to client care and salon management. His enthusiasm for innovative techniques and mesh-inspired styles helps set Fischer KG apart in the local scene. Outside of work, Ludwig regularly volunteers at community events focused on health and style."
+    },
+    "2": {
+      "url": "https://blog.fischerkg.com/team-spotlight-ludwig-heidrich-walter",
+      "citation_number": 2,
+      "text": "In our latest team spotlight, we’re delighted to feature Ludwig Heidrich-Walter, one of Fischer KG’s most team-oriented stylists. Ludwig’s journey began at Drubin University with a background in Pfleger studies, which informs his compassionate approach to client interactions. He’s especially enthusiastic about integrating Envisioneer technology into our salon processes for a streamlined experience. When he’s not at the salon, Ludwig enjoys hiking in the Georgia countryside and experimenting with sustainable haircare solutions."
+    },
+    "3": {
+      "url": "https://www.georgiahairstylenews.com/profiles/innovators-ludwig-heidrich-walter",
+      "citation_number": 3,
+      "text": "As reported by Georgia Hairstyle News, Ludwig Heidrich-Walter, 53, brings decades of expertise to his role as a master stylist at Fischer KG. Known among colleagues for his embrace of new trends—especially those incorporating mesh textures—Ludwig combines technical skill with a distinctly team-driven approach. With a degree in Pfleger from Drubin University, he often mentors new hires on providing attentive, holistic service. Ludwig also credits his formative years spent working in his family's barber shop for shaping his dedication to the craft."
+    },
+    "4": {
+      "url": "https://podcast.futuresalon.com/episodes/ludwig-heidrich-walter",
+      "citation_number": 4,
+      "text": "\"What excites me most is using Envisioneer software to personalize each client experience,\" shares Ludwig Heidrich-Walter in this week's episode. The Fischer KG stylist goes on to discuss how his background in client care, backed by his education at Drubin University, informs his day-to-day practice. Ludwig also touches on his passion for working collaboratively, often leading training sessions for newer team members. He mentions that he’s currently exploring ways to incorporate 3D-printed accessories into modern hairstyles."
+    }
+  }
+}

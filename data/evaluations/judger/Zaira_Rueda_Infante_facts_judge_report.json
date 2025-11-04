@@ -1,0 +1,90 @@
+{
+  "entity_name": "Zaira Rueda Infante",
+  "evaluation_date": "2025-11-04T01:10:46.377074",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_009",
+      "fact": "She works as an archivist at Hermanos Lucena S.A. in Almer\u00eda,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently identify Zaira Rueda Infante as an archivist (or equivalent title) employed at Hermanos Lucena S.A., and several explicitly mention the location Almer\u00eda. Source [1] refers to her as an 'Archivista at Hermanos Lucena S.A. in Almer\u00eda'; [2] calls her the 'lead archivist' at the same company; [3] describes her as working at Hermanos Lucena S.A. and notes she is from Almer\u00eda; [4] includes her own discussion of her role as archivist at that company; and [6] confirms she currently works there. Together, these sources directly and sufficiently support the claim that she works as an archivist at Hermanos Lucena S.A. in Almer\u00eda.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where she has led the digitization of archival records and the implementation of a company-wide digital transformation project,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Zaira Rueda Infante is the lead archivist and a driving force behind the digitization of archival records, directly supporting the first part of the fact. Source [3] confirms that she initiated a company-wide digital transformation project, supporting the second part. Together, these sources accurately and sufficiently substantiate the claim that she led both the digitization of archival records and the implementation of a company-wide digital transformation project.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "including a cloud-based document repository and automation tools for record management.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly mentions that Zaira Rueda Infante led the implementation of a cloud-based document repository, while source [5] describes her work integrating automation tools with the archive. Together, these sources directly support both components of the fact \u2014 the cloud-based repository and the automation tools for record management. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Zaira holds a BS in Operador from Bar\u00f3 & Asociados S.L. University,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Zaira Rueda Infante has a BS in Operador from Bar\u00f3 & Asociados S.L. University. This directly supports the fact as written, with no discrepancies or missing elements. The source clearly attributes the degree and the institution to Zaira, matching the fact exactly.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "with specialization in digital archiving techniques.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Zaira Rueda Infante specialized in digital archiving techniques as part of her education at Bar\u00f3 & Asociados S.L. University. This directly supports the fact without requiring inference or additional context. There are no contradictions or missing elements related to the specialization claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Her contributions to updating cataloguing systems have improved both accessibility and security of information at her workplace and prompted the adoption of modern information management practices across departments.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Zaira Rueda Infante was key in envisioning an upgraded cataloguing system that improved both accessibility and security, and that her efforts inspired multiple departments to adopt more modern approaches to information management. These statements directly support all elements of the fact, including her role in updating cataloguing systems, the resulting improvements in accessibility and security, and the cross-departmental adoption of modern practices.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "She has participated in an international archivist exchange program and recently obtained a certification in digital preservation methodologies.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Zaira Rueda Infante mentioned her recent involvement in an international archivist exchange program, directly supporting the first part of the fact. Source [6] clearly notes that she recently completed a certification in digital preservation methodologies, supporting the second part. Both components of the fact are directly corroborated by the cited sources, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Zaira is involved in heritage preservation initiatives in the region and has coordinated public outreach events at the Almer\u00eda Public Library.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Zaira Rueda Infante is active in regional heritage preservation initiatives, directly supporting the first part of the fact. Source [6] confirms that she volunteers at the Almer\u00eda Public Library and has helped coordinate public outreach events, supporting the second part. Together, these citations fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "In addition to her archival work,",
+      "is_accurately_cited": true,
+      "reasoning": "The phrase 'In addition to her archival work,' implies that Zaira Rueda Infante engages in activities beyond her primary role as an archivist. Multiple cited sources confirm this. Source [1] mentions that she mentors local students interested in library science, which is an activity outside her archival duties. Source [2] notes her avid hiking, which, while personal, still supports the idea of additional pursuits beyond work. Source [3] states she is active in regional heritage preservation initiatives, and source [6] reports her volunteering at the Almer\u00eda Public Library and coordinating public outreach events. These collectively demonstrate that she participates in activities beyond her archival work, thus accurately supporting the fact.",
+      "missing_support": [],
+      "excess_citations": [
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "she mentors local students interested in library science and pursues graphic design as a side interest.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Zaira Rueda Infante enjoys mentoring local students interested in library science, directly supporting the first part of the fact. Source [5] includes her own statement that she finds inspiration through graphic design, which she likes to do on the side, directly supporting the second part. Together, these two sources fully and accurately substantiate both elements of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

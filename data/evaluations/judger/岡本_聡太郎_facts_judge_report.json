@@ -1,0 +1,127 @@
+{
+  "entity_name": "\u5ca1\u672c \u8061\u592a\u90ce",
+  "evaluation_date": "2025-11-04T01:09:37.825450",
+  "total_facts": 14,
+  "accurately_cited": 12,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "\u5ca1\u672c \u8061\u592a\u90ce",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources [1], [4], [6], [7], and [8] explicitly mention \u5ca1\u672c \u8061\u592a\u90ce and provide consistent biographical and professional details about him. Since the fact being verified is simply the name '\u5ca1\u672c \u8061\u592a\u90ce', the presence of this name in each source is sufficient to confirm accurate citation. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 37-year-old washi artisan based in FJ.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited sources confirm that \u5ca1\u672c \u8061\u592a\u90ce is a washi artisan affiliated with \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797 and that he is active in FJ's craft community, which supports the 'washi artisan based in FJ' portion. However, none of the sources mention his age (37 years old). Therefore, the age component is unsupported, making the overall fact only partially verified.",
+      "missing_support": [
+        "Age (37 years old)"
+      ],
+      "excess_citations": [
+        1,
+        6
+      ]
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "He currently works at \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [2], [4], [6], [8]) explicitly identify \u5ca1\u672c \u8061\u592a\u90ce as being employed at or working for \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797. The language used in each source\u2014such as 'a seasoned washi artisan at \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797,' 'his journey at \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797,' 'his role at \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797,' 'a leading artisan from \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797,' and 'found his calling at \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797'\u2014clearly supports the claim that he currently works there. There are no contradictions or missing elements related to this employment fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where he has specialized in traditional Japanese papermaking for over a decade.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that \u5ca1\u672c \u8061\u592a\u90ce is a seasoned washi artisan with over a decade of experience specializing in traditional Japanese papermaking. This directly supports both the duration ('over a decade') and the area of specialization ('traditional Japanese papermaking') mentioned in the fact. There are no contradictions or missing elements relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "\u5ca1\u672c holds a degree in \u304a\u7b11\u3044\u82b8\u4eba from \u682a\u5f0f\u4f1a\u793e\u7530\u4e2d\u6c34\u7523 University",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [4], and [8]) explicitly state that \u5ca1\u672c \u8061\u592a\u90ce has a degree in \u304a\u7b11\u3044\u82b8\u4eba from \u682a\u5f0f\u4f1a\u793e\u7530\u4e2d\u6c34\u7523 University. The wording in each source directly supports both the field of study (\u304a\u7b11\u3044\u82b8\u4eba) and the institution (\u682a\u5f0f\u4f1a\u793e\u7530\u4e2d\u6c34\u7523 University). There are no contradictions or missing elements, and all citations are relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "a background that has influenced his creative approach to washi production.",
+      "is_accurately_cited": true,
+      "reasoning": "Multiple sources explicitly link \u5ca1\u672c\u8061\u592a\u90ce\u2019s background to his creative approach in washi production. Source [1] mentions his background in comedy and how it brings creativity to his craft. Source [2] states that his time studying at \u682a\u5f0f\u4f1a\u793e\u7530\u4e2d\u6c34\u7523 University shaped his unconventional approach to washi. Source [3] attributes his innovative spirit to his diverse educational background. Source [5] reinforces that his comedy background influences the energy and creativity of his workshops. Source [6] again ties his education to his innovative synthesis of traditional and modern techniques. Together, these sources consistently support the claim that his background has influenced his creative approach to washi production.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "At \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 4, and 6) explicitly mention that \u5ca1\u672c \u8061\u592a\u90ce works at or is affiliated with \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797. Each source provides context about his role as a washi artisan or his activities at the company. There are no contradictions or missing elements for this fact, and all citations consistently support the claim that he is at \u682a\u5f0f\u4f1a\u793e\u677e\u672c\u8fb2\u6797.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "he combines ancient and modern techniques and has introduced bespoke patterns inspired by contemporary art and local plant fibers.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] states that \u5ca1\u672c synthesizes ancient and modern techniques, directly supporting the first part of the fact. Source [2] confirms that he combines traditional craftsmanship with innovative processes and has begun experimenting with locally sourced plant fibers, supporting the 'local plant fibers' portion. Source [3] explicitly mentions that he introduced bespoke patterns inspired by contemporary art, confirming the final element. Together, the three sources comprehensively and accurately support all components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "\u5ca1\u672c has participated in collaborations with local artists and calligraphers,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] states that \u5ca1\u672c is a sought-after collaborator among local artists, directly supporting the claim of collaboration with local artists. Source [6] explicitly mentions a recent collaboration with a local calligrapher, confirming the second part of the fact. Together, these citations provide direct and sufficient evidence that \u5ca1\u672c has participated in collaborations with both local artists and calligraphers.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "and has been recognized for creating washi installations for exhibitions and custom pieces for a major restaurant opening in FJ.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions that \u5ca1\u672c\u8061\u592a\u90ce\u2019s paper installations were featured in a recent exhibit, indicating recognition for his washi installations. Source [5] directly states that he created washi for a major restaurant opening in FJ. Together, these sources support both parts of the fact: recognition for washi installations in exhibitions and creation of custom pieces for a major restaurant opening in FJ.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "His research includes the use of recycled textiles and natural indigo dyes for sustainable papermaking.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [6] mentions that \u5ca1\u672c\u8061\u592a\u90ce synthesizes classical papermaking techniques with unexpected materials such as recycled textiles, which supports the recycled textiles portion of the claim. Source [8] states that he researches plant-based dyes and sustainable papermaking methods, which supports the general idea of sustainable papermaking and dye research but does not specifically mention natural indigo dyes. Therefore, while the sources collectively support parts of the claim, they do not confirm the specific use of natural indigo dyes. The fact is only partially supported.",
+      "missing_support": [
+        "Specific mention of natural indigo dyes"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "\u5ca1\u672c also leads workshops on eco-friendly production methods,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that \u5ca1\u672c is an advocate for environmental sustainability and often leads community workshops on eco-friendly production methods. This directly supports the claim that he leads workshops on eco-friendly production methods. The source aligns with the entity and provides sufficient detail to verify the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "mentors emerging craftspeople,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that \u5ca1\u672c mentors young craftspersons, encouraging them to develop their own perspectives, which directly supports the claim that he mentors emerging craftspeople. Source [7] further supports this by describing his workshop teaching style and individualized instruction, reinforcing his mentoring role. Both sources consistently describe mentoring or teaching activities related to craftspeople, providing sufficient and accurate support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "and was awarded a regional grant for educational outreach in local schools.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [8] explicitly states that \u5ca1\u672c\u8061\u592a\u90ce was awarded a regional grant to support educational outreach in local schools. This directly matches the fact being verified, covering both the award (regional grant) and its purpose (educational outreach in local schools). Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

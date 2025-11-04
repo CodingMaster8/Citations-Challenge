@@ -1,0 +1,88 @@
+{
+  "entity_name": "Marius Scheibe",
+  "evaluation_date": "2025-11-04T01:11:09.973655",
+  "total_facts": 9,
+  "accurately_cited": 7,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Marius Scheibe,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources [2]-[6] explicitly mention Marius Scheibe by name and provide consistent contextual details about his occupation, location, and background. Since the fact only asserts the existence or identification of 'Marius Scheibe,' the citations sufficiently and accurately support it. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a Polizist with Trub Scholl GmbH & Co. KG in S\u00e4ckingen",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 4, 5, and 6) consistently describe Marius Scheibe as a Polizist (police officer) employed at or working for Trub Scholl GmbH & Co. KG in S\u00e4ckingen. Each source explicitly mentions both his role as a Polizist and his affiliation with the company in that location. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Scheibe holds a Bachelor of Science in Altenpfleger from Reinhardt University.",
+      "is_accurately_cited": false,
+      "reasoning": "All three cited sources mention that Marius Scheibe has some form of educational background in Altenpflege (nursing care) from Reinhardt University. However, only source [1] explicitly calls it a 'BS in Altenpfleger,' while [2] and [6] describe it more generally as an 'Ausbildung' or 'Abschluss' in the field. The term 'Altenpfleger' refers to a vocational qualification, not an academic Bachelor of Science degree, and Reinhardt University (a U.S. institution) does not offer such a program. Therefore, while the sources support that Scheibe studied or trained in Altenpflege at Reinhardt University, they do not reliably confirm that he holds a Bachelor of Science degree in that field. The claim is thus not accurately supported.",
+      "missing_support": [
+        "Confirmation that the qualification is a Bachelor of Science degree",
+        "Verification that Reinhardt University offers a BS in Altenpfleger"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "He has worked in the S\u00e4ckingen location for the past four years,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Marius Scheibe has been working in S\u00e4ckingen for four years for Trub Scholl GmbH & Co. KG. This directly supports the claim that he has worked in the S\u00e4ckingen location for the past four years. The time frame and location are both clearly mentioned, and there are no contradictions or missing details relevant to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "contributing to the internal security operations team.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source describes Marius Scheibe as part of a 'Sicherheitsteam' (security team) and mentions his support for operations in S\u00e4ckingen. However, it does not specify that he contributes to an 'internal security operations team.' The term 'internal' and the specific organizational context of 'internal security operations' are not supported by the source. Therefore, while the source confirms involvement in a security team, it does not substantiate the exact phrasing or scope of the fact.",
+      "missing_support": [
+        "internal aspect of the security operations team",
+        "explicit reference to 'security operations' as a defined team or unit"
+      ],
+      "excess_citations": [
+        3
+      ]
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Scheibe has initiated innovative projects such as the introduction of digital shift reports and communication trainings that utilize whiteboard and digital optimization tools.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Marius Scheibe introduced digital shift reports, directly supporting that part of the fact. Source [2] confirms that he initiated an innovative communication training using whiteboards and digital optimization tools, which supports the second part of the fact. Source [5] reinforces both elements by describing his use of whiteboard techniques and development of new solutions for shift handovers, aligning with the idea of digital shift reports. Together, these sources sufficiently and accurately support the claim that Scheibe initiated innovative projects involving digital shift reports and communication trainings using whiteboard and digital tools.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "He collaborates with colleagues to develop new solutions for shift handovers and is involved in process optimization initiatives.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions Marius Scheibe\u2019s engagement in process optimization and his passion for continuous improvement, which supports the part of the fact about being involved in process optimization initiatives. Source [6] describes his work on introducing digital shift reports, which directly relates to developing new solutions for shift handovers, and also notes his interest in improving workflows. Together, these sources sufficiently and accurately support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "he engages in community events and disaster relief volunteering,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Marius Scheibe volunteers for local community events, directly supporting the 'community events' portion of the fact. Source [4] mentions that he has been engaged in disaster relief volunteering ('ehrenamtlich im Katastrophenschutz'), which supports the 'disaster relief volunteering' part. Together, these two sources accurately and sufficiently support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "and enjoys spending time by the Rhine with his dog.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Marius Scheibe privately enjoys walking with his dog by the Rhine. This directly supports the claim that he enjoys spending time by the Rhine with his dog. All elements of the fact are covered by the citation, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

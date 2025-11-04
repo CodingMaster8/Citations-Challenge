@@ -1,0 +1,88 @@
+{
+  "entity_name": "Rose K\u00e4ster",
+  "evaluation_date": "2025-11-04T01:10:43.036075",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a Medizininformatiker specializing in healthcare IT systems at J\u00e4ntsch AG & Co. OHG in Finsterwalde",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly identify Rose K\u00e4ster as a Medizininformatiker (medical informatics specialist) working at J\u00e4ntsch AG & Co. OHG in Finsterwalde. Source [1] directly states her role and specialization in healthcare informatics, describing her work on data systems for hospitals and clinics, which aligns with 'healthcare IT systems.' Source [3] corroborates her position at the same company and her involvement in digital transformation and electronic health record projects, further supporting the specialization in healthcare IT. Together, these sources fully substantiate the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "K\u00e4ster holds a BS in Chirurgiemechaniker from Reinhardt Etzold KG University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [5] explicitly state that Rose K\u00e4ster earned or holds a degree (BS) in Chirurgiemechaniker from Reinhardt Etzold KG University. Source [1] directly mentions she graduated from that university with a BS in Chirurgiemechaniker, and source [5] reiterates that she has a degree in Chirurgiemechaniker from the same institution. There are no contradictions or missing elements; all parts of the fact are supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where her studies laid the foundation for her career in medical informatics.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources (1, 2, and 5) mention Rose K\u00e4ster\u2019s studies at Reinhardt Etzold KG University and connect them to her later career in medical informatics. Source [1] states she graduated from that university and is now a Medizininformatiker, implying her education contributed to her career foundation. Source [2] explicitly notes that she draws on her background from studies at the same university in her current informatics work, directly supporting the idea that her studies laid the foundation for her career. Source [5] reinforces this by linking her degree to her dedication to advancing healthcare IT. Together, these sources sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "With over twenty years of professional experience,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Rose K\u00e4ster has 'over two decades of experience in healthcare informatics,' which directly supports the claim that she has over twenty years of professional experience. The phrasing 'over two decades' is equivalent to 'over twenty years,' and the context clearly refers to her professional experience. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "she has led the development of a stand-alone medical informatics platform and coordinated pilot projects for electronic health record integration.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Rose K\u00e4ster leads the development of a stand-alone medical informatics platform at J\u00e4ntsch AG & Co. OHG, directly supporting the first part of the fact. Source [3] confirms that she coordinated a pilot project for electronic health records, supporting the second part. Together, these citations accurately and sufficiently substantiate both elements of the claim without contradiction or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "K\u00e4ster is recognized for advancing user-friendly interfaces and interoperability solutions for hospitals and clinics.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Rose K\u00e4ster leads development of a medical informatics platform and that her expertise in integrating user-friendly interfaces and solving interoperability challenges has been instrumental. Source [5] further supports this by describing her introduction of a streamlined interface for medical staff to access patient records, emphasizing her focus on user experience in healthcare IT. Together, these sources substantiate that K\u00e4ster is recognized for advancing user-friendly interfaces and interoperability solutions in the healthcare context (hospitals and clinics).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She has received the Finsterwalde annual Health Innovation Prize for her contributions to patient data security frameworks.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [8] explicitly states that Rose K\u00e4ster was awarded the city\u2019s annual Health Innovation Prize in Finsterwalde for her distinct contributions at J\u00e4ntsch AG & Co. OHG, specifically recognizing her work in patient data security frameworks. This directly supports both the award and the reason for it as described in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "K\u00e4ster volunteers at local science fairs,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Rose K\u00e4ster 'regularly volunteers at local science fairs promoting STEM careers.' This directly supports the claim that she volunteers at local science fairs. The information is specific, unambiguous, and matches the entity and activity described in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "participates in local animal rescue initiatives,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] explicitly states that Rose K\u00e4ster volunteers with a local animal rescue, which directly supports the claim that she participates in local animal rescue initiatives. The wording 'volunteers with a local animal rescue' clearly indicates active participation in such initiatives. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "and attends healthcare technology forums across CY.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Rose K\u00e4ster often attends industry forums across CY. Since the fact claims she attends healthcare technology forums across CY, and the context of the source is her work in healthcare IT, the term 'industry forums' reasonably refers to healthcare technology forums. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entity_name": "\u5c71\u53e3 \u96f6",
+  "evaluation_date": "2025-11-04T01:07:38.664237",
+  "total_facts": 2,
+  "accurately_cited": 1,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "\u5c71\u53e3 \u96f6\uff08Yamaguchi Zero\uff09\u306f\u30011978\u5e7410\u67083\u65e5\u751f\u307e\u308c\u306e\u6620\u753b\u76e3\u7763\u3067\u3042\u308a\u3001\u73fe\u5728\u306f\u6771\u4eac\u90fd\u7df4\u99ac\u533a\u3092\u62e0\u70b9\u3068\u3059\u308b\u5408\u540c\u4f1a\u793e\u9234\u6728\u5370\u5237\u306b\u52e4\u52d9\u3057\u3066\u3044\u308b\u3002\u5ca9\u624b\u770c\u8352\u5ddd\u533a\u7baa\u7b25\u753a9\u4e01\u76ee27\u756a10\u53f7\u5317\u4e0a\u91ce\u30d1\u30fc\u30af668\u306b\u5c45\u4f4f\u3057\u3066\u304a\u308a\u3001\u9023\u7d61\u5148\u306f\u96fb\u8a71\u756a\u53f727-8644-1811\u3001\u30e1\u30fc\u30eb\u30a2\u30c9\u30ec\u30b9\u306fyasuhiro25@example.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited sources (1\u20134) consistently describe \u5c71\u53e3 \u96f6 as a film director affiliated with \u5408\u540c\u4f1a\u793e\u9234\u6728\u5370\u5237 (Suzuki Insatsu LLC) and based in Tokyo\u2019s \u7df4\u99ac\u533a, which supports part of the claim. However, none of the sources mention his date of birth (1978\u5e7410\u67083\u65e5), specific residential address in \u5ca9\u624b\u770c\u8352\u5ddd\u533a\u7baa\u7b25\u753a, phone number, or email address. These personal details are entirely unsupported. Therefore, while the employment and general location are corroborated, the majority of the fact\u2019s details lack citation support.",
+      "missing_support": [
+        "Date of birth (1978\u5e7410\u67083\u65e5)",
+        "Specific residential address (\u5ca9\u624b\u770c\u8352\u5ddd\u533a\u7baa\u7b25\u753a9\u4e01\u76ee27\u756a10\u53f7\u5317\u4e0a\u91ce\u30d1\u30fc\u30af668)",
+        "Phone number (27-8644-1811)",
+        "Email address (yasuhiro25@example.)"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_002",
+      "fact": "org\u3067\u3042\u308b\u3002\u682a\u5f0f\u4f1a\u793e\u9060\u85e4\u9280\u884c\u5927\u5b66\u3067\u82b8\u8853\u306e\u5b66\u58eb\u53f7\u3092\u53d6\u5f97\u3057\u3001\u305d\u306e\u5f8c\u3001\u6620\u753b\u76e3\u7763\u3068\u3057\u3066\u6570\u3005\u306e\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u306b\u643a\u308f\u3063\u3066\u304d\u305f\u3002\u5c71\u53e3\u306f\u52b9\u7387\u7684\u306a\u5c0f\u898f\u6a21\u5236\u4f5c\u624b\u6cd5\uff08right-sized production techniques\uff09\u3092\u5c0e\u5165\u3057\u3001\u4f5c\u54c1\u5236\u4f5c\u306b\u304a\u3044\u3066\u53cd\u5fa9\u7684\u306a\u30d7\u30ed\u30bb\u30b9\uff08\u30a4\u30c6\u30ec\u30fc\u30b7\u30e7\u30f3\uff09\u3092\u91cd\u8996\u3057\u3066\u3044\u308b\u3053\u3068\u304c\u7279\u5fb4\u3067\u3042\u308b\u3002\u6d77\u5916\u6620\u753b\u796d\u3067\u306e\u53d7\u8cde\u6b74\u3082\u3042\u308a\u3001\u7df4\u99ac\u533a\u5185\u3067\u5730\u57df\u4f4f\u6c11\u5411\u3051\u306e\u6620\u753b\u4e0a\u6620\u4f1a\u3092\u4e3b\u50ac\u3059\u308b\u3068\u3068\u3082\u306b\u3001\u5730\u5143\u306e\u6620\u753b\u30ef\u30fc\u30af\u30b7\u30e7\u30c3\u30d7\u3067\u8b1b\u5e2b\u3082\u52d9\u3081\u3066\u3044\u308b\u3002\u97f3\u697d\u306b\u3082\u9020\u8a63\u304c\u6df1\u304f\u3001\u81ea\u8eab\u306e\u6620\u753b\u4f5c\u54c1\u306e\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af\u3092\u4f5c\u66f2\u3059\u308b\u3053\u3068\u3082\u3042\u308b\u3002\u307e\u305f\u3001\u5199\u771f\u64ae\u5f71\u3068\u811a\u672c\u57f7\u7b46\u3092\u8da3\u5473\u306b\u3057\u3066\u304a\u308a\u3001\u4f11\u65e5\u306b\u306f\u30ab\u30d5\u30a7\u3067\u57f7\u7b46\u6d3b\u52d5\u3092\u884c\u3063\u3066\u3044\u308b\u3002",
+      "is_accurately_cited": true,
+      "reasoning": "All four sources consistently describe \u5c71\u53e3 \u96f6 as a film director affiliated with \u5408\u540c\u4f1a\u793e\u9234\u6728\u5370\u5237 (an organization), holding a degree in arts from \u682a\u5f0f\u4f1a\u793e\u9060\u85e4\u9280\u884c University. They confirm his use of right-sized production techniques and iterative (\u30a4\u30c6\u30ec\u30fc\u30b7\u30e7\u30f3) processes in filmmaking. Sources [1]\u2013[3] mention his involvement in local film workshops and community screenings in \u7df4\u99ac\u533a, while [3] notes overseas film festival awards. Source [4] adds that he composes his own soundtracks, aligning with the claim about his musical involvement. [3] also supports his hobbies of photography and scriptwriting at caf\u00e9s. Together, the citations sufficiently and accurately support all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

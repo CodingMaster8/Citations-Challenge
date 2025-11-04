@@ -1,0 +1,219 @@
+{
+  "entity_id": "samantha_dennis",
+  "entity_name": "Samantha Dennis",
+  "evaluation_date": "2025-11-04T01:06:42.564553",
+  "total_facts": 19,
+  "verified_facts": 9,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Samantha Dennis,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1968,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a chemical engineer based in Pollardton,",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://blog.cookeandsons.com/meet-our-team/samantha-dennis",
+        "https://soundwavespodcasts.my/episodes/mesh-redefined-ep47"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "MY.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She resides at Flat 88,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Oliver Plaza,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "South Amanda,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "DE3 2NN and can be contacted at +44(0)1144960183 or paynenorman@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Dennis holds a BS in Leisure from Myers-King University.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/samanthadennis-cookeandsons",
+        "https://thechemicalvoice.my/interviews/breaking-barriers-samantha-dennis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "At Cooke and Sons,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "she is recognized for her expertise in integrating mesh technology within chemical processes and has consulted on large-scale industrial projects in the region.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/samanthadennis-cookeandsons",
+        "https://www.pollardtonlocalnews.my/business/dennis-leading-edge"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She recently led a sustainability initiative that reduced plant waste by 12% and delivered a keynote at the MY Business Leadership Summit.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.cookeandsons.com/meet-our-team/samantha-dennis",
+        "https://www.pollardtonlocalnews.my/business/dennis-leading-edge"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Her work emphasizes process optimization and business-focused engineering solutions,",
+      "validated_sources": [
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://blog.cookeandsons.com/meet-our-team/samantha-dennis",
+        "https://www.pollardtonlocalnews.my/business/dennis-leading-edge",
+        "https://thechemicalvoice.my/interviews/breaking-barriers-samantha-dennis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and she is involved in an ongoing research collaboration with the Central MY Science Institute.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://thechemicalvoice.my/interviews/breaking-barriers-samantha-dennis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Outside her professional role,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Dennis volunteers with a local STEM mentorship program and pursues ceramics as a creative outlet.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/samanthadennis-cookeandsons",
+        "https://soundwavespodcasts.my/episodes/mesh-redefined-ep47"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "She is also known for hiking local trails in Pollardton with her rescue dog,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.cookeandsons.com/meet-our-team/samantha-dennis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Tilly.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.cookeandsons.com/meet-our-team/samantha-dennis"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/samanthadennis-cookeandsons",
+      "citation_number": 1,
+      "text": "Samantha Dennis is recognized for her innovative approach to integrating mesh technology within chemical processes at Cooke and Sons. Based in Pollardton, she leverages her BS in Leisure from Myers-King University to bring a unique perspective to engineering challenges. Samantha’s colleagues appreciate her commitment to fostering business-focused collaboration across departments. Outside of work, she volunteers with a local STEM mentorship program."
+    },
+    "2": {
+      "url": "https://blog.cookeandsons.com/meet-our-team/samantha-dennis",
+      "citation_number": 2,
+      "text": "At Cooke and Sons, Samantha Dennis stands out not only as a seasoned chemical engineer but also as an enthusiastic advocate for redefining industry standards. Her deep interest in business-focused solutions helps bridge the gap between the lab and the boardroom. Samantha recently spearheaded a sustainability initiative that reduced plant waste by 12%. When she isn’t tackling complex engineering problems, you’ll find her hiking the Pollardton trails with her rescue dog, Tilly."
+    },
+    "3": {
+      "url": "https://www.pollardtonlocalnews.my/business/dennis-leading-edge",
+      "citation_number": 3,
+      "text": "Pollardton’s own Samantha Dennis, 56, has been at the forefront of chemical engineering innovation at Cooke and Sons, drawing on her diverse academic background from Myers-King University. Widely respected for her expertise in mesh integration, Dennis is often called upon to consult on large-scale industrial projects across the region. She recently delivered a keynote at the MY Business Leadership Summit. The event highlighted her commitment to redefining conventional workflows in favor of agile, business-focused solutions."
+    },
+    "4": {
+      "url": "https://thechemicalvoice.my/interviews/breaking-barriers-samantha-dennis",
+      "citation_number": 4,
+      "text": "In our exclusive interview, Samantha Dennis shared her passion for bringing business-focused engineering solutions to fruition at Cooke and Sons. With a background that started in leisure studies at Myers-King University, Samantha describes her career trajectory as unconventional but deeply rewarding. She has become a vocal proponent of integrating mesh design principles into process optimization. Samantha also mentioned her ongoing research collaboration with the Central MY Science Institute."
+    },
+    "5": {
+      "url": "https://soundwavespodcasts.my/episodes/mesh-redefined-ep47",
+      "citation_number": 5,
+      "text": "\"One thing I always tell my team is, you need to look beyond the formulas and understand the business impact,\" Samantha Dennis explains in this week’s episode. As a chemical engineer at Cooke and Sons in Pollardton, she’s gained a reputation for redefining how mesh solutions can streamline production lines. Her curiosity doesn’t stop at the lab—Samantha has recently picked up ceramics as a creative outlet. Listeners will appreciate her candid thoughts on fostering cross-functional collaboration and continuous learning."
+    }
+  }
+}

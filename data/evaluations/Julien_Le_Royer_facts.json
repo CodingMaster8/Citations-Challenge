@@ -1,0 +1,261 @@
+{
+  "entity_id": "julien_le_royer",
+  "entity_name": "Julien Le Royer",
+  "evaluation_date": "2025-11-04T01:19:06.700044",
+  "total_facts": 23,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Julien Le Royer,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 16,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1993,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 31-year-old writer based in Ferrand-les-Bains,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://ferrandinfo.fr/societe/entreprendre-avec-julien-le-royer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "KP.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He works as an écrivain at Pires,",
+      "validated_sources": [
+        1,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/julienleroyer",
+        "https://kplifestylemag.fr/interviews/2024/interview-julien-le-royer-pires",
+        "https://ferrandinfo.fr/societe/entreprendre-avec-julien-le-royer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "a role in which he draws from his background as a trained parfumeur.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/julienleroyer",
+        "https://kplifestylemag.fr/interviews/2024/interview-julien-le-royer-pires"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Le Royer holds a Bachelor of Science from Besnard SA University,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/julienleroyer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "where he studied the intersection of sensory experiences and narrative.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/julienleroyer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "He is known for blending literature and perfumery in his projects,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://leprogres-kp.fr/actualites/2024/06/15/julien-le-royer-lance-nouvelle-oeuvre-olfactive"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "including a recent critically acclaimed work accompanied by a sensory installation at the Ferrand-les-Bains municipal library.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://leprogres-kp.fr/actualites/2024/06/15/julien-le-royer-lance-nouvelle-oeuvre-olfactive"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Le Royer is active in the local innovation community,",
+      "validated_sources": [
+        1,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/julienleroyer",
+        "https://leprogres-kp.fr/actualites/2024/06/15/julien-le-royer-lance-nouvelle-oeuvre-olfactive",
+        "https://ferrandinfo.fr/societe/entreprendre-avec-julien-le-royer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "participating in the Innovate network and the Syndicate network,",
+      "validated_sources": [
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://leprogres-kp.fr/actualites/2024/06/15/julien-le-royer-lance-nouvelle-oeuvre-olfactive",
+        "https://kplifestylemag.fr/interviews/2024/interview-julien-le-royer-pires",
+        "https://ferrandinfo.fr/societe/entreprendre-avec-julien-le-royer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "as well as organizing storytelling workshops for young entrepreneurs.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://ferrandinfo.fr/societe/entreprendre-avec-julien-le-royer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "He also volunteers at the community library to promote literary access among youth.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://ferrandinfo.fr/societe/entreprendre-avec-julien-le-royer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Outside his professional activities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "he has contributed as a radio columnist and often draws inspiration from Ferrand-les-Bains' cultural heritage.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.pires.fr/team/julien-le-royer",
+        "https://leprogres-kp.fr/actualites/2024/06/15/julien-le-royer-lance-nouvelle-oeuvre-olfactive"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Julien’s address is 80,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "rue Nguyen,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "41283 Diallo,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "Ferrand-les-Bains,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "KP,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "and he can be contacted at 0255945372 or dguillon@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/julienleroyer",
+      "citation_number": 1,
+      "text": "Julien Le Royer is an écrivain at Pires, where he brings a distinctive creative vision rooted in his background as a trained parfumeur. Based in Ferrand-les-Bains, KP, Julien’s work bridges the gap between scent and storytelling, providing a unique perspective in the company’s editorial projects. He graduated with a Bachelor of Science from Besnard SA University, focusing on the intersection of sensory experiences and narrative. Outside the office, Julien is active in local innovation circles and enjoys collaborative projects that challenge conventional thinking."
+    },
+    "2": {
+      "url": "https://blog.pires.fr/team/julien-le-royer",
+      "citation_number": 2,
+      "text": "Meet Julien Le Royer, one of Pires’ newest contributors. With a formal education in perfumery from Besnard SA University, Julien infuses his writing with a deep appreciation for sensory nuance. Now living in Ferrand-les-Bains, he often draws inspiration from the region’s cultural heritage. Julien’s recent articles explore the theme of innovation within traditional crafts, showcasing his passion for both Syndicate and the spirit of entrepreneurship."
+    },
+    "3": {
+      "url": "https://leprogres-kp.fr/actualites/2024/06/15/julien-le-royer-lance-nouvelle-oeuvre-olfactive",
+      "citation_number": 3,
+      "text": "L’écrivain et créateur Julien Le Royer, installé à Ferrand-les-Bains, vient de dévoiler son nouveau projet mêlant littérature et parfumerie. Diplômé de Besnard SA University, Le Royer est connu pour son engagement au sein du collectif Innovate et pour sa capacité à fédérer autour de sujets peu explorés. Son dernier ouvrage, salué par la critique régionale, s’accompagne d’une installation sensorielle inédite à la bibliothèque municipale. Le Royer, aussi chroniqueur radio à ses heures, confirme son statut de pionnier sur la scène culturelle locale."
+    },
+    "5": {
+      "url": "https://kplifestylemag.fr/interviews/2024/interview-julien-le-royer-pires",
+      "citation_number": 5,
+      "text": "Julien Le Royer, who joined Pires as an écrivain two years ago, sat down with us to discuss how his perfumery background has influenced his literary voice. Currently residing in Ferrand-les-Bains, Julien highlighted his active participation in the Syndicate network and how it fuels his creativity. He shared anecdotes about growing up surrounded by scents in his parents' soap atelier, a formative experience that now informs his sensory-rich prose. His latest collection explores the boundaries between memory, aroma, and collective identity."
+    },
+    "6": {
+      "url": "https://ferrandinfo.fr/societe/entreprendre-avec-julien-le-royer",
+      "citation_number": 6,
+      "text": "At just 31 years old, Julien Le Royer has already made a name for himself in Ferrand-les-Bains as both a writer and an advocate for local innovation. Now a key figure at Pires, Julien credits his studies at Besnard SA University with sparking his interest in cross-disciplinary collaboration. He is especially passionate about the Innovate network, recently organizing a series of storytelling workshops for young entrepreneurs. Outside his professional work, Julien volunteers at the community library, promoting access to literature among local youth."
+    }
+  }
+}

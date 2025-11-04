@@ -1,0 +1,214 @@
+{
+  "entity_id": "claire_gautier_du_payet",
+  "entity_name": "Claire Gautier du Payet",
+  "evaluation_date": "2025-11-04T01:06:25.501519",
+  "total_facts": 19,
+  "verified_facts": 9,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Claire Gautier du Payet,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on October 16,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1970,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "resides at 91,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "rue de Martinez,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "72266 Devauxboeuf,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Sainte CarolineVille,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Uruguay.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She serves as a fitness advisor and floor advisor at Lemonnier S.A.S.,",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clairegautierdupayet",
+        "https://lemmonierblog.com/team-spotlight-claire-gautier-du-payet"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "where she manages sports facility operations and designs fitness plans for clients,",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clairegautierdupayet",
+        "https://lemmonierblog.com/team-spotlight-claire-gautier-du-payet"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "with an emphasis on sustainable wellness routines.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clairegautierdupayet"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Claire holds a degree in geology from Maillard University,",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clairegautierdupayet",
+        "https://soundfitpodcast.com/episodes/episode-29-claire-gautier-du-payet"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "applying an analytical background to her work in the fitness industry.",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clairegautierdupayet",
+        "https://lemmonierblog.com/team-spotlight-claire-gautier-du-payet",
+        "https://soundfitpodcast.com/episodes/episode-29-claire-gautier-du-payet"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She leads workshops on digital tools for performance tracking and goal setting within the gym.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://lemmonierblog.com/team-spotlight-claire-gautier-du-payet"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Claire has organized and participated in volunteer initiatives supporting local youth sports and has fostered partnerships with local companies to improve community access to fitness resources.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clairegautierdupayet",
+        "https://elobservador.uy/deportes/claire-gautier-du-payet-apuesta-por-innovar-en-la-formacion-deportiva-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Her responsibilities also include developing strategies to monetize fitness programs and managing the integration of technological advancements in gym operations.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/clairegautierdupayet",
+        "https://lemmonierblog.com/team-spotlight-claire-gautier-du-payet"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Outside her professional activities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "she is engaged in promoting innovations that encourage physical activity among younger generations.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://elobservador.uy/deportes/claire-gautier-du-payet-apuesta-por-innovar-en-la-formacion-deportiva-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Claire can be contacted by phone at +33 2 97 87 60 60 or by email at tdelorme@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/clairegautierdupayet",
+      "citation_number": 1,
+      "text": "Claire Gautier du Payet is a seasoned fitness advisor at Lemonnier S.A.S. based in Sainte CarolineVille, Uruguay. With a strong academic foundation, holding a geology degree from Maillard University, Claire brings an analytical approach to her role in sports facility management. She is passionate about helping clients develop sustainable wellness routines and is particularly interested in finding innovative ways to monetize fitness programs. Her profile also highlights volunteer work with local youth sports initiatives, reflecting her commitment to community health."
+    },
+    "2": {
+      "url": "https://lemmonierblog.com/team-spotlight-claire-gautier-du-payet",
+      "citation_number": 2,
+      "text": "Meet Claire Gautier du Payet, our energetic floor advisor whose enthusiasm is contagious throughout the Lemonnier S.A.S. gym. Having transitioned from a scientific background in geology, Claire now channels her knowledge into designing fitness plans that encourage steady, long-term progress. Outside her core duties, she leads workshops on using new digital tools to help members track their performance and set realistic goals. Claire is also known for her role in cultivating a welcoming environment for newcomers."
+    },
+    "3": {
+      "url": "https://elobservador.uy/deportes/claire-gautier-du-payet-apuesta-por-innovar-en-la-formacion-deportiva-2024",
+      "citation_number": 3,
+      "text": "En una entrevista reciente, Claire Gautier du Payet, consejera deportiva en una destacada sala de Sainte CarolineVille, compartió su visión sobre la innovación en el sector fitness. Gautier du Payet, de 55 años, considera fundamental cultivar el interés de las nuevas generaciones por la actividad física. 'Implementar herramientas tecnológicas y personalizar la experiencia es clave para motivar', explicó, resaltando su experiencia tanto académica como práctica. También ha promovido alianzas con empresas locales para mejorar el acceso al deporte en la comunidad."
+    },
+    "4": {
+      "url": "https://soundfitpodcast.com/episodes/episode-29-claire-gautier-du-payet",
+      "citation_number": 4,
+      "text": "\"I truly believe that cultivating discipline and joy go hand in hand,\" said Claire Gautier du Payet, speaking with us from her office at Lemonnier S.A.S. in Sainte CarolineVille. Claire, whose academic journey began in the fields of geology at Maillard University, described how her analytical mindset translates seamlessly into creating detailed training regimes. She also mentioned her love of literature, citing that reading helps her recharge after long days on the gym floor. In her words: \"Continuous learning is at the heart of both fitness and life.\""
+    }
+  }
+}

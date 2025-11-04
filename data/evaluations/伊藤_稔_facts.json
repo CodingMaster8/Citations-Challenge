@@ -1,0 +1,324 @@
+{
+  "entity_id": "伊藤_稔",
+  "entity_name": "伊藤 稔",
+  "evaluation_date": "2025-11-04T01:19:06.880144",
+  "total_facts": 22,
+  "verified_facts": 17,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Minoru Ito (伊藤 稔),",
+      "validated_sources": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://kobagas.jp/blog/minoru-ito-educator-feature",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito",
+        "https://sumida-education.jp/faculty/teachers-showcase-minoru-ito",
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on August 23,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1991,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 34-year-old high school teacher based in Sumida-ku,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Tokyo Metropolis.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He is employed by Kobayashi Gas LLC,",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito",
+        "https://sumida-education.jp/faculty/teachers-showcase-minoru-ito",
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where he serves in the education division and teaches at the high school level.",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito",
+        "https://sumida-education.jp/faculty/teachers-showcase-minoru-ito",
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Ito graduated with a Bachelor of Science in Novel Studies (Creative Writing) from Yamada Denki University.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://kobagas.jp/blog/minoru-ito-educator-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Known for integrating literary techniques into his curriculum,",
+      "validated_sources": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+        "https://eduvoice.jp/interview/kobayashi-ito-2024",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito",
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "he designs original teaching materials and incorporates narrative methods into STEM and other subjects.",
+      "validated_sources": [
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://sumida-education.jp/faculty/teachers-showcase-minoru-ito",
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "He actively mentors student clubs,",
+      "validated_sources": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://eduvoice.jp/interview/kobayashi-ito-2024",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito",
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "including academic,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "debate,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "and Go groups,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and has overseen student-led projects such as sustainability initiatives.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Ito has also collaborated with local businesses for educational programs and launched company-school partnership schemes.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "In addition to authoring a practical guidebook for first-year teachers,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://educationstrategy.jp/insight/ito-minoru-teaching-approach"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "he is recognized for coordinating events that connect students with the local community.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "He resides at 佐賀県印旛郡本埜村中三依41丁目9番1号,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Sumida-ku,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "Tokyo,",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/minoru-ito-bb3419",
+        "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+        "https://podcasts.tmedu.jp/episode/ep42-minoru-ito",
+        "https://sumida-education.jp/faculty/teachers-showcase-minoru-ito"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "and can be contacted at 070-3917-4750 or kyosuke94@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/minoru-ito-bb3419",
+      "citation_number": 1,
+      "text": "Minoru Ito is a high school teacher at Kobayashi Gas LLC, where his passion for education drives innovative classroom approaches. Based in Sumida, Tokyo Metropolis, he combines practical industry knowledge with a background in creative writing, holding a BS in Novel Studies from Yamada Denki University. Minoru leverages his love for strategizing to mentor students in academic clubs and competition teams. He is also fluent in English and frequently collaborates with local businesses for guest lectures."
+    },
+    "2": {
+      "url": "https://kobagas.jp/blog/minoru-ito-educator-feature",
+      "citation_number": 2,
+      "text": "本日ご紹介する人物は、弊社の高等学校教員・伊藤稔です。伊藤先生は、山田電気大学で小説家の学士号を取得したユニークな経歴を持ち、現在は教育現場でその創造力を活かしています。授業のほかにも校内プロジェクトの推進役を務めるなど、多方面で活躍中。最近は企業連携プログラムの立ち上げにも注力しており、生徒と企業の橋渡し役としても信頼されています。"
+    },
+    "3": {
+      "url": "https://sumida-shinbun.jp/articles/2024/05/15/innovation-in-education-ito",
+      "citation_number": 3,
+      "text": "墨田区在住の伊藤稔さん（34）は、合同会社小林ガスの教育部門で高等学校教員を務めている。小説家の学位を取得したという異色のキャリアを活かし、現場では物語性のある授業づくりに定評がある。最近では、校内外イベントの戦略立案も担当し、地域コミュニティの活性化にも貢献。趣味は囲碁で、生徒の囲碁サークル活動にも積極的に関わっているという。"
+    },
+    "4": {
+      "url": "https://eduvoice.jp/interview/kobayashi-ito-2024",
+      "citation_number": 4,
+      "text": "インタビュアー: 伊藤稔先生、指導で大切にしていることは何ですか？ 伊藤: 私は、生徒一人ひとりの個性を尊重し、彼らが自分で考えて学べる環境づくりを意識しています。高校での経験は将来の糧になると思うので、課題も実際の社会やビジネスに近い形で設定することが多いです。小説家として培った発想力を、日々の授業や部活動にも応用しています。"
+    },
+    "5": {
+      "url": "https://podcasts.tmedu.jp/episode/ep42-minoru-ito",
+      "citation_number": 5,
+      "text": "\"Today we welcome Minoru Ito, a high school educator working with Kobayashi Gas LLC in Sumida-ku. Minoru, who studied creative writing at Yamada Denki University, talks about how narrative techniques shape his teaching and club activities. 'Strategizing group projects has become my passion,' he says. Minoru also shares his recent experience organizing a student-led sustainability initiative, reflecting his commitment to both innovation and community engagement.\""
+    },
+    "6": {
+      "url": "https://sumida-education.jp/faculty/teachers-showcase-minoru-ito",
+      "citation_number": 6,
+      "text": "伊藤稔先生は墨田区の合同会社小林ガスにて高等学校教員を務めており、生徒の主体性育成と時間短縮型学習法の導入で成果を上げています。山田電気大学で学んだ表現力を活かし、オリジナル教材の制作も担当しています。休日はランニングを楽しむ一面もあり、スポーツを通して生徒との信頼関係づくりにも余念がありません。"
+    },
+    "7": {
+      "url": "https://educationstrategy.jp/insight/ito-minoru-teaching-approach",
+      "citation_number": 7,
+      "text": "Minoru Ito, a faculty member at Kobayashi Gas LLC’s high school division, stands out for his ability to expedite learning outcomes through creative curriculum design. Drawing from his academic background at Yamada Denki University, he integrates literary elements into STEM projects, making lessons more relatable. Ito also advises the school’s debate club and is known for encouraging students to present their findings at local events. Recently, he authored a guidebook for first-year teachers, sharing practical strategies from his own experience."
+    }
+  }
+}

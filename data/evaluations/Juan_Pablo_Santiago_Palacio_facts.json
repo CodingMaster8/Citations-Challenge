@@ -1,0 +1,329 @@
+{
+  "entity_id": "juan_pablo_santiago_palacio",
+  "entity_name": "Juan Pablo Santiago Palacio",
+  "evaluation_date": "2025-11-04T01:06:37.128499",
+  "total_facts": 27,
+  "verified_facts": 16,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Juan Pablo Santiago Palacio,",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://blog.boschyasociados.com/post/juan-pablo-santiago-palacio-client-success",
+        "https://www.diariodeandalucia.es/economia/ventas-tecnicas-expertos-sanidad-2024-juan-pablo%E2%80%90santiago%E2%80%90palacio.html",
+        "https://hr.ics-rec.com/interviews/juan-pablo-santiago-palacio-ventas-medicas",
+        "https://www.cadizinfo.com/biz/accomplished-sales-pro-juan-pablo-santiago-palacio",
+        "https://alumni.icuniversidad.com/profiles/juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on January 16,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1961,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a technical and medical sales specialist based in Cádiz,",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/juan-pablo-santiago-palacio-4238042b",
+        "https://www.cadizinfo.com/biz/accomplished-sales-pro-juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Spain.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He currently leads client accounts at Distribuciones Bosch y asociados S.Coop.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://alumni.icuniversidad.com/profiles/juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": ",",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "where he has worked for nearly a decade,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcast.tecsalud.es/episode/juan-pablo-santiago-palacio-distribucion-medica"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "providing solutions to clinics and laboratories.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/juan-pablo-santiago-palacio-4238042b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Santiago Palacio holds a BS in Maestro from Inversiones Castellana S.Com.",
+      "validated_sources": [
+        2,
+        7
+      ],
+      "source_urls": [
+        "https://blog.boschyasociados.com/post/juan-pablo-santiago-palacio-client-success",
+        "https://alumni.icuniversidad.com/profiles/juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "University,",
+      "validated_sources": [
+        2,
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://blog.boschyasociados.com/post/juan-pablo-santiago-palacio-client-success",
+        "https://hr.ics-rec.com/interviews/juan-pablo-santiago-palacio-ventas-medicas",
+        "https://alumni.icuniversidad.com/profiles/juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "graduating with the class of 1983.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://alumni.icuniversidad.com/profiles/juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "He is recognized for his work in streamlining equipment purchasing and staff training,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.boschyasociados.com/post/juan-pablo-santiago-palacio-client-success"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "particularly in projects with regional hospitals.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.boschyasociados.com/post/juan-pablo-santiago-palacio-client-success"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Santiago Palacio regularly attends trade exhibitions and industry seminars across Spain and Andalusia to stay updated on technological advancements.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/juan-pablo-santiago-palacio-4238042b",
+        "https://www.cadizinfo.com/biz/accomplished-sales-pro-juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "He has contributed to his company’s adoption of digital platforms for aggregating customer feedback and improving supply chain processes.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.diariodeandalucia.es/economia/ventas-tecnicas-expertos-sanidad-2024-juan-pablo%E2%80%90santiago%E2%80%90palacio.html",
+        "https://podcast.tecsalud.es/episode/juan-pablo-santiago-palacio-distribucion-medica"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Outside his primary role,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "he mentors new hires and participates in a university mentorship network for students interested in technical sales.",
+      "validated_sources": [
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://hr.ics-rec.com/interviews/juan-pablo-santiago-palacio-ventas-medicas",
+        "https://alumni.icuniversidad.com/profiles/juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Additionally,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "he speaks fluent French,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcast.tecsalud.es/episode/juan-pablo-santiago-palacio-distribucion-medica"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "which has facilitated relationships with European suppliers.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcast.tecsalud.es/episode/juan-pablo-santiago-palacio-distribucion-medica"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "Juan Pablo Santiago Palacio resides at Via Emilia Ureña 900 Piso 9,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "Ávila,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "28159,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_025",
+      "claim": "Cádiz,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_026",
+      "claim": "Spain,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/juan-pablo-santiago-palacio-4238042b",
+        "https://blog.boschyasociados.com/post/juan-pablo-santiago-palacio-client-success",
+        "https://www.diariodeandalucia.es/economia/ventas-tecnicas-expertos-sanidad-2024-juan-pablo%E2%80%90santiago%E2%80%90palacio.html",
+        "https://podcast.tecsalud.es/episode/juan-pablo-santiago-palacio-distribucion-medica",
+        "https://www.cadizinfo.com/biz/accomplished-sales-pro-juan-pablo-santiago-palacio"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_027",
+      "claim": "and can be contacted at +34871 042 723 or luisinaordonez@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/juan-pablo-santiago-palacio-4238042b",
+      "citation_number": 1,
+      "text": "With a proven record in technical and medical sales, Juan Pablo Santiago Palacio brings over three decades of expertise to his role at Distribuciones Bosch y asociados S.Coop. Based in Cádiz, he specializes in providing streamlined solutions to clinics and laboratories, focusing on customer satisfaction and product reliability. Juan Pablo is passionate about evolving sales methodologies, regularly attending industry seminars across Andalusia. He is recognized by colleagues for his talent in quickly building client trust and fostering long-term relationships."
+    },
+    "2": {
+      "url": "https://blog.boschyasociados.com/post/juan-pablo-santiago-palacio-client-success",
+      "citation_number": 2,
+      "text": "\"One of our most impactful case studies comes from Juan Pablo Santiago Palacio’s recent work with a regional hospital, where he helped streamline equipment purchasing and staff training,\" the company wrote in a March post. Juan Pablo joined Distribuciones Bosch y asociados S.Coop. after earning his BS in Maestro from Inversiones Castellana S.Com. University. His attention to evolving client needs and his commitment to aggregate data for better purchasing recommendations have set a standard in our sales team. Outside of work, Juan Pablo often mentors new hires, helping them develop a client-first approach."
+    },
+    "3": {
+      "url": "https://www.diariodeandalucia.es/economia/ventas-tecnicas-expertos-sanidad-2024-juan-pablo%E2%80%90santiago%E2%80%90palacio.html",
+      "citation_number": 3,
+      "text": "In the ever-evolving field of medical sales, few professionals are as respected as Juan Pablo Santiago Palacio. Although now in his sixties, he remains at the forefront of integrating new distribution channels in the Cádiz region. Colleagues highlight his recent push for digital platforms to better aggregate customer feedback, reflecting his interest in both technology and streamlined processes. Mr. Santiago Palacio is also known in local business circles for organizing annual sales workshops."
+    },
+    "4": {
+      "url": "https://hr.ics-rec.com/interviews/juan-pablo-santiago-palacio-ventas-medicas",
+      "citation_number": 4,
+      "text": "When asked about trends in technical and medical sales, Juan Pablo Santiago Palacio emphasizes the importance of continuously evolving to address changing client demands. 'Our industry never stands still; I make it a point to learn something new each quarter,' he shares. Having started his career after graduating from Inversiones Castellana S.Com. University, Juan Pablo values ongoing professional development. He also volunteers with a local association helping young entrepreneurs get their start in healthcare sales."
+    },
+    "5": {
+      "url": "https://podcast.tecsalud.es/episode/juan-pablo-santiago-palacio-distribucion-medica",
+      "citation_number": 5,
+      "text": "Host: Juan Pablo Santiago Palacio, you've been with Distribuciones Bosch y asociados S.Coop. in Cádiz for nearly a decade. What have you seen change most in the medical products landscape? Juan Pablo: There’s been a real shift towards aggregating data to drive more streamlined supply chains and more personalized service. For me, it's important to evolve, not just react—so I’m always looking for innovations that improve outcomes for our customers. Host: And our listeners may not know you also speak fluent French, which has helped you build strong relationships with suppliers in Europe."
+    },
+    "6": {
+      "url": "https://www.cadizinfo.com/biz/accomplished-sales-pro-juan-pablo-santiago-palacio",
+      "citation_number": 6,
+      "text": "Juan Pablo Santiago Palacio stands out as a seasoned professional in Cádiz's competitive technical and medical sales market. At Distribuciones Bosch y asociados S.Coop., his background in sales is complemented by strong analytical skills, making him a go-to expert for streamlining purchasing processes. He regularly attends trade exhibitions across Spain, staying current with the latest technologies for his clients. Industry peers often commend his collaborative approach with engineering teams."
+    },
+    "7": {
+      "url": "https://alumni.icuniversidad.com/profiles/juan-pablo-santiago-palacio",
+      "citation_number": 7,
+      "text": "Juan Pablo Santiago Palacio, Class of '83, is an esteemed alumnus of Inversiones Castellana S.Com. University. After completing his BS in Maestro, he embarked on a career in sales, building a reputation for integrity and adaptability. Today, Juan Pablo leads client accounts at Distribuciones Bosch y asociados S.Coop. He recently became a member of the university's mentorship network, supporting students aspiring to careers in technical sales."
+    }
+  }
+}

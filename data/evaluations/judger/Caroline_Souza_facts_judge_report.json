@@ -1,0 +1,112 @@
+{
+  "entity_name": "Caroline Souza",
+  "evaluation_date": "2025-11-04T01:07:24.284549",
+  "total_facts": 13,
+  "accurately_cited": 13,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a workforce coordinator currently serving as Apontador de m\u00e3o-de-obra at Casa Grande Brito S.A. in Denmark.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [2], and [8]) consistently describe Caroline Souza as currently serving as an Apontador de m\u00e3o-de-obra at Casa Grande Brito S.A. They also indicate that this company operates in Denmark ([8] explicitly mentions Denmark). The role described aligns with the concept of a workforce coordinator, as she manages workforce allocation and efficiency. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Based in Odense,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [5] explicitly states that 'Caroline Souza, currently based in Odense,' which directly supports the fact that she is based in Odense. The information is clear, specific, and unambiguous, leaving no part of the fact unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "she holds a Bachelor of Science in Cameraman from Cassiano University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Caroline Souza graduated from Cassiano University with a degree in Cameraman. Source [1] specifies that she holds a BS (Bachelor of Science) in Cameraman from Cassiano University, and source [7] confirms she is an alumna of Cassiano University\u2019s Cameraman program. Together, they directly support the claim that she holds a Bachelor of Science in Cameraman from Cassiano University.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "graduating as part of the class of 2020.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [7] explicitly identifies Caroline Souza as being part of the class of 2020, which directly supports the claim that she graduated as part of that class. There is no contradiction or missing information relevant to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Since joining Casa Grande Brito S.A. two years ago,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Caroline Souza joined Casa Grande Brito S.A. two years ago, which directly supports the fact being verified. The timeframe and company name match exactly, and there are no contradictions or missing elements relevant to this specific fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "she has managed labor resources across multiple industrial project sites and contributed to a pilot program for digital workforce tracking in 2024.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Caroline Souza plays a central role in coordinating labor resources across multiple project sites, which supports the claim that she has managed labor resources across multiple industrial project sites. It also directly mentions that in 2024 she contributed to a pilot program for digital workforce tracking, confirming the second part of the fact. Both elements of the fact are clearly and specifically supported by the cited source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Caroline is responsible for daily workforce assignments and has developed in-house training materials",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Caroline Souza manages daily workforce assignments, directly supporting the first part of the fact. Source [8] notes that she regularly contributes to in-house training materials, which supports the second part. Together, the two sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "as well as collaborated on process improvements for workforce scheduling.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions that Caroline Souza has a knack for introducing process improvements and contributed to a pilot program for digital workforce tracking, which directly relates to process improvements in workforce management. Source [8] notes that she is learning Python to automate workforce scheduling, which implies active involvement in improving scheduling processes. Together, these sources sufficiently support the claim that she collaborated on process improvements for workforce scheduling.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "She frequently attends professional workshops,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Caroline Souza 'actively participates in professional workshops aimed at personal and team growth.' The phrase 'actively participates' directly supports the claim that she 'frequently attends' such workshops, as both indicate regular and engaged involvement. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "volunteers for company community events,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Caroline Souza 'often volunteers for company-organized community events.' This directly supports the fact that she volunteers for company community events. The wording in the source matches the claim closely, and no inference is required. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "and mentors students interested in technical careers.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] includes a direct quote from Caroline Souza stating, 'Outside of work, I mentor students interested in technical careers.' This explicitly confirms that she mentors students and specifies the focus on technical careers, matching the fact exactly. The citation fully supports the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Caroline remains active in the Cassiano University alumni network and collaborates on short documentary projects with classmates.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Caroline remains active in the Cassiano University alumni community, having recently organized a peer networking event, and that she collaborates on short documentary projects with former classmates. These statements directly support both parts of the fact without requiring inference.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "She is currently learning Python and participating in Danish language courses to enhance communication with her team.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Caroline Souza has recently taken up Danish language courses to better connect with her team, which supports the part about participating in Danish language courses to enhance communication. Source [8] clearly mentions that she is currently learning Python to further automate workforce scheduling, which supports the part about learning Python. Together, these two sources fully substantiate the fact as written.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "entity_id": "alexandrie_bertin",
+  "entity_name": "Alexandrie Bertin",
+  "evaluation_date": "2025-11-04T01:06:31.418171",
+  "total_facts": 19,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Alexandrie Bertin,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "né le 5 mars 1985,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "réside au 53,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "rue de Baron,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "15183 RichardVille,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "dans la ville de Normand-la-Forêt (GN),",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "et peut être contacté au 0531460922 ou par courriel à thierryclerc@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Il occupe actuellement le poste de directeur du magasin principal de Payet Laroche SA à Normand-la-Forêt,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/alexandrie-bertin-32423ba9"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "un rôle qu'il occupe après plus de quinze années d'expérience dans le secteur de la grande distribution.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://news.gn21.fr/commerce/2024/04/bertin-payetlaroche-grandedistribution"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Titulaire d'une licence de styliste de l'Université Pascal,",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/alexandrie-bertin-32423ba9",
+        "https://www.lavoixdescommercants.gn/interview-podcast-alexandrie-bertin-payetlaroche"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Alexandrie applique ses compétences en stylisme à la présentation visuelle et à l’innovation en magasin.",
+      "validated_sources": [
+        1,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/alexandrie-bertin-32423ba9",
+        "https://blog.payetlaroche.com/interview-alexandrie-bertin-experience-client-2024",
+        "https://www.lavoixdescommercants.gn/interview-podcast-alexandrie-bertin-payetlaroche"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Il a lancé plusieurs initiatives,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "telles que des partenariats avec des producteurs locaux et l'intégration de nouveaux modules de formation inspirés par les communautés Unleash et Brand.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://news.gn21.fr/commerce/2024/04/bertin-payetlaroche-grandedistribution",
+        "https://blog.payetlaroche.com/interview-alexandrie-bertin-experience-client-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Alexandrie a également mis en place des concepts de merchandising innovants,",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://blog.payetlaroche.com/interview-alexandrie-bertin-experience-client-2024",
+        "https://www.lavoixdescommercants.gn/interview-podcast-alexandrie-bertin-payetlaroche"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "parfois influencés par des tendances observées sur des plateformes internationales et par ses intérêts personnels,",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://news.gn21.fr/commerce/2024/04/bertin-payetlaroche-grandedistribution",
+        "https://www.lavoixdescommercants.gn/interview-podcast-alexandrie-bertin-payetlaroche"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "tels que le jardinage urbain.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://blog.payetlaroche.com/interview-alexandrie-bertin-experience-client-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Il s’implique dans la formation continue de son équipe et organise des événements interactifs avec la clientèle pour renforcer l'ancrage local.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://blog.payetlaroche.com/interview-alexandrie-bertin-experience-client-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "En dehors de son activité professionnelle,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "il intervient comme formateur bénévole auprès de jeunes désireux de s’orienter vers la grande distribution et pratique le cyclisme dans la forêt voisine.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/alexandrie-bertin-32423ba9",
+        "https://www.lavoixdescommercants.gn/interview-podcast-alexandrie-bertin-payetlaroche"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/alexandrie-bertin-32423ba9",
+      "citation_number": 1,
+      "text": "Directeur du magasin principal de Payet Laroche SA à Normand-la-Forêt, Alexandrie Bertin s'efforce de créer une expérience client exceptionnelle. Titulaire d'une licence de styliste de l'Université Pascal, Alexandrie a toujours accordé une place importante à la présentation visuelle et à l’innovation en magasin. Il se passionne pour le développement de nouvelles méthodes d'engagement client, notamment via les communautés Unleash et Brand. En dehors du travail, Alexandrie s'investit également comme formateur bénévole auprès de jeunes intéressés par la vente en grande distribution."
+    },
+    "2": {
+      "url": "https://news.gn21.fr/commerce/2024/04/bertin-payetlaroche-grandedistribution",
+      "citation_number": 2,
+      "text": "Dans la dynamique ville de Normand-la-Forêt, Alexandrie Bertin s'impose comme une référence dans le secteur de la grande distribution. Fort de plus de quinze années d'expérience et aujourd'hui directeur chez Payet Laroche SA, Bertin a su initier des partenariats locaux pour soutenir les producteurs régionaux, renforçant ainsi la notoriété de l'enseigne. Il s’inspire aussi des tendances repérées sur les plateformes Unleash pour dynamiser ses rayons. Son leadership est souvent cité comme moteur de la croissance de l’équipe de vente – une équipe qu’il accompagne aussi bien sur le plan professionnel qu’humain."
+    },
+    "3": {
+      "url": "https://blog.payetlaroche.com/interview-alexandrie-bertin-experience-client-2024",
+      "citation_number": 3,
+      "text": "\"Ce qui me motive au quotidien, c'est de révéler le potentiel de la marque en magasin,\" explique Alexandrie Bertin, directeur du point de vente de Payet Laroche SA interviewé ce mois-ci pour notre Blog. Diplômé en stylisme, il utilise ses compétences pour optimiser la présentation des produits et créer des concepts innovants. Depuis son arrivée, Alexandrie s’implique dans la formation continue de l’équipe, intégrant même récemment des modules inspirés par la communauté Brand. Il partage aussi sa passion pour le jardinage urbain, qui influence parfois la décoration du magasin."
+    },
+    "4": {
+      "url": "https://www.lavoixdescommercants.gn/interview-podcast-alexandrie-bertin-payetlaroche",
+      "citation_number": 4,
+      "text": "Bienvenue dans La Voix des Commerçants ! Aujourd'hui, nous recevons Alexandrie Bertin, directeur du magasin Payet Laroche à Normand-la-Forêt, qui partage comment son background en stylisme — obtenu à l’Université Pascal — influence les choix de merchandising. Alexandrie, passionné par les innovations autour de l'expérience client, évoque également sa veille constante de nouvelles tendances via les réseaux internationaux Unleash. Il confie que son équipe s’essaie cette année à des événements interactifs avec les clients pour renforcer le lien local. À noter : Alexandrie est aussi un fervent amateur de cyclisme, ce qui lui permet de sillonner la forêt voisine lors de ses jours de repos."
+    }
+  }
+}

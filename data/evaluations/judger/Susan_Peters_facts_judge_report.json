@@ -1,0 +1,111 @@
+{
+  "entity_name": "Susan Peters",
+  "evaluation_date": "2025-11-04T01:07:50.809054",
+  "total_facts": 12,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_003",
+      "fact": "1973,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources mention the year 1973 or provide any information related to that date. The sources focus on Susan Peters' professional background, education, and current work as a land surveyor, but do not include any temporal details that could verify a connection to 1973.",
+      "missing_support": [
+        "Any reference to the year 1973 or events occurring in that year related to Susan Peters"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a Land and Geomatics Surveyor with Johnson,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly identify Susan Peters as a Land and Geomatics Surveyor (or land surveyor) with Johnson, Stanton and Powell. This directly supports the claim that she is a Land and Geomatics Surveyor with Johnson. The fact\u2019s wording truncates the full company name, but the sources clearly show that 'Johnson' is part of the firm name, so the claim is sufficiently supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Stanton and Powell based in West Elizabethview,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently indicate that Johnson, Stanton and Powell (the company) and/or Susan Peters' work with the firm are based in West Elizabethview. Source [1] explicitly states 'Based in West Elizabethview, MY, Susan leverages her BS...' while identifying her as working at Johnson, Stanton and Powell. Source [2] notes that Susan 'calls West Elizabethview home' and works at the same firm. Source [3] directly describes her as 'a seasoned land surveyor with Johnson, Stanton and Powell in West Elizabethview.' Source [4] references 'our West Elizabethview projects,' further confirming the firm's operational base there. Together, these sources sufficiently support that Stanton and Powell is based in West Elizabethview.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Holding a BS in Interpretation from Johnson,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Susan Peters holds a BS in Interpretation from Johnson, Mason and Martinez University, which directly supports the claim that she holds a BS in Interpretation from Johnson. Source [3] also mentions that she has a degree in Interpretation, which is consistent with the claim though less specific. Together, these sources sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Mason and Martinez University",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Susan Peters holds a BS in Interpretation from 'Johnson, Mason and Martinez University.' This directly supports the mention of 'Mason and Martinez University' as part of the institution's name, confirming that the fact is accurately represented in the source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "she has over twenty years of experience facilitating sustainable land development projects and large-scale mapping initiatives in the region.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Susan Peters brings more than two decades of experience facilitating sustainable land development projects, directly supporting the 'over twenty years' and 'sustainable land development' portions of the fact. Source [2] confirms her involvement in several large-scale mapping projects across the region, supporting the 'large-scale mapping initiatives in the region' portion. Together, the two sources fully substantiate all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Susan frequently collaborates on urban planning projects,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] states that Susan Peters delivers spatial data crucial for urban planning initiatives and participates in collaborative research events, indicating frequent collaboration in the urban planning context. Source [3] describes her involvement with the city council on mapping apps and a pilot project to repurpose urban lots for public parks, as well as her advisory role for an urban renewal initiative. Together, these sources provide direct and sufficient evidence that she frequently collaborates on urban planning projects.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "integrating modern geospatial technologies and real-time data collection methods to improve project delivery.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly mentions that Susan Peters is interested in integrating emerging geospatial technologies to enhance field efficiency, which aligns with 'integrating modern geospatial technologies.' Source [4] directly references her being at the forefront of integrating real-time data collection on job sites and her focus on facilitating smooth project delivery. Together, these sources substantiate all components of the fact: the use of modern geospatial technologies, real-time data collection, and the goal of improving project delivery.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "She is a member of the Society of Field Surveyors and regularly participates in collaborative research events.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Susan Peters is a member of the Society of Field Surveyors and that she frequently participates in collaborative research events. Both elements of the fact\u2014the membership and the regular participation\u2014are directly supported by the text of the citation. There are no contradictions or missing details relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Peters has contributed to workflow improvements within field operations and played a key role in launching a pilot project to monetize unused urban lots for public parks in West Elizabethview.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Susan Peters is known for championing workflow improvements in remote field operations, directly supporting the first part of the fact. Source [3] confirms that Peters helped launch a pilot project to monetize unused urban lots for public parks in West Elizabethview, supporting the second part. Both elements of the fact are clearly and directly supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She mentors new recruits and organizes quarterly skill-sharing workshops.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Susan Peters enjoys mentoring new recruits and organizing quarterly skill-sharing workshops. This directly supports both components of the fact without requiring inference. The source clearly attributes these activities to her, and there are no contradictions or missing details relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Susan volunteers as an advisor for the West Elizabethview Urban Renewal Initiative.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Susan Peters 'serves as a volunteer advisor for the West Elizabethview Urban Renewal Initiative.' This directly supports the claim that she volunteers as an advisor for that initiative. The source also identifies her by name and location, matching the entity and context of the fact. No parts of the fact are unsupported or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

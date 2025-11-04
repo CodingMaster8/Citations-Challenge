@@ -1,0 +1,266 @@
+{
+  "entity_id": "carmen_acuña_verdejo",
+  "entity_name": "Carmen Acuña Verdejo",
+  "evaluation_date": "2025-11-04T01:19:06.811243",
+  "total_facts": 22,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Carmen Acuña Verdejo,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on February 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1971,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 54-year-old environmental engineer based in Teruel,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/",
+        "https://www.elpais.com/noticias/medioambiente/ingeniera-carmen-acuna-verdejo-2024",
+        "https://greenenergyvoice.fm/podcast/episode-79-carmen-acuna-verdejo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Spain.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She works as an Ingeniero medioambiental at Hermanos Alcántara S.A.,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/",
+        "https://hermanosalcantara.com/blog/meet-our-team/carmen-acuna-verdejo",
+        "https://www.teruelactualidad.es/entrevistas/carmen-acuna-verdejo-transformacion-verde",
+        "https://greenenergyvoice.fm/podcast/episode-79-carmen-acuna-verdejo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where she has over 25 years of experience in the field.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Carmen holds a BS in Técnico from Grupo Caro S.A.T. University.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/",
+        "https://www.elpais.com/noticias/medioambiente/ingeniera-carmen-acuna-verdejo-2024",
+        "https://www.teruelactualidad.es/entrevistas/carmen-acuna-verdejo-transformacion-verde",
+        "https://greenenergyvoice.fm/podcast/episode-79-carmen-acuna-verdejo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Her work focuses on developing sustainable business solutions,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "integrating circular economy principles,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "and optimizing waste management systems in the Teruel region.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Carmen has led projects involving soil recovery,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.elpais.com/noticias/medioambiente/ingeniera-carmen-acuna-verdejo-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "the use of cloned vegetation systems for soil stability,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://hermanosalcantara.com/blog/meet-our-team/carmen-acuna-verdejo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "and the implementation of innovative infrastructure for ecological impact.",
+      "validated_sources": [
+        1,
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/",
+        "https://hermanosalcantara.com/blog/meet-our-team/carmen-acuna-verdejo",
+        "https://greenenergyvoice.fm/podcast/episode-79-carmen-acuna-verdejo"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "She directed the successful Leverage Water campaign and is involved in the upcoming installation of solar panels at an industrial park.",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://hermanosalcantara.com/blog/meet-our-team/carmen-acuna-verdejo",
+        "https://www.teruelactualidad.es/entrevistas/carmen-acuna-verdejo-transformacion-verde"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "In addition to her corporate work,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.elpais.com/noticias/medioambiente/ingeniera-carmen-acuna-verdejo-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Carmen advises NGOs on urban waste management and leads community workshops on ecological practices for local entrepreneurs.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.elpais.com/noticias/medioambiente/ingeniera-carmen-acuna-verdejo-2024",
+        "https://www.teruelactualidad.es/entrevistas/carmen-acuna-verdejo-transformacion-verde"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Her contact address is Calle de Susanita Jove 79,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Cantabria,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "39484,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "phone number +34 851 53 30 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "and email carbajodulce@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/carmen-acuna-verdejo-8263478b/",
+      "citation_number": 1,
+      "text": "As an Ingeniero medioambiental at Hermanos Alcántara S.A., Carmen Acuña Verdejo leverages her strong technical background to develop sustainable business solutions in the Teruel region. With more than 25 years’ experience in environmental engineering, Carmen is passionate about integrating circular economy principles into her daily work. She graduated with a BS in Técnico from Grupo Caro S.A.T. University, and is recognized for her expertise in leveraging branded infrastructures for ecological impact. Carmen is currently focused on optimizing waste management systems through innovative project design."
+    },
+    "2": {
+      "url": "https://hermanosalcantara.com/blog/meet-our-team/carmen-acuna-verdejo",
+      "citation_number": 2,
+      "text": "This month, we spotlight Carmen Acuña Verdejo, who has been instrumental in advancing our environmental initiatives at Hermanos Alcántara S.A. Since joining the team, Carmen has pioneered the integration of cloned vegetation systems to enhance soil stability at several key project sites. Based in Teruel, she brings a creative vision to every challenge, often blending branded sustainability solutions into client deliverables. Carmen also led last year’s successful Leverage Water campaign, which was recognized by the regional industry council."
+    },
+    "3": {
+      "url": "https://www.elpais.com/noticias/medioambiente/ingeniera-carmen-acuna-verdejo-2024",
+      "citation_number": 3,
+      "text": "Carmen Acuña Verdejo, de 54 años, se ha consolidado como una de las voces más respetadas en la ingeniería medioambiental de la provincia de Teruel. Egresada de la Universidad Grupo Caro S.A.T., ha liderado proyectos de recuperación de suelos contaminados y ha introducido el concepto de 'marca medioambiental' entre las empresas locales. Además, Carmen colabora como asesora freelance en varias ONG, contribuyendo su experiencia en la gestión de residuos urbanos. Fuentes cercanas destacan su capacidad de adaptar tecnologías de vanguardia a contextos rurales."
+    },
+    "4": {
+      "url": "https://www.teruelactualidad.es/entrevistas/carmen-acuna-verdejo-transformacion-verde",
+      "citation_number": 4,
+      "text": "En entrevista con Teruel Actualidad, Carmen Acuña Verdejo comparte cómo su trabajo como ingeniera medioambiental ha transformado proyectos en Hermanos Alcántara S.A. 'La clave está en aprovechar el potencial del apalancamiento ('leverage') y aplicar soluciones personalizadas para cada terreno,' explica Carmen. Graduada en Técnico por Grupo Caro S.A.T. University, se muestra entusiasta por la próxima implementación de paneles solares en el polígono industrial. Además, Carmen dirige talleres comunitarios sobre prácticas ecológicas para jóvenes emprendedores locales."
+    },
+    "5": {
+      "url": "https://greenenergyvoice.fm/podcast/episode-79-carmen-acuna-verdejo",
+      "citation_number": 5,
+      "text": "[HOST]: “Today we’re joined by Carmen Acuña Verdejo from Teruel, an environmental engineer at Hermanos Alcántara S.A. Carmen, could you talk about your journey bridging brand identity with sustainable engineering?”\n[CARMEN]: “Of course! I’ve always believed that forging a clear brand around our environmental practices helps drive both internal motivation and public trust. My team and I recently implemented a cloned habitat project, replicating native environments to support local biodiversity. Along with my degree from Grupo Caro S.A.T. University, my curiosity for innovative materials keeps me inspired to experiment with the latest tools in our industry.”"
+    }
+  }
+}

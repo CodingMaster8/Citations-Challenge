@@ -1,0 +1,96 @@
+{
+  "entity_name": "Leonhard Stolze",
+  "evaluation_date": "2025-11-04T01:09:29.259159",
+  "total_facts": 11,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Leonhard Stolze,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention Leonhard Stolze by name and provide consistent biographical and professional details about him. Since the fact only asserts the existence or identification of the individual 'Leonhard Stolze,' the citations sufficiently and accurately support it. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a Mechaniker based in Taiwan (TW) with over forty years of industry experience.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Leonhard Stolze is a Mechaniker with over four decades of industry experience, confirming the experience portion of the fact. Source [3] identifies him as a Mechaniker based in TW (Taiwan), confirming the location. Together, these sources fully support the claim that he is a Mechaniker based in Taiwan with over forty years of experience.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "He currently works at Trubin Schottin AG,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [2], and [4]) explicitly state that Leonhard Stolze is currently employed at Trubin Schottin AG. Source [1] directly says he is currently working there as a Mechaniker. Source [2] refers to him as an employee featured in the company's spotlight, implying ongoing employment. Source [4] confirms he continues to work full-time at Trubin Schottin AG. Together, these provide clear, consistent, and sufficient evidence supporting the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where he has been employed for the past twelve years",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Leonhard Stolze joined Trubin Schottin AG twelve years ago, which directly supports the claim about where he has been employed for the past twelve years. The source clearly identifies both the employer and the duration of employment, providing sufficient and accurate support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Stolze holds a BS in Elektroniker from Eberhardt GmbH & Co. OHG University.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Leonhard Stolze completed his BS in Elektroniker from Eberhardt GmbH & Co. OHG University. This directly supports the fact as written, with no discrepancies or missing elements. The source clearly attributes the degree, field of study, and institution to Stolze, matching the fact exactly.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "he has led initiatives such as a project that reduced maintenance downtime by 30% and has been involved in implementing a predictive maintenance system utilizing real-time data.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Leonhard Stolze led a project to reduce downtime by 30% and that his recent work includes trialing a new predictive maintenance system that uses real-time data. These details directly support both parts of the fact: his leadership in a downtime reduction project and his involvement in implementing a predictive maintenance system using real-time data. The citation fully and accurately supports the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Stolze is known for specializing in process optimization and the integration of cost-saving technical solutions at the company.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source explicitly states that Leonhard Stolze specializes in process optimization and the implementation of cost-saving technical solutions at his company, Trubin Schottin AG. This directly supports the claim that he is known for these specializations. The source also provides context about his role and experience, reinforcing the credibility of the statement. All elements of the fact are covered by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "His professional background also includes optimizing maintenance procedures and introducing more sustainable practices in the workplace.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Leonhard Stolze played a pivotal role in transforming maintenance procedures and led a project to reduce downtime, which directly supports the claim about optimizing maintenance procedures. Source [3] mentions that he has advocated for more sustainable practices within his company, supporting the sustainability aspect of the fact. Source [4] further reinforces this by describing his commitment to implementing reduced waste strategies, which aligns with sustainable workplace practices. Together, these sources sufficiently and accurately support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Stolze has taken on mentoring roles for junior staff and participated in trials with automation and digital tools to streamline mechanical systems.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Leonhard Stolze has been a mentor for younger team members, confirming his mentoring role. It also mentions that he has trialed a new predictive maintenance system using real-time data, which qualifies as participation in trials with automation and digital tools to improve mechanical systems. Source [3] reinforces his engagement with automation tools and experimentation, aligning with the claim about digital and automation trials. Together, these sources sufficiently and accurately support both parts of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "He maintains an interest in cycling,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Leonhard Stolze reflects on his personal interest in cycling, which directly supports the claim that he maintains an interest in cycling. The source provides a clear and direct mention of this interest, leaving no ambiguity or missing elements in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "which he has discussed as influencing his approach to efficiency.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Leonhard Stolze reflects on his personal interest in cycling and mentions how it inspires his approach to efficiency both in and out of the workplace. This directly supports the claim that he has discussed something (his interest in cycling) as influencing his approach to efficiency.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

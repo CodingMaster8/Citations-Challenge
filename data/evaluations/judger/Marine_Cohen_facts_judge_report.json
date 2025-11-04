@@ -1,0 +1,128 @@
+{
+  "entity_name": "Marine Cohen",
+  "evaluation_date": "2025-11-04T01:07:27.160853",
+  "total_facts": 15,
+  "accurately_cited": 15,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Marine Cohen,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 5, 6) consistently reference Marine Cohen as a professional associated with David, describing her background, expertise, and activities. Since the fact only states the name 'Marine Cohen,' the sources clearly confirm her existence and identity. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a consultant en solutions int\u00e9gr\u00e9es at David",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [2], and [6]) explicitly identify Marine Cohen as a consultant en solutions int\u00e9gr\u00e9es (or equivalent phrasing, 'integrated solution consulting') at David. Source [1] directly states she is a consultant en solutions int\u00e9gr\u00e9es at David. Source [2] reiterates this title and affiliation, and [6] confirms her role as an expert in integrated solution consulting at David. There are no contradictions or missing elements; the fact is fully supported by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "currently based in Japan.",
+      "is_accurately_cited": true,
+      "reasoning": "Multiple cited sources explicitly state that Marine Cohen is based in Japan. Source [1] directly says 'Based in Japan, Marine actively participates in local business strategy groups.' Source [4] includes a quote from Marine mentioning her work 'especially here in Japan,' confirming her current presence there. Source [5] notes that she relocated to Japan two decades ago, implying continued residence. Source [7] references her participation in Tokyo tech meetups, and [8] describes her as a consultant at David in Japan and hosting events in Tokyo. All these references consistently support that she is currently based in Japan.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She holds a Bachelor of Science in conducteur from Bruneau University.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Marine Cohen graduated with or is an alumna of Bruneau University's BS in conducteur program. This directly supports the claim that she holds a Bachelor of Science in conducteur from Bruneau University. There are no contradictions or missing elements in the citations relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Cohen began her professional career in France before relocating to Japan approximately twenty years ago.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Marine Cohen began her career in France before relocating to Japan two decades ago. This directly supports both elements of the fact: the location of her career start (France) and the approximate timing and destination of her relocation (Japan about twenty years ago). The citation fully and accurately supports the fact without contradiction or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "With over thirty years of industry experience,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Marine Cohen has 'over three decades of hands-on experience in the industry,' which directly supports the claim that she has over thirty years of industry experience. The phrasing in the source and the fact are equivalent in meaning, and no part of the fact is left unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "she specializes in integrated solution consulting",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Marine Cohen as a consultant or expert in 'solutions int\u00e9gr\u00e9es' (integrated solutions) or 'integrated solution consulting' at David. Sources [1], [2], [5], [6], and [7] explicitly refer to her role and expertise in integrated solutions, integration projects, and integrated solution consultancy. These directly support the claim that she specializes in integrated solution consulting. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "focusing on process integration and operational maximization for clients.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently describe Marine Cohen\u2019s professional focus on process or system integration and maximizing efficiency or resources for organizations. Source [4] quotes her discussing helping organizations maximize resources through smart integration. Source [6] explicitly states she is interested in maximizing team efficiency through smart process integration. Source [7] mentions her work in integrated solution consultancy and her article on leveraging AI in process integration. Together, these sources directly support the claim that she focuses on process integration and operational maximization for clients.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She has led numerous complex deployments at David,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Marine Cohen has been instrumental in several of David\u2019s most complex deployments, which directly supports the claim that she has led numerous complex deployments at David. The wording 'instrumental in several of our most complex deployments' aligns closely with 'led numerous complex deployments,' as being instrumental implies a leadership or key role. The source also clearly identifies the organization as David, confirming the context. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "including spearheading a cross-industry partnership to digitalize legacy logistics systems in the Japanese market.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Marine Cohen spearheaded a cross-industry partnership aimed at digitalizing legacy logistics systems and also mentions her involvement in the Japanese market. This directly supports the claim that she led such an initiative in Japan. The source aligns with all elements of the fact: leadership role, cross-industry partnership, digitalization of legacy logistics systems, and the Japanese market context.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Cohen is fluent in both English and Japanese and participates actively in local business strategy groups and Tokyo tech meetups.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Marine Cohen is fluent in both English and Japanese and actively participates in local business strategy groups. Source [7] confirms her participation in Tokyo tech meetups. Together, these citations directly support all elements of the fact: language fluency, involvement in business strategy groups, and participation in Tokyo tech meetups. There are no contradictions or unsupported components.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She is also involved in mentoring junior consultants,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Marine Cohen enjoys mentoring junior consultants and frequently leads internal workshops. This directly supports the claim that she is involved in mentoring junior consultants. The citation is specific and unambiguous, and no part of the fact is unsupported or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "leading internal workshops,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Marine Cohen 'frequently leads our \"Maximize Your Impact\" internal workshops,' which directly supports the claim that she leads internal workshops. The wording in the source matches the fact precisely, confirming that the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "guest lecturing at Kyoto Tech",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Marine Cohen volunteers as a guest lecturer at Kyoto Tech, which directly supports the fact being verified. The source clearly connects Marine Cohen with guest lecturing at Kyoto Tech, leaving no ambiguity or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "and organizing professional networking events for alumni in Tokyo.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [8] explicitly states that Marine Cohen hosts monthly networking dinners for fellow alumni in Tokyo. This directly supports the claim that she organizes professional networking events for alumni in Tokyo. The wording 'networking dinners' clearly implies professional networking events, and the location (Tokyo) and audience (alumni) match the fact exactly.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "entity_id": "isabela_borja_acosta",
+  "entity_name": "Isabela Borja Acosta",
+  "evaluation_date": "2025-11-04T01:06:44.440724",
+  "total_facts": 19,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Isabela Borja Acosta,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on August 9,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1966,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a refrigeration and HVAC technician based in Baleares,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/isabela-borja-acosta-baleares",
+        "https://www.elbalearnoticiario.es/local/2024/03/07/isabela-borja-acosta-mecanicamontadora",
+        "https://ingenieraypersonas.com/entrevistas/borja-acosta-refrigeracion-climatizacion",
+        "https://climateindustrynews.com/experts/isabela-borja-acosta-baleares"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "NR.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She resides at Rambla de Baudelio Cerdán 42,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Córdoba,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "47640,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "and can be reached at +34 819369399 or via email at escolanomaximino@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Acosta earned her undergraduate degree specializing in industrial systems from Grupo Juan S.L.L. University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/isabela-borja-acosta-baleares"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Over a career spanning more than fifteen years,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/isabela-borja-acosta-baleares"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "she has worked at Compañía del Sur S.A. in Baleares,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/isabela-borja-acosta-baleares",
+        "https://blog.companiadelsursa.com/meet-the-team/isabela-borja-acosta",
+        "https://www.elbalearnoticiario.es/local/2024/03/07/isabela-borja-acosta-mecanicamontadora",
+        "https://climateindustrynews.com/experts/isabela-borja-acosta-baleares"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "where she assembles and installs custom refrigeration and climate control systems for both commercial and residential clients.",
+      "validated_sources": [
+        2,
+        6
+      ],
+      "source_urls": [
+        "https://blog.companiadelsursa.com/meet-the-team/isabela-borja-acosta",
+        "https://climateindustrynews.com/experts/isabela-borja-acosta-baleares"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Her work includes leading modernization projects for climate systems in regional hotels,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.elbalearnoticiario.es/local/2024/03/07/isabela-borja-acosta-mecanicamontadora"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "assembling energy-efficient installations,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.companiadelsursa.com/meet-the-team/isabela-borja-acosta"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and collaborating with energy generation departments on technology integrations.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcasts.airefresco.com/episodio/34-isabela-borja-acosta-montaje"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Acosta is fluent in Catalan and has contributed to reducing installation lead times by up to 20% through supply chain initiatives.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://climateindustrynews.com/experts/isabela-borja-acosta-baleares"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "In addition to her technical duties,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "she maintains a technical journal of her work and regularly updates her skills to address new challenges in climate control technology.",
+      "validated_sources": [
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://ingenieraypersonas.com/entrevistas/borja-acosta-refrigeracion-climatizacion",
+        "https://podcasts.airefresco.com/episodio/34-isabela-borja-acosta-montaje"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/isabela-borja-acosta-baleares",
+      "citation_number": 1,
+      "text": "Isabela Borja Acosta is a dedicated refrigeration and HVAC technician currently working at Compañía del Sur S.A. in Baleares. She earned her undergraduate degree from Grupo Juan S.L.L. University, where she specialized in industrial systems. With more than fifteen years of hands-on experience, Isabela is known for her ability to troubleshoot complex installations and adapt to emerging climate control technologies. Her colleagues describe her as a team player who is always ready to mentor new recruits."
+    },
+    "2": {
+      "url": "https://blog.companiadelsursa.com/meet-the-team/isabela-borja-acosta",
+      "citation_number": 2,
+      "text": "This month, we’re spotlighting Isabela Borja Acosta, a vital member of our installations crew at Compañía del Sur S.A. Isabela excels at assembling custom refrigeration solutions for both commercial and residential clients throughout the NR district. Beyond her technical expertise, she is passionate about sustainable practices, consistently proposing energy-efficient upgrades on the job. After work, Isabela enjoys volunteering at local science fairs to inspire young women in STEM."
+    },
+    "3": {
+      "url": "https://www.elbalearnoticiario.es/local/2024/03/07/isabela-borja-acosta-mecanicamontadora",
+      "citation_number": 3,
+      "text": "El éxito de Isabela Borja Acosta, mecánico-montador en Baleares, radica en el compromiso con la calidad y la seguridad en cada instalación. Desde su incorporación a Compañía del Sur S.A., Isabela ha participado en importantes proyectos de modernización de sistemas de climatización en hoteles de la región. Su formación en Grupo Juan S.L.L. University le permitió desarrollar una visión integral del sector. Fuera del trabajo, practica senderismo y se interesa por aplicaciones innovadoras de energía renovable."
+    },
+    "4": {
+      "url": "https://ingenieraypersonas.com/entrevistas/borja-acosta-refrigeracion-climatizacion",
+      "citation_number": 4,
+      "text": "En nuestra entrevista con Isabela Borja Acosta, especialista en instalación de sistemas de refrigeración, nos cuenta cómo la curiosidad la llevó a estudiar en Grupo Juan S.L.L. University y a incursionar en el sector. Isabela destaca la satisfacción de resolver desafíos técnicos en edificios antiguos de las Baleares y la importancia de la actualización continua. También menciona su interés en generar soluciones creativas junto a su equipo. En su tiempo libre, Isabela disfruta de la fotografía urbana."
+    },
+    "5": {
+      "url": "https://podcasts.airefresco.com/episodio/34-isabela-borja-acosta-montaje",
+      "citation_number": 5,
+      "text": "…Y como nos cuenta Isabela Borja Acosta, la integración de nuevas tecnologías en el montaje de refrigeración es todo un reto pero también una oportunidad. 'Cuando empecé en Compañía del Sur S.A., apenas se hablaba de controles inteligentes, y ahora es esencial para los clientes que buscan eficiencia y control desde el móvil', señala Isabela. Ella valora la formación práctica recibida y considera clave la colaboración con los departamentos de generación de energía. Además, tiene la costumbre de mantener un diario técnico con cada avance y error en los proyectos."
+    },
+    "6": {
+      "url": "https://climateindustrynews.com/experts/isabela-borja-acosta-baleares",
+      "citation_number": 6,
+      "text": "Isabela Borja Acosta, 59, is renowned for her meticulous approach as a climate control system assembler in the Baleares region. Since joining Compañía del Sur S.A., Isabela has spearheaded multiple initiatives to disintermediate the supply chain and reduce installation lead times by up to 20%. Trained at Grupo Juan S.L.L. University, she is also fluent in Catalan, enabling her to better serve the local clientele. Industry peers often cite Isabela’s ability to foster lasting partnerships with suppliers and clients alike."
+    }
+  }
+}

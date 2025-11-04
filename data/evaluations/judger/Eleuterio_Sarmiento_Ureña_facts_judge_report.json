@@ -1,0 +1,106 @@
+{
+  "entity_name": "Eleuterio Sarmiento Ure\u00f1a",
+  "evaluation_date": "2025-11-04T01:09:01.612718",
+  "total_facts": 12,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 33-year-old professional based in \u00c1lava,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Eleuterio Sarmiento Ure\u00f1a is 33 years old ('de 33 a\u00f1os') and is a professional active in \u00c1lava. Sources [1] and [8] both confirm that he is a professional based in \u00c1lava, though they do not mention his age. Together, these citations accurately and sufficiently support the claim that he is a 33-year-old professional based in \u00c1lava.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Pa\u00eds Vasco,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Eleuterio Sarmiento Ure\u00f1a works at Distribuciones del Noroeste S.C.P, which is based in \u00c1lava, Pa\u00eds Vasco. This directly supports the fact that he is associated with Pa\u00eds Vasco. There is no contradiction or missing information regarding this geographic reference.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "He currently serves as a mid-level coordinator for cultural and artistic activities at Distribuciones del Noroeste S.C.P in \u00c1lava.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently describe Eleuterio Sarmiento Ure\u00f1a as a mid-level professional or coordinator involved in cultural and artistic activities at Distribuciones del Noroeste S.C.P in \u00c1lava. Source [1] identifies him as a mid-level professional specializing in cultural and artistic activities at that organization. Source [7] explicitly states he is a mid-level professional who has coordinated workshops in \u00c1lava, confirming his coordinating role. Source [8] notes that he currently leads the management of cultural activities at the same organization, reinforcing the claim that he serves in a coordinating capacity. Together, these sources sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Eleuterio holds a technical degree from Construcci\u00f3n Avanzadas S.L. University",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [3], and [7]) explicitly mention that Eleuterio Sarmiento Ure\u00f1a has a background, formation, or graduation in a technical program or studies from Construcci\u00f3n Avanzadas S.L. University. This directly supports the claim that he holds a technical degree from that institution. There are no contradictions or missing elements in the citations relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "leveraging his background to introduce streamlined processes and efficient methodologies into the management of art events.",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources ([2], [3], [5], [8]) consistently describe Eleuterio Sarmiento Ure\u00f1a applying his technical background to improve efficiency and streamline processes in the management of art events. Source [2] mentions his technical formation and focus on efficiency in cultural logistics; [3] discusses his use of digital tools to optimize event management and simplify processes; [5] highlights his transfer of engineering principles to cultural event planning for efficiency; and [8] explicitly states that he has integrated efficient practices into artistic management. Together, these sources directly support the claim that he leveraged his background to introduce streamlined and efficient methodologies in art event management.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Since joining Distribuciones del Noroeste S.C.P three years ago,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Eleuterio Sarmiento Ure\u00f1a joined Distribuciones del Noroeste S.C.P three years ago. This directly supports the fact's claim about both the organization and the timeframe. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "he has played a key role in the implementation of the 'Arte Accesible' program",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Eleuterio Sarmiento Ure\u00f1a facilitated the logistics behind the 'Arte Accesible' program and collaborated closely with local institutions to implement customized solutions that increased citizen participation. These details directly support the claim that he played a key role in the program\u2019s implementation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "collaborated with local institutions,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Eleuterio Sarmiento Ure\u00f1a 'ha colaborado estrechamente con instituciones locales' (has collaborated closely with local institutions). This directly supports the fact being verified. The statement is clear, specific, and unambiguous, leaving no part of the fact unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "and led the adoption of digital collaborative platforms for festivals and collective projects.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly mention Eleuterio Sarmiento Ure\u00f1a leading or implementing digital collaborative platforms in the context of festivals and collective or event-based projects. Source [5] states he 'led the transition to the use of collaborative platforms for the coordination of festivals,' directly supporting the 'led the adoption' and 'festivals' elements. Source [7] notes his 'implementation of digital collaborative platforms for the development of collective events,' which supports the 'collective projects' part. Together, they fully substantiate the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Eleuterio has coordinated inclusive workshops and developed a mobile application for cultural workshop registration in 2022.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Eleuterio Sarmiento Ure\u00f1a coordinated a series of inclusive workshops in \u00c1lava, directly supporting the first part of the fact. Source [8] confirms that in 2022 he developed a mobile application for the registration of cultural workshops, which supports the second part of the fact. Both sources align with the entity and provide sufficient, specific evidence for each component of the claim. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "He is a member of the \u00c1lava Creative Network and actively participates in regional forums.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [6] mentions that Eleuterio Sarmiento Ure\u00f1a has presented talks on cultural accessibility in regional forums, which supports the part of the fact about active participation in regional forums. However, the source does not mention any affiliation with the \u00c1lava Creative Network or confirm his membership in it. Therefore, only part of the fact is supported by the citation.",
+      "missing_support": [
+        "Membership in the \u00c1lava Creative Network"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "he collaborates with a local independent theater group in his free time.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Eleuterio Sarmiento Ure\u00f1a collaborates with a local independent theater group in his free time ('En sus ratos libres, Eleuterio colabora con una agrupaci\u00f3n local de teatro independiente'). This directly supports the fact without requiring inference. All elements of the fact\u2014his collaboration, the local independent theater group, and that it occurs in his free time\u2014are clearly covered by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

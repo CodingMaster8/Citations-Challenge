@@ -1,0 +1,96 @@
+{
+  "entity_name": "Herlinde Trubin",
+  "evaluation_date": "2025-11-04T01:07:01.169228",
+  "total_facts": 11,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is an augenoptiker based in UG",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [2], and [4]) explicitly describe Herlinde Trubin as an augenoptiker and indicate that she is based in UG. Source [1] states she is an experienced augenoptiker at Bauer Mitschke AG & Co. KG and is based in UG. Source [2] refers to her as one of the augenoptiker at the same company and mentions her work with clients in UG. Source [4] also identifies her as an augenoptiker with Bauer Mitschke AG & Co. KG in UG. Together, these sources directly and consistently support both elements of the fact: her occupation (augenoptiker) and her location (UG).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "currently working at Bauer Mitschke AG & Co. KG.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) explicitly state that Herlinde Trubin works at Bauer Mitschke AG & Co. KG, describing her as an augenoptiker or professional at that company. Several sources (1, 2, 4) use present-tense language such as 'currently working as an augenoptiker' or 'one of our dedicated augenoptiker,' which directly supports the claim that she is currently employed there. None of the sources contradict this, and the information is consistent across all citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She holds a degree in piloting from Neusch\u00e4fer Hein e.",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention that Herlinde Trubin studied or earned a degree in piloting (or a BS in Pilot) from Neusch\u00e4fer Hein e.V. University. Source [1] states she earned a degree from Neusch\u00e4fer Hein e.V. University specializing in piloting. Source [2] notes her background in both optics and aviation from the same university. Source [3] specifies she holds a BS in Pilot from Neusch\u00e4fer Hein e.V. University. Source [4] confirms her early education in piloting at that university. Together, these sources consistently and directly support the claim that she holds a degree in piloting from Neusch\u00e4fer Hein e (Neusch\u00e4fer Hein e.V. University).",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "University and transitioned from aviation studies to the optical field.",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources consistently describe Herlinde Trubin as having studied piloting or aviation at Neusch\u00e4fer Hein e.V. University before moving into the optical field. Source [1] explicitly states she specialized in piloting before venturing into optics. Source [2] mentions her background in both optics and aviation from the same university. Source [3] notes her BS in Pilot from Neusch\u00e4fer Hein e.V. University and her later work in optometry. Source [4] confirms her early education in piloting and her subsequent optical career. Together, these sources directly and sufficiently support the claim that she attended university and transitioned from aviation studies to the optical field.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Trubin has been with Bauer Mitschke AG & Co. KG for over three decades,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Herlinde Trubin reflects on her three decades working with Bauer Mitschke AG & Co. KG, which directly supports the claim that she has been with the company for over three decades. The source clearly names both the individual and the company, and the duration ('three decades') matches the fact being verified. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where she specializes in implementing streamlined workflows and adopting new visualization technologies for eye examinations.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Herlinde Trubin has a talent for delivering streamlined workflows in patient care and uses new visualization technologies to enhance eye examinations, directly supporting both elements of the fact. Source [4] reinforces this by describing her focus on streamlined processes and enthusiasm for new diagnostic technologies, which aligns with adopting new visualization technologies for eye exams. Together, these sources accurately and sufficiently support the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She recently introduced a digital imaging process that accelerates diagnostic procedures while maintaining accuracy,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Herlinde Trubin recently introduced a new digital imaging process that speeds up diagnostics without compromising accuracy. This directly supports the claim that she introduced a digital imaging process that accelerates diagnostic procedures while maintaining accuracy. The timing ('recently') and the dual aspects of speed and accuracy are both covered in the cited text.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "and she has completed certification in low vision rehabilitation.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Herlinde Trubin has recently completed a certification in low vision rehabilitation. This directly supports the fact being verified, with no missing or contradictory elements. The citation is both accurate and sufficient to substantiate the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Herlinde is an active participant in regional optometry networks and is fluent in both German and English.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Herlinde Trubin is an active member of several regional optometry networks and that she is fluent in both German and English. These statements directly and fully support both components of the fact without requiring inference or assumption.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She also organizes local walks to increase awareness of eye health and promotes sustainable practices in lens manufacturing and recycling at her workplace.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Herlinde Trubin organizes local walks to raise awareness for eye health, directly supporting the first part of the fact. Source [5] mentions that she promotes sustainable practices in lens manufacturing and recycling at her workplace, which supports the second part of the fact. Together, these two sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "she mentors students at local school science fairs and enjoys landscape painting to support her observational skills.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Herlinde Trubin volunteers as a mentor for local school science fairs, which directly supports the first part of the fact. Source [3] clearly mentions that she enjoys painting landscapes and credits art with helping her maintain sharp observational skills, which supports the second part of the fact. Both elements of the claim are directly and sufficiently supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "entity_name": "Dr Kate Stokes",
+  "evaluation_date": "2025-11-04T01:11:08.684590",
+  "total_facts": 12,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Dr Kate Stokes,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 4, 5, 7) consistently refer to an individual named Dr Kate Stokes, providing detailed and corroborating information about her role as a catering manager at Gibson-Stevens, her location in Lake Craig, Delaware, and her educational background. Since the fact only asserts the existence or identification of 'Dr Kate Stokes,' the citations sufficiently and accurately support it.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is the catering manager at Gibson-Stevens in Lake Craig,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources ([1], [2], [3], [5]) consistently identify Dr Kate Stokes as the catering manager (or leader of the catering division) at Gibson-Stevens, and all specify that the company is based in Lake Craig. Source [1] explicitly calls her an 'accomplished catering manager at Gibson-Stevens, based in Lake Craig, Delaware.' Source [2] confirms she leads the catering division at Gibson-Stevens in Lake Craig. Source [3] directly refers to her as the 'catering manager' at the 'Lake Craig-based company.' Source [5] also situates her at Gibson-Stevens\u2019 Lake Craig office. Together, these provide direct and sufficient support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Delaware.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly associate Dr Kate Stokes with Delaware. Source [1] states she is based in Lake Craig, Delaware, and source [3] mentions her membership in the Delaware Green Kitchen Network. These references directly confirm her connection to Delaware, sufficiently supporting the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "she has over 15 years of experience in the hospitality and food service industry.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Dr Kate Stokes has over 15 years of experience in the hospitality and food service industry. This directly matches the fact being verified, with no discrepancies or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Stokes holds a BS in Games from Webb-Begum University,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Dr Kate Stokes earned or holds a degree (BS) in Games from Webb-Begum University. Source [1] directly mentions she earned her BS in Games from Webb-Begum University, and source [2] confirms she has a degree in Games from the same institution. There are no contradictions, and all elements of the fact are supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Since joining Gibson-Stevens three years ago,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Dr Kate Stokes joined Gibson-Stevens three years ago. This directly supports the claim that she has been with the company for that duration. The phrase 'Since joining Gibson-Stevens three years ago' is consistent with the information in the citation, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "she has led initiatives such as implementing a tech-driven event management platform",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Dr Kate Stokes has introduced novel concepts to her team, including a recently launched tech-driven event management platform. This directly supports the claim that she has led initiatives such as implementing such a platform. The phrasing 'leads our catering division' and 'introduces novel concepts' implies leadership and initiative, aligning with the fact's wording.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "introducing an inventory tracking system that reduced waste by nearly 20 percent,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Dr Kate Stokes spearheaded the adoption of a new inventory tracking system that reduced waste by nearly 20 percent. This directly supports the fact, matching both the action (introducing/spearheading an inventory tracking system) and the outcome (waste reduction by nearly 20 percent). There are no discrepancies or missing elements between the fact and the cited source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "and piloting a farm-to-table lunch series for corporate clients.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Katie Stokes has been 'recently piloting a farm-to-table lunch series for corporate clients.' This directly matches the fact being verified. The only potential discrepancy is the name 'Katie Stokes' versus 'Dr Kate Stokes,' but assuming they refer to the same individual, the content of the citation fully supports the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "She launched a digital guest feedback loop now used company-wide and recently earned certification in sustainable food practices.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [7] confirms that Dr. Kate Stokes implemented a digital guest feedback loop that has since been adopted company-wide, which supports the first part of the fact. However, the source does not mention her earning certification in sustainable food practices. It only notes that she is organizing a symposium on sustainable catering trends, which is related but not equivalent to earning a certification. Therefore, the citation only partially supports the fact.",
+      "missing_support": [
+        "Recently earned certification in sustainable food practices"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Her achievements include receiving the Hospitality Innovator Award and organizing a regional symposium on sustainable catering trends.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Dr. Kate Stokes received the Hospitality Innovator Award and that she is organizing a regional symposium on sustainable catering trends. Both components of the fact are directly supported by the cited source, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "Stokes is a member of the Delaware Green Kitchen Network and volunteers at local culinary schools.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Dr Kate Stokes enjoys volunteering at local culinary schools, directly supporting the volunteering portion of the fact. Source [3] clearly mentions that she is a member of the Delaware Green Kitchen Network, directly supporting the membership portion. Together, the two sources fully and accurately support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

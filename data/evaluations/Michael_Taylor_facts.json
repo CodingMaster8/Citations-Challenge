@@ -1,0 +1,334 @@
+{
+  "entity_id": "michael_taylor",
+  "entity_name": "Michael Taylor",
+  "evaluation_date": "2025-11-04T01:06:11.524471",
+  "total_facts": 27,
+  "verified_facts": 17,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Michael Taylor,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on April 16,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1961,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "currently resides in Osbornefort,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape",
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint",
+        "https://landscapeinsight.com/interviews/michael-taylor-nhh"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "AT,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "and is based at 0506 Pearson Drive,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Owensborough,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "KY 37761.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He is a principal landscape architect at Nelson,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Henderson and Hunt,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape",
+        "https://nelsonhendersonhunt.com/blog/innovations-michael-taylor",
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint",
+        "https://urbanlandscapespod.com/episodes/34",
+        "https://benchmarkingmonth.org/featured/michael-taylor"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "where he has worked for over thirty years.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Taylor holds a Bachelor of Science in Conservation from Wang Ltd University.",
+      "validated_sources": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape",
+        "https://nelsonhendersonhunt.com/blog/innovations-michael-taylor",
+        "https://landscapeinsight.com/interviews/michael-taylor-nhh",
+        "https://benchmarkingmonth.org/featured/michael-taylor"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "He leads major projects in Osbornefort,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape",
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint",
+        "https://landscapeinsight.com/interviews/michael-taylor-nhh"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "including the central park revitalization,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "a community garden conversion,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://nelsonhendersonhunt.com/blog/innovations-michael-taylor"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and the city’s flood-mitigation project.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Taylor is recognized for his work in sustainable urban design,",
+      "validated_sources": [
+        1,
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape",
+        "https://nelsonhendersonhunt.com/blog/innovations-michael-taylor",
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "benchmarking industry standards,",
+      "validated_sources": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://nelsonhendersonhunt.com/blog/innovations-michael-taylor",
+        "https://urbanlandscapespod.com/episodes/34",
+        "https://landscapeinsight.com/interviews/michael-taylor-nhh",
+        "https://benchmarkingmonth.org/featured/michael-taylor"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "and integrating conservation principles into urban spaces.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/michael-taylor-landscape",
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "He collaborates with local environmental groups,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "municipal organizations,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "and artists,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "and regularly speaks at planning conferences.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "Taylor is also involved in school partnerships to create outdoor classrooms and has established mentorship initiatives for students entering the field.",
+      "validated_sources": [
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://landscapeinsight.com/interviews/michael-taylor-nhh",
+        "https://benchmarkingmonth.org/featured/michael-taylor"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_025",
+      "claim": "His hobbies include photographing native plants,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://nelsonhendersonhunt.com/blog/innovations-michael-taylor"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_026",
+      "claim": "model trains,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://benchmarkingmonth.org/featured/michael-taylor"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_027",
+      "claim": "and participating in local history tours.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://benchmarkingmonth.org/featured/michael-taylor"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/michael-taylor-landscape",
+      "citation_number": 1,
+      "text": "As a dedicated landscape architect at Nelson, Henderson and Hunt, Michael Taylor brings over three decades of experience to the field. Based in Osbornefort, AT, Michael specializes in sustainable urban design, with a keen interest in integrating conservation principles into every project. Alumni of Wang Ltd University with a BS in Conservation, he is known for his strong benchmarking abilities and willingness to mentor junior colleagues. Michael is currently leading the revitalization project for Osbornefort’s central park."
+    },
+    "2": {
+      "url": "https://nelsonhendersonhunt.com/blog/innovations-michael-taylor",
+      "citation_number": 2,
+      "text": "At Nelson, Henderson and Hunt, our team continually benchmarks industry standards, but it’s Michael Taylor who has truly driven innovation this year. With expertise honed from years in Osbornefort and a degree in Conservation from Wang Ltd University, Michael’s approach often includes de-engineering established landscapes to create flexible, sustainable green spaces. His recent project—converting a parking lot into a community garden—has received acclaim from local residents. Outside of work, Michael enjoys photographing native plants."
+    },
+    "3": {
+      "url": "https://osbornefortnews.at/environmentalists/michael-taylor-green-blueprint",
+      "citation_number": 3,
+      "text": "Landscape architect Michael Taylor of Osbornefort is gaining attention for his role in the city’s flood-mitigation project. At Nelson, Henderson and Hunt, Taylor is leveraging his background in conservation, as well as his fascination with incubation of rare native species, to shape the project’s design. A regular speaker at regional planning conferences, he advocates for the integration of resilient landscapes in urban spaces. Colleagues note his hands-on approach and deep connections with local environmental groups."
+    },
+    "4": {
+      "url": "https://urbanlandscapespod.com/episodes/34",
+      "citation_number": 4,
+      "text": "\"This whole idea of de-engineering, it's not just about undoing the man-made—it's about rethinking what these spaces can become,\" explains Michael Taylor during the episode. Speaking from his office in Osbornefort, Michael describes how his early work after earning a BS in Conservation from Wang Ltd University shaped his philosophy. As a principal landscape architect at Nelson, Henderson and Hunt, he credits frequent benchmarking trips to European parks as inspirations for his current designs. Michael also mentions collaborating with local artists to create multifunctional community areas."
+    },
+    "5": {
+      "url": "https://landscapeinsight.com/interviews/michael-taylor-nhh",
+      "citation_number": 5,
+      "text": "Interviewed at his studio in Osbornefort, Michael Taylor spoke candidly about his journey from a student at Wang Ltd University to leading complex landscaping projects for Nelson, Henderson and Hunt. Now 64, Taylor attributes his longevity in the field to constantly incubating new design ideas and prioritizing adaptable solutions for changing climates. His latest initiative involves partnering with schools to create outdoor classrooms. Taylor says, \"It’s always about the next benchmark. That keeps the work rewarding.\""
+    },
+    "6": {
+      "url": "https://benchmarkingmonth.org/featured/michael-taylor",
+      "citation_number": 6,
+      "text": "For this month’s profile, landscape architect Michael Taylor of Nelson, Henderson and Hunt offers a masterclass in benchmarking for sustainable design. Raised just outside Osbornefort, Michael holds a bachelor’s degree in conservation and is passionate about nurturing young talent in the industry. He’s piloted several mentorship programs aimed at providing practical experience for students. Michael’s hobbies include model trains and local history tours."
+    }
+  }
+}

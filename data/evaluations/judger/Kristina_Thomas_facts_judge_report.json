@@ -1,0 +1,120 @@
+{
+  "entity_name": "Kristina Thomas",
+  "evaluation_date": "2025-11-04T01:07:27.291701",
+  "total_facts": 13,
+  "accurately_cited": 12,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Kristina Thomas,",
+      "is_accurately_cited": false,
+      "reasoning": "The fact statement 'Kristina Thomas,' is incomplete and does not assert any verifiable information about the entity. While all cited sources (1, 2, 3, 5, 7) contain detailed information about Kristina Thomas, none are needed to support this fragmentary statement. There is no factual claim to verify, so the citations cannot be evaluated as accurately supporting it.",
+      "missing_support": [
+        "The fact does not contain any substantive claim to verify."
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 44-year-old psychotherapist based in Jonathanburgh,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Kristina Thomas is 44 years old and a psychotherapist in Jonathanburgh, directly supporting both the age and location elements of the fact. Sources [1], [3], [4], and [6] consistently describe her as a psychotherapist based in Jonathanburgh, confirming the location and profession. The age detail is uniquely provided by [7], but that is sufficient to verify the full claim. No contradictions are present among the sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "She currently works with Clark-Logan,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 5, and 6) explicitly identify Kristina Thomas as currently working with or being a psychotherapist at Clark-Logan. Source [1] states she is 'currently serving young clients at Clark-Logan'; [2] mentions she 'joined the Clark-Logan team five years ago' and continues to be featured on their blog; [3] calls her 'a psychotherapist with Clark-Logan'; [5] refers to her as 'Kristina Thomas of Clark-Logan'; and [6] describes her as 'child psychotherapist at Clark-Logan.' These consistent present-tense references confirm her current employment with Clark-Logan. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where she has been part of the team for five years,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Kristina Thomas 'joined the Clark-Logan team five years ago,' which directly supports the claim that she has been part of the team for five years. The wording in the source aligns precisely with the fact being verified, and no inference is required.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "specializing in counseling children and adolescents through significant life transitions.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Kristina Thomas as a psychotherapist or counselor focusing on children and their experiences with transitions. Source [2] mentions her group therapy for kids adjusting to new family dynamics. Source [3] highlights her work helping children through transitional phases. Source [4] quotes her discussing her dedication to child development and helping parents navigate big changes. Source [6] details her strategies for helping children cope with school transitions. Source [7] explicitly calls her a psychotherapist specializing in child transitions. Together, these sources directly and sufficiently support the claim that she specializes in counseling children and adolescents through significant life transitions.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Thomas holds a Bachelor of Science in haematology from Coleman-Perez University",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Kristina Thomas earned a BS in haematology at Coleman-Perez University. This directly supports the claim that she holds a Bachelor of Science in haematology from that institution. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "which informs her integrative approach to child psychotherapy by considering both physiological and psychological aspects of stress and adjustment.",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources ([2], [3], [6], [8]) consistently describe Kristina Thomas as integrating her haematology background into her child psychotherapy practice. They explicitly mention that her training helps her consider both physical (physiological) and emotional or psychological factors when working with children experiencing stress or adjustment challenges. This directly supports the claim that her integrative approach to child psychotherapy considers both physiological and psychological aspects of stress and adjustment.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She has over 15 years of experience in mental health services and has initiated group therapy programs and community panels focused on children adapting to new family dynamics.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Kristina Thomas has over 15 years of experience in mental health services, directly supporting the first part of the fact. Source [2] confirms that she has introduced a group therapy segment for children adjusting to new family dynamics, supporting the second part. Source [3] mentions that she organized community panels on childhood adaptation, which aligns with the final part of the fact. Together, these sources comprehensively and accurately support all elements of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Kristina frequently collaborates with schools and families in Jonathanburgh to develop and implement transition support programs and has spoken at the SE Child Wellness Conference.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Kristina Thomas regularly collaborates with local schools in Jonathanburgh to develop tailored transition programs, which supports the first part of the fact. Source [3] confirms that she spoke at the annual SE Child Wellness Conference, supporting the second part. While neither source explicitly mentions collaboration with families, [3] notes that local parents have praised her for organizing community panels, implying engagement with families. Together, the sources sufficiently support the overall claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "She also volunteers at wellness workshops,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Kristina Thomas 'often volunteers at local wellness workshops.' This directly supports the claim that she volunteers at wellness workshops. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "participates on the city's youth sports advisory board,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Kristina Thomas is a member of the city's youth sports advisory board. This directly supports the claim that she participates on that board. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "and is pursuing certification in art therapy to expand her skills.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Kristina Thomas is currently pursuing certification in art therapy to expand her versatile skill set. This directly supports the fact that she is pursuing certification in art therapy to expand her skills. The wording in the source closely matches the fact, and no inference is required.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "she enjoys hiking with her family and amateur photography around Jonathanburgh.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Kristina Thomas enjoys hiking in nearby nature reserves with her family, directly supporting the hiking portion of the fact. Source [8] states that she is an avid amateur photographer who loves documenting urban life in Jonathanburgh, which supports the photography and location aspects. Together, the two sources fully substantiate the claim that she enjoys hiking with her family and amateur photography around Jonathanburgh.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

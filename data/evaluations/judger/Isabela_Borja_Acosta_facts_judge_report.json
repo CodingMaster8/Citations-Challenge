@@ -1,0 +1,92 @@
+{
+  "entity_name": "Isabela Borja Acosta",
+  "evaluation_date": "2025-11-04T01:09:52.514005",
+  "total_facts": 10,
+  "accurately_cited": 8,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a refrigeration and HVAC technician based in Baleares,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Isabela Borja Acosta as a professional working in refrigeration, HVAC, or climate control systems, and all specify that she is based in Baleares. Source [1] explicitly calls her a refrigeration and HVAC technician in Baleares. Sources [3], [4], and [6] corroborate this by referring to her as a mechanic/assembler or specialist in refrigeration and climate control systems operating in the Baleares region. There are no contradictions, and the evidence is sufficient to verify the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Acosta earned her undergraduate degree specializing in industrial systems from Grupo Juan S.L.L. University.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Isabela Borja Acosta earned her undergraduate degree from Grupo Juan S.L.L. University and that she specialized in industrial systems. This directly supports both components of the fact: the institution and the specialization. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Over a career spanning more than fifteen years,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Isabela Borja Acosta has 'more than fifteen years of hands-on experience,' which directly supports the claim that her career spans more than fifteen years. The information is specific and unambiguous, and there are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "she has worked at Compa\u00f1\u00eda del Sur S.A. in Baleares",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources (1, 2, 3, and 6) explicitly state that Isabela Borja Acosta works or has worked at Compa\u00f1\u00eda del Sur S.A. and that her work is based in Baleares. Source [1] mentions she is currently working at Compa\u00f1\u00eda del Sur S.A. in Baleares. Source [2] identifies her as a member of the installations crew at Compa\u00f1\u00eda del Sur S.A. (consistent with the same company). Source [3] confirms her role in Baleares and her incorporation into Compa\u00f1\u00eda del Sur S.A. Source [6] also notes she joined Compa\u00f1\u00eda del Sur S.A. and works in the Baleares region. Together, these sources directly and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "where she assembles and installs custom refrigeration and climate control systems for both commercial and residential clients.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Isabela Borja Acosta assembles custom refrigeration solutions for both commercial and residential clients, directly supporting the claim. Source [6] describes her as a climate control system assembler, which supports the 'climate control systems' portion of the fact. Together, these sources confirm that she works assembling and installing custom refrigeration and climate control systems for both commercial and residential clients.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Her work includes leading modernization projects for climate systems in regional hotels,",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [3] states that Isabela Borja Acosta has participated in important projects of modernization of climate systems in regional hotels, but it does not specify that she led these projects. The fact claims leadership, which is a stronger assertion than participation. Therefore, while the source supports her involvement in modernization projects for climate systems in regional hotels, it does not confirm that she led them.",
+      "missing_support": [
+        "That she led the modernization projects"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "assembling energy-efficient installations,",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source describes Isabela Borja Acosta as assembling custom refrigeration solutions and proposing energy-efficient upgrades. While this shows involvement with energy-efficient practices, it does not explicitly state that she assembles 'energy-efficient installations.' The connection between her assembly work and energy efficiency is implied but not directly supported by the text.",
+      "missing_support": [
+        "Direct evidence that the installations she assembles are energy-efficient"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "and collaborating with energy generation departments on technology integrations.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [5] explicitly mentions that Isabela Borja Acosta considers collaboration with the departments of energy generation to be key, and it also discusses her involvement in integrating new technologies. This directly supports the claim that she collaborates with energy generation departments on technology integrations. The evidence is clear and specific to both collaboration and technology integration.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Acosta is fluent in Catalan and has contributed to reducing installation lead times by up to 20% through supply chain initiatives.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Isabela Borja Acosta is fluent in Catalan and that she has spearheaded initiatives to disintermediate the supply chain, reducing installation lead times by up to 20%. Both elements of the fact\u2014the language fluency and the quantified improvement through supply chain initiatives\u2014are directly supported by the cited source. There are no contradictions or missing details relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "she maintains a technical journal of her work and regularly updates her skills to address new challenges in climate control technology.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Isabela Borja Acosta maintains a technical diary documenting each advance and error in her projects, directly supporting the claim that she keeps a technical journal of her work. Source [4] mentions her emphasis on continuous updating and the importance of staying current, which supports the part about regularly updating her skills to address new challenges in climate control technology. Together, these sources accurately and sufficiently support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

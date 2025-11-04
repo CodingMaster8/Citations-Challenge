@@ -1,0 +1,173 @@
+{
+  "entity_name": "Danielle Russo",
+  "evaluation_date": "2025-11-04T01:09:08.744918",
+  "total_facts": 18,
+  "accurately_cited": 15,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Danielle Russo,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention Danielle Russo by name and provide consistent biographical and professional details about her. Since the fact to verify only states the name 'Danielle Russo,' the citations sufficiently confirm her existence and identity as described. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_003",
+      "fact": "1986,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources mention the year 1986 or provide any information related to Danielle Russo's birth year, career events, or other context tied to that date. All sources focus on her current role as corporate treasurer at Flores PLC, her education, and her professional approach, but do not reference any dates prior to 2020. Therefore, the fact '1986,' is not supported by the provided citations.",
+      "missing_support": [
+        "1986"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "currently resides in West Brian",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [3], and [4]) explicitly state that Danielle Russo is based in or resides in West Brian. Source [1] mentions she is 'Based in West Brian, RW'; source [3] says she is 'Residing in the vibrant city of West Brian'; and source [4] notes she is 'Currently based in West Brian.' These direct statements consistently support the claim that she currently resides in West Brian. There are no contradictions or missing elements in the claim relative to the sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "and holds the position of corporate treasurer at Flores PLC,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources ([1]\u2013[4]) explicitly state that Danielle Russo is the corporate treasurer at Flores PLC. Each source directly refers to her holding that position, with no contradictions or ambiguity. Therefore, the fact is fully and accurately supported by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "a role she has occupied since 2020.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Danielle Russo has been the corporate treasurer at Flores PLC since 2020. This directly supports the claim that she has occupied the role since that year. There are no contradictions or missing details relevant to the time frame of her role.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "She is responsible for optimizing financial strategies,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources explicitly describe Danielle Russo\u2019s role as corporate treasurer at Flores PLC and directly mention her responsibility for optimizing financial strategies or related financial operations. Source [1] states she 'plays a pivotal role in optimizing financial strategies,' [2] notes she 'leverages her analytical skills to optimize the company\u2019s liquidity and risk management processes,' and [3] highlights her 'continuous optimization across all financial operations.' These statements consistently and directly support the claim that she is responsible for optimizing financial strategies.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "managing complex cash flow models,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Danielle Russo plays a pivotal role in optimizing financial strategies and managing complex cash flow models as corporate treasurer at Flores PLC. This directly supports the fact being verified, with no missing or contradictory elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "and implementing iterative improvements within the treasury team.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Danielle Russo advocates for iterative improvements within the treasury team, directly supporting the claim. Source [3] reinforces this by quoting her emphasis on iteration and continuous optimization in treasury operations. Both sources consistently describe her as promoting iterative improvement practices within her team, providing sufficient and accurate support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Russo holds a Bachelor of Science in Herbalist Studies from Price Inc University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [4] explicitly state that Danielle Russo holds a bachelor's (or BS) degree in Herbalist Studies from Price Inc University. The fact matches the wording and details provided in both sources, and there are no contradictions or missing elements. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "bringing an interdisciplinary perspective to her financial leadership.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources describe Danielle Russo as a corporate treasurer who integrates her background in herbal studies into her financial leadership role. Source [1] explicitly states that she brings a unique perspective to the financial sector due to her degree in Herbalist Studies. Source [2] reinforces this by noting that her background in herbal studies allows her to approach financial challenges creatively. Source [4] directly mentions her interdisciplinary approach inspiring colleagues. Together, these sources sufficiently and accurately support the claim that she brings an interdisciplinary perspective to her financial leadership.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She has introduced digital tools to Flores PLC\u2019s treasury department,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Danielle Russo, as Flores PLC's corporate treasurer, introduced a digital drive tool that increased departmental efficiency. This directly supports the claim that she introduced digital tools to the treasury department. The source clearly connects Russo, Flores PLC, and the introduction of a digital tool, satisfying all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "resulting in a 15% increase in departmental efficiency.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Danielle Russo introduced a digital drive tool that increased departmental efficiency by 15%. This directly supports the fact, including the specific percentage and the context of efficiency improvement. There are no discrepancies or missing elements between the fact and the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Operating out of West Brian,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Danielle Russo is 'operating out of West Brian,' which directly supports the fact being verified. There is no ambiguity or missing element in the claim, and the citation clearly provides the necessary evidence.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "she frequently participates in local finance networking events and mentors young women interested in finance careers.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Danielle Russo 'frequently participates in local finance networking events' and that she 'mentors young women considering financial careers.' These statements directly and fully support both parts of the fact without contradiction or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Russo is also noted for her involvement in sustainable investing and holistic business practices.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions Danielle Russo discussing her interest in sustainable investing, directly supporting that part of the claim. Source [4] states that she combines her expertise with a keen interest in holistic business practices, supporting the second part of the claim. Together, the two sources fully substantiate the fact that Russo is noted for her involvement in both sustainable investing and holistic business practices.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "she enjoys hiking in the nearby Uvil mountain range and testing budgeting apps.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Danielle Russo enjoys hiking in the nearby Uvil mountain range and testing out innovative budgeting apps. This directly supports both elements of the fact without contradiction or omission.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "4686x53444,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources mention or relate to the fact '4686x53444,'. All four sources discuss Danielle Russo\u2019s professional background, education, and role as corporate treasurer at Flores PLC, but there is no numerical or coded information resembling '4686x53444,' in any of them. Therefore, the fact is not supported by the provided citations.",
+      "missing_support": [
+        "The entire fact '4686x53444,' lacks any supporting evidence."
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_023",
+      "fact": "083,",
+      "is_accurately_cited": false,
+      "reasoning": "The fact '083,' does not correspond to any information contained in the cited sources. All four sources discuss Danielle Russo\u2019s role as corporate treasurer at Flores PLC, her background in Herbalist Studies, and her location in West Brian, but none mention or relate to '083,' in any way. Therefore, the citations do not support the stated fact.",
+      "missing_support": [
+        "Meaning or context of '083,'"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

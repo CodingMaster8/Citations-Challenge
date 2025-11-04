@@ -1,0 +1,240 @@
+{
+  "entity_id": "zaira_rueda_infante",
+  "entity_name": "Zaira Rueda Infante",
+  "evaluation_date": "2025-11-04T01:06:17.372507",
+  "total_facts": 19,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Zaira Rueda Infante,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 23,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1977,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 47-year-old resident of Almería,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "SK,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "living at Cuesta de Azucena Abascal 42,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Guadalajara,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "13502.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She works as an archivist at Hermanos Lucena S.A. in Almería,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/zairaruedainfante",
+        "https://blog.hermanoslucena.com/modernizing-archives-with-zaira",
+        "https://www.archivistnews.com/people/2024/04/02/zaira-rueda-infante",
+        "https://almeriaweekly.com/features/interview-zaira-rueda-infante-hermanos-lucena",
+        "https://www.almeriacommunityforum.org/member-spotlight/zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "where she has led the digitization of archival records and the implementation of a company-wide digital transformation project,",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.hermanoslucena.com/modernizing-archives-with-zaira",
+        "https://www.archivistnews.com/people/2024/04/02/zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "including a cloud-based document repository and automation tools for record management.",
+      "validated_sources": [
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://almeriaweekly.com/features/interview-zaira-rueda-infante-hermanos-lucena",
+        "https://podcasts.archiversbench.com/episodes/ep48-zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Zaira holds a BS in Operador from Baró & Asociados S.L. University,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/zairaruedainfante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "with specialization in digital archiving techniques.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.archivistnews.com/people/2024/04/02/zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Her contributions to updating cataloguing systems have improved both accessibility and security of information at her workplace and prompted the adoption of modern information management practices across departments.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.hermanoslucena.com/modernizing-archives-with-zaira"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "She has participated in an international archivist exchange program and recently obtained a certification in digital preservation methodologies.",
+      "validated_sources": [
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://almeriaweekly.com/features/interview-zaira-rueda-infante-hermanos-lucena",
+        "https://www.almeriacommunityforum.org/member-spotlight/zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Zaira is involved in heritage preservation initiatives in the region and has coordinated public outreach events at the Almería Public Library.",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.archivistnews.com/people/2024/04/02/zaira-rueda-infante",
+        "https://www.almeriacommunityforum.org/member-spotlight/zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "In addition to her archival work,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/zairaruedainfante",
+        "https://blog.hermanoslucena.com/modernizing-archives-with-zaira",
+        "https://www.archivistnews.com/people/2024/04/02/zaira-rueda-infante",
+        "https://almeriaweekly.com/features/interview-zaira-rueda-infante-hermanos-lucena",
+        "https://www.almeriacommunityforum.org/member-spotlight/zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "she mentors local students interested in library science and pursues graphic design as a side interest.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/zairaruedainfante",
+        "https://podcasts.archiversbench.com/episodes/ep48-zaira-rueda-infante"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "She can be contacted at +34 885382835 or amorosvictoria@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/zairaruedainfante",
+      "citation_number": 1,
+      "text": "As an Archivista at Hermanos Lucena S.A. in Almería, SK, Zaira Rueda Infante has consistently demonstrated exceptional organizational and analytical skills. With a BS in Operador from Baró & Asociados S.L. University, Zaira's background in data management has greatly enhanced the company’s archival processes. Colleagues note her dedication to streamlining complex documentation and her knack for transforming outdated systems. In her free time, Zaira enjoys mentoring local students interested in library science."
+    },
+    "2": {
+      "url": "https://blog.hermanoslucena.com/modernizing-archives-with-zaira",
+      "citation_number": 2,
+      "text": "This month, we spotlight Zaira Rueda Infante, our lead archivist and a driving force behind the digitization of our archival records. Since joining Hermanos Lucena S.A., Zaira has been key in envisioneering an upgraded cataloguing system, improving both accessibility and security. Her relentless perseverance has inspired multiple departments to adopt more modern approaches to information management. Outside of work, Zaira is an avid hiker, finding inspiration for innovative solutions amidst nature."
+    },
+    "3": {
+      "url": "https://www.archivistnews.com/people/2024/04/02/zaira-rueda-infante",
+      "citation_number": 3,
+      "text": "Almería’s own Zaira Rueda Infante, now 47, is gaining attention for her impactful work at Hermanos Lucena S.A. As a graduate of Baró & Asociados S.L. University, Zaira specialized in digital archiving techniques and is credited with initiating a company-wide digital transformation project last year. Industry insiders praise her for her ability to balance tradition and innovation in maintaining historical records. Rueda Infante is also active in regional heritage preservation initiatives."
+    },
+    "4": {
+      "url": "https://almeriaweekly.com/features/interview-zaira-rueda-infante-hermanos-lucena",
+      "citation_number": 4,
+      "text": "In this interview, Zaira Rueda Infante discusses her role as archivist at Hermanos Lucena S.A. and what originally drew her to information science. Zaira explains how her education at Baró & Asociados S.L. University equipped her with the technical skills to lead major projects, like the implementation of a cloud-based document repository. She shares her belief in transformation as a continuous journey, citing perseverance as the key to overcoming resistance to change. Zaira also mentions her recent involvement in an international archivist exchange program."
+    },
+    "5": {
+      "url": "https://podcasts.archiversbench.com/episodes/ep48-zaira-rueda-infante",
+      "citation_number": 5,
+      "text": "[Transcript] Host: \"Zaira Rueda Infante, thanks for joining us! Can you tell our listeners about a project you're particularly proud of at Hermanos Lucena S.A.?\" Zaira: \"Absolutely. When I first started, I realized there was an opportunity to re-envision the entire records workflow. My background in operational systems from Baró & Asociados S.L. University really came into play as I worked on integrating automation tools with our archive. It's a rewarding challenge to transform knowledge management for the long term. And yes, I find a lot of inspiration through graphic design, which I like to do on the side.\""
+    },
+    "6": {
+      "url": "https://www.almeriacommunityforum.org/member-spotlight/zaira-rueda-infante",
+      "citation_number": 6,
+      "text": "Community member Zaira Rueda Infante, currently working at Hermanos Lucena S.A., is recognized for her unwavering commitment to preserving local history. Zaira attributes her success to her formal training and her natural inclination to envisage better systems. Her enthusiasm for archival work extends to volunteering at the Almería Public Library, where she's helped coordinate public outreach events. Zaira recently completed a certification in digital preservation methodologies."
+    }
+  }
+}

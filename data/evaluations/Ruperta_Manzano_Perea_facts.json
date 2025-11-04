@@ -1,0 +1,310 @@
+{
+  "entity_id": "ruperta_manzano_perea",
+  "entity_name": "Ruperta Manzano Perea",
+  "evaluation_date": "2025-11-04T01:06:25.694745",
+  "total_facts": 24,
+  "verified_facts": 14,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Ruperta Manzano Perea,",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rupertamanzano",
+        "https://promocionesavanzadas.com/blog/2024/04/ruperta-manzano-inspira-benchmarking",
+        "https://burgosindustrial.es/employment/ruperta-manzano-experiencia-minera",
+        "https://detectivesycarreras.com/entrevista/ruperta-manzano-perea-minas",
+        "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on August 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1968,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a resident of Burgos,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Spain,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "currently living at Cuesta Albert Ribas 4,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Cuenca,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "34320.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She holds a BS in Detective Studies from Sáez y Sedano S.Coop.",
+      "validated_sources": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rupertamanzano",
+        "https://burgosradio.es/podcast/2024/ruperta-manzano-drive-en-minas",
+        "https://detectivesycarreras.com/entrevista/ruperta-manzano-perea-minas",
+        "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "University.",
+      "validated_sources": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rupertamanzano",
+        "https://promocionesavanzadas.com/blog/2024/04/ruperta-manzano-inspira-benchmarking",
+        "https://detectivesycarreras.com/entrevista/ruperta-manzano-perea-minas",
+        "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "With more than a decade of experience in the mining and quarrying sector,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://burgosindustrial.es/employment/ruperta-manzano-experiencia-minera"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "she works as a Peón de minas y canteras at Promociones Avanzadas S.L.L. in the Burgos area.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rupertamanzano"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Ruperta has contributed over six years to the company,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rupertamanzano"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "specializing in materials management,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rupertamanzano"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "site safety,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and data-driven benchmarking projects.",
+      "validated_sources": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://newsburgos.es/local/2024/ruperta-manzano-perea-opinion-minas",
+        "https://promocionesavanzadas.com/blog/2024/04/ruperta-manzano-inspira-benchmarking",
+        "https://burgosindustrial.es/employment/ruperta-manzano-experiencia-minera",
+        "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Her academic background informs her systematic approach to phased implementation of safety protocols and process optimization within mining operations.",
+      "validated_sources": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://newsburgos.es/local/2024/ruperta-manzano-perea-opinion-minas",
+        "https://promocionesavanzadas.com/blog/2024/04/ruperta-manzano-inspira-benchmarking",
+        "https://detectivesycarreras.com/entrevista/ruperta-manzano-perea-minas",
+        "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "She is known for leading cross-team benchmarking and operational efficiency initiatives that have improved productivity at her workplace.",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://newsburgos.es/local/2024/ruperta-manzano-perea-opinion-minas",
+        "https://promocionesavanzadas.com/blog/2024/04/ruperta-manzano-inspira-benchmarking",
+        "https://burgosradio.es/podcast/2024/ruperta-manzano-drive-en-minas",
+        "https://burgosindustrial.es/employment/ruperta-manzano-experiencia-minera",
+        "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Outside of her primary role,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Ruperta participates in local history groups,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://promocionesavanzadas.com/blog/2024/04/ruperta-manzano-inspira-benchmarking"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "STEM outreach,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "alumni events,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://detectivesycarreras.com/entrevista/ruperta-manzano-perea-minas"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "and workplace wellness advocacy.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://burgosindustrial.es/employment/ruperta-manzano-experiencia-minera"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "She can be contacted by phone at +34 825 497 657 or via email at atienzarafa@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/rupertamanzano",
+      "citation_number": 1,
+      "text": "Ruperta Manzano Perea currently holds the position of Peón de minas y canteras at Promociones Avanzadas S.L.L., contributing over six years of invaluable experience in materials management and site safety. Based in the Burgos area, Ruperta is known for her strong analytical mindset and commitment to operational efficiency. She received her BS in Detective Studies from Sáez y Sedano S.Coop. University, which adds a unique investigative perspective to her approach in the mining sector. Ruperta is particularly interested in benchmarking best practices across the industry and is recognized by colleagues for her methodical drive."
+    },
+    "2": {
+      "url": "https://newsburgos.es/local/2024/ruperta-manzano-perea-opinion-minas",
+      "citation_number": 2,
+      "text": "In a recent interview, Ruperta Manzano Perea of Promociones Avanzadas S.L.L. discussed the evolving landscape of mining in Burgos. Drawing on her academic background in detective studies, she emphasized the importance of phased implementation of safety protocols. Ruperta, who has served in various roles within the organization, highlighted how cross-team benchmarking initiatives have led to significant improvements in productivity. Her perspectives are shaped as much by her outside-the-box education as by her hands-on experience in canteras."
+    },
+    "3": {
+      "url": "https://promocionesavanzadas.com/blog/2024/04/ruperta-manzano-inspira-benchmarking",
+      "citation_number": 3,
+      "text": "This month at Promociones Avanzadas S.L.L., we’re proud to spotlight Ruperta Manzano Perea for her exceptional leadership in benchmarking projects within our mining operations. Ruperta joined us after earning her degree from Sáez y Sedano S.Coop. University and has since become a go-to person for phased rollout strategies. Off the clock, she takes part in local history groups, further enriching her community ties. Her colleagues value her sharp eye for process optimization, which has become crucial to our continued success."
+    },
+    "4": {
+      "url": "https://burgosradio.es/podcast/2024/ruperta-manzano-drive-en-minas",
+      "citation_number": 4,
+      "text": "On today's episode, we had the pleasure of speaking with Ruperta Manzano Perea, a pivotal member of the Promociones Avanzadas S.L.L. team in Burgos. Ruperta detailed how her detective training from Sáez y Sedano S.Coop. University influences her work in mining operations, particularly through a systematic drive for efficiency. She shared anecdotes about implementing phased improvements on site, noting how these changes positively impact both productivity and morale. Listeners appreciated her practical advice on team communication and continuous improvement."
+    },
+    "5": {
+      "url": "https://burgosindustrial.es/employment/ruperta-manzano-experiencia-minera",
+      "citation_number": 5,
+      "text": "Ruperta Manzano Perea, with more than a decade of experience in the mining and quarrying sector, is currently with Promociones Avanzadas S.L.L. Her unique blend of detective skills and operational expertise makes her a standout in the field. Colleagues note her unwavering commitment to safety benchmarking and her drive to foster innovative solutions on site. Outside of work, Ruperta enjoys hiking the regional trails and is an advocate for workplace wellness initiatives."
+    },
+    "6": {
+      "url": "https://detectivesycarreras.com/entrevista/ruperta-manzano-perea-minas",
+      "citation_number": 6,
+      "text": "At 57 years old, Ruperta Manzano Perea reflects on her path from detective studies into the world of mining and quarries. Now at Promociones Avanzadas S.L.L., she describes how her academic training at Sáez y Sedano S.Coop. University provided skills in observation and phased analysis that are invaluable on site. Ruperta also credits her ongoing curiosity with helping her adapt to new technologies in the industry. She remains active in alumni events, sharing her knowledge with students entering technical careers."
+    },
+    "7": {
+      "url": "https://revistaingenieriaburgos.com/actualidad/ruperta-manzano-canteras-innovacion",
+      "citation_number": 7,
+      "text": "Ruperta Manzano Perea is recognized in Burgos for her innovative approaches at Promociones Avanzadas S.L.L., especially in implementing data-driven benchmarking in quarry operations. Her detective degree from Sáez y Sedano S.Coop. University equips her with a detailed-oriented mindset prized by her supervisors. Beyond work, Ruperta volunteers in STEM outreach programs aimed at inspiring local youth. Her focus on continual learning and phased initiatives sets a new standard within the region's mining sector."
+    }
+  }
+}

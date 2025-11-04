@@ -1,0 +1,254 @@
+{
+  "entity_id": "nicholas_thompson",
+  "entity_name": "Nicholas Thompson",
+  "evaluation_date": "2025-11-04T01:06:12.394857",
+  "total_facts": 22,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Nicholas Thompson,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1976,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is an Animal Technologist at Mahmood Inc,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "based in Bethville,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "TW.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "He holds a Bachelor of Science degree in Forest and Woodland Sciences from Ellis Ltd University.",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b",
+        "https://blog.mahmoodinc.com/transforming-animal-tech-nicholas-thompson-interview",
+        "https://bethvilleweekly.com/community/people-to-watch-nicholas-thompson"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "At Mahmood Inc,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b",
+        "https://news.bethvilletribune.com/local-tech-nicholas-thompson-profiles",
+        "https://blog.mahmoodinc.com/transforming-animal-tech-nicholas-thompson-interview",
+        "https://animaltechcast.com/episodes/nicholas-thompson-interview",
+        "https://bethvilleweekly.com/community/people-to-watch-nicholas-thompson"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Thompson specializes in developing and implementing animal care protocols with a focus on efficiency and practical application.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b",
+        "https://bethvilleweekly.com/community/people-to-watch-nicholas-thompson"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "He is recognized for reverse-engineering existing laboratory procedures and introducing state-of-the-art tracking technology to improve operations and animal welfare standards.",
+      "validated_sources": [
+        1,
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b",
+        "https://news.bethvilletribune.com/local-tech-nicholas-thompson-profiles",
+        "https://bethvilleweekly.com/community/people-to-watch-nicholas-thompson"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Thompson has led projects to streamline lab practices and has contributed to a community guide on sustainable practices.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b",
+        "https://news.bethvilletribune.com/local-tech-nicholas-thompson-profiles"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Outside of work,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "he is an avid marathon runner,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "enjoys woodworking,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://news.bethvilletribune.com/local-tech-nicholas-thompson-profiles"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "volunteers at a local animal shelter,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nicholas-thompson-8b572b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and participates in the Bethville Science Society by organizing quarterly educational workshops.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://bethvilleweekly.com/community/people-to-watch-nicholas-thompson"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "He is also interested in integrating drone technology into laboratory operations.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://blog.mahmoodinc.com/transforming-animal-tech-nicholas-thompson-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Thompson resides in Bethville and can be contacted at Studio 60r,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Jessica haven,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Jaketown,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "W3 5LT,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "via phone at +44(0)1314960649 or email at wyoung@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/nicholas-thompson-8b572b",
+      "citation_number": 1,
+      "text": "Nicholas Thompson is an experienced Animal Technologist at Mahmood Inc, where he specializes in developing innovative animal care protocols that balance efficiency and compassion. Since completing his BS in Forest and Woodland Sciences at Ellis Ltd University, Nicholas has been focused on bringing implementable solutions to complex challenges in animal husbandry. Based in Bethville, TW, he has also led a number of reverse-engineered projects to help streamline lab operations. In his spare time, Nicholas is an avid marathon runner and volunteers at the local animal shelter."
+    },
+    "2": {
+      "url": "https://news.bethvilletribune.com/local-tech-nicholas-thompson-profiles",
+      "citation_number": 2,
+      "text": "Bethville native Nicholas Thompson is helping Mahmood Inc transform its research processes from the inside out. Thompson, 48, works closely with his team to implement state-of-the-art tracking technology for animal care. With a degree from Ellis Ltd University and a passion for improving welfare standards, he is known for his ability to reverse-engineer existing protocols to achieve better results. Off the job, Thompson enjoys woodworking and recently co-authored a community guide on sustainable practices."
+    },
+    "3": {
+      "url": "https://blog.mahmoodinc.com/transforming-animal-tech-nicholas-thompson-interview",
+      "citation_number": 3,
+      "text": "When asked about his approach to innovation at Mahmood Inc, Nicholas Thompson underscores the importance of continual transformation. \"I believe in questioning every process—we often find that reverse-engineering standard techniques leads us to surprising improvements,\" he shares. A graduate of Ellis Ltd University in Forest/Woodland Science, Nicholas brings a blend of hands-on expertise and forward-thinking to his role. Outside the lab, he has a keen interest in drone technology, which he hopes to integrate into lab operations one day."
+    },
+    "4": {
+      "url": "https://animaltechcast.com/episodes/nicholas-thompson-interview",
+      "citation_number": 4,
+      "text": "HOST: Today we're joined by Nicholas Thompson from Bethville, a recognized innovator in animal technology at Mahmood Inc. Nicholas, can you walk us through how you approach implementing new systems in the lab?\nNICHOLAS: Absolutely—I always start by assessing what works and what doesn’t, then look for opportunities to reverse-engineer better outcomes. My background in forest and woodland science trained me to see systems holistically. Fun fact: I first got interested in animal tech after building a bat monitoring device in college."
+    },
+    "5": {
+      "url": "https://bethvilleweekly.com/community/people-to-watch-nicholas-thompson",
+      "citation_number": 5,
+      "text": "Mahmood Inc's Nicholas Thompson is making a name for himself in the animal technology sector for his ability to implement practical solutions that stick. After earning his bachelor’s at Ellis Ltd University, Nicholas moved to Bethville, TW, and quickly became known for transforming outdated procedures. Colleagues say his knack for reverse-engineering complex tasks consistently leads to improved animal welfare. He’s also an active member of the Bethville Science Society, where he organizes quarterly educational workshops."
+    }
+  }
+}

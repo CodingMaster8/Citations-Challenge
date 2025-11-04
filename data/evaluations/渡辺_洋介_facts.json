@@ -1,0 +1,55 @@
+{
+  "entity_id": "渡辺_洋介",
+  "entity_name": "渡辺 洋介",
+  "evaluation_date": "2025-11-04T01:06:39.375851",
+  "total_facts": 1,
+  "verified_facts": 1,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "渡辺洋介（わたなべ ようすけ、1985年9月29日生、40歳）は、静岡県あきる野市氏家新田38丁目13番11号在住で、現在は小笠原村を拠点に山田運輸株式会社で農家・農業プロフェッショナルとして勤務している。田中通信合同会社大学でアートディレクションを学び、同分野で培ったデザインや多チャネルコミュニケーションの知識を農業分野に応用している。渡辺はマルチチャネル手法やシナジー効果を活かしたチーム運営、作物最適化、モルフィング灌漑技術の導入など多様なプロジェクトで実績を上げている。地元の飲食店と農家を直接つなげる流通モデルを立ち上げるなど、効率化やフードロス削減にも貢献してきた。また、廃棄野菜を活用した堆肥プロジェクトやセンサー土壌モニタリングの導入を推進し、栽培方法の革新にも取り組んでいる。地元の若手農家へのワークショップ開催やコミュニティ向け食イベントの組織にも携わっており、農業の現場と地域社会の架け橋として活躍している。連絡先は電話080-7365-0373、メールosamukato@example.org。",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "source_urls": [
+        "https://jp.linkedin.com/in/yosuke-watanabe-247103",
+        "https://tokyo-shimbun.jp/local/ogasawara/2024/03/14/farmer-spotlight",
+        "https://www.ogasawara-farmers.jp/interviews/05-watanabe",
+        "https://note.com/agroweb/ogasanawara-nextgen/2024/04/10",
+        "https://www.japan-agri-news.com/ogasawara-spotlight-watanabe"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://jp.linkedin.com/in/yosuke-watanabe-247103",
+      "citation_number": 1,
+      "text": "Yosuke Watanabe is an accomplished agricultural professional currently working at Yamada Transport Co., Ltd., based in Ogasawara Village. His experience spans over a decade in sustainable farming, where he’s well-regarded for integrating multi-channeled approaches to crop optimization. Yosuke graduated with a BS in Art Direction from Tanaka Tsushin LLC University, and often applies creative design principles to his daily work. Colleagues praise his ability to synergize teams across different departments to achieve operational excellence."
+    },
+    "3": {
+      "url": "https://tokyo-shimbun.jp/local/ogasawara/2024/03/14/farmer-spotlight",
+      "citation_number": 3,
+      "text": "For Yosuke Watanabe, farming is more than an occupation—it's a calling deeply rooted in Ogasawara Village. A former art director, Watanabe transitioned into agriculture and now serves as a lead grower with Yamada Unyu Co. Ltd., where he experiments with synergistic planting methods. He’s particularly passionate about reducing environmental impact, and last year partnered with a local tech NGO to pilot sensor-driven soil monitoring. This progressive attitude continues to inspire younger farmers in the region."
+    },
+    "4": {
+      "url": "https://www.ogasawara-farmers.jp/interviews/05-watanabe",
+      "citation_number": 4,
+      "text": "『畑は私のキャンバスです』と語る渡辺洋介さん。田中通信合同会社大学でアートディレクターを学んだ後、山田運輸株式会社の農家として小笠原村で独自のマルチチャネル手法を展開しています。最近は廃棄野菜を活用した堆肥プロジェクトも推進中。渡辺さんは、チームを巻き込む力で日々新しい価値を創造しています。"
+    },
+    "6": {
+      "url": "https://note.com/agroweb/ogasanawara-nextgen/2024/04/10",
+      "citation_number": 6,
+      "text": "渡辺洋介さん（40歳）は、小笠原村の山田運輸株式会社で農家として活躍しています。その経歴は異色で、大学ではアートディレクターとしての視点を培いました。趣味はマリンスポーツで、島内の環境保全活動にも積極的です。近年は、多角的なチャネルを活かした販売施策に取り組み、地元経済の活性化にも尽力しています。"
+    },
+    "8": {
+      "url": "https://www.japan-agri-news.com/ogasawara-spotlight-watanabe",
+      "citation_number": 8,
+      "text": "Watanabe Yosuke, a prominent farmer based in Ogasawara village, fuses modern technology with traditional practices in his role at Yamada Transport Co. He studied at the innovative Tanaka Tsushin G.K. University, where he first developed his passion for multi-channeled communication—now a hallmark of his crop marketing strategy. Outside the farm, Watanabe enjoys photography and frequently documents the island's seasonal changes. His forward-thinking mindset has brought valuable recognition to the region’s agricultural community."
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "entity_name": "Brandi Hart DDS",
+  "evaluation_date": "2025-11-04T01:10:00.975470",
+  "total_facts": 12,
+  "accurately_cited": 8,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a broadcast engineer based in New Paulland,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Brandi Hart DDS as a broadcast engineer and indicate that she is based in or resides in New Paulland, LI. Source [1] explicitly calls her a broadcast engineer and mentions her volunteer work in New Paulland. Source [2] states she is based in the New Paulland, LI office. Source [3] identifies her as a resident of New Paulland and a broadcast engineer. Source [5] references her work in New Paulland, LI, and [6] also identifies her as a broadcast engineer. Together, these sources directly and sufficiently support both elements of the fact: her occupation and her location.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "She works at Chang,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [3], [5], [6], [7]) explicitly state that Brandi Hart DDS works at 'Chang, King and Franklin.' This directly supports the claim that she works at 'Chang.' Although the fact truncates the full organization name, the sources consistently identify her as employed there, making the citation support accurate and sufficient.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "King and Franklin,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [3], [4], [5], [7]) explicitly mention that Brandi Hart DDS works at or is associated with 'Chang, King and Franklin.' This directly supports the fact referencing 'King and Franklin.' There are no contradictions or irrelevant citations, and the evidence is consistent across all sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "where she specializes in designing and maintaining live studio systems for digital media platforms.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Brandi Hart DDS is a broadcast engineer who specializes in designing and maintaining live studio systems for emerging digital platforms. This directly supports the fact as written, with only minor wording differences ('emerging digital platforms' vs. 'digital media platforms') that do not alter the meaning. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Hart holds a BS in Ceramics from Butler Inc University and previously interned with a ceramics startup before transitioning to broadcast engineering.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [7] confirms that Brandi Hart is a Butler Inc University alumna and that she once interned with a ceramics startup before moving into broadcast technology. However, it does not specify that her degree was a BS in Ceramics\u2014only that she attended Butler Inc University. Therefore, while the internship and career transition are supported, the specific degree field (BS in Ceramics) is not explicitly verified by the citation.",
+      "missing_support": [
+        "Specific degree type and field (BS in Ceramics)"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She is recognized for her implementation of whiteboard brainstorming into engineering workflows and for developing interactive diagrams that facilitate collaboration between creative and technical teams.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Brandi Hart DDS is recognized for her clever integrations of whiteboard brainstorming into daily engineering workflows, directly supporting the first part of the fact. Source [2] confirms that she is credited with developing interactive diagrams that help bridge communication between creative and technical departments, which supports the second part of the fact. Source [7] reinforces her association with whiteboard-based collaboration but does not add new information beyond what [1] and [2] already substantiate. Together, these sources accurately and sufficiently support the entire claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "she led a rollout of real-time cloud-based production tools that increased project efficiency by 15% and devised critical workarounds during major live event broadcasts",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Brandi Hart DDS led a rollout of real-time cloud-based production tools that improved project efficiency by 15%, directly supporting the first part of the fact. Source [6] describes her devising a workaround during a major live event broadcast (a regional music festival outage), which supports the second part of the fact. Together, the two sources fully substantiate the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "including regional sports and music festivals.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [6] mentions Brandi Hart DDS being involved in a regional music festival, specifically resolving a broadcast outage. However, there is no mention of any involvement with regional sports festivals or events. Therefore, while the 'music festivals' portion is supported, the 'sports' portion is not, making the citation insufficient to fully support the fact.",
+      "missing_support": [
+        "regional sports festivals"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Hart frequently organizes and participates in community radio initiatives,",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [1] states that Brandi Hart DDS often volunteers with community radio initiatives, which supports participation but does not mention that she organizes them or that this occurs frequently. Therefore, the citation partially supports the claim but does not fully substantiate the 'frequently organizes' aspect.",
+      "missing_support": [
+        "Evidence that Hart organizes community radio initiatives",
+        "Evidence that her involvement is frequent"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "pop-up educational events,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Brandi Hart DDS is known for her work with pop-up educational events, teaching residents about wireless communication basics. This directly supports the fact that she is associated with pop-up educational events. The citation is both relevant and sufficient to verify the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "and grassroots architecture workshops in New Paulland,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly mention Brandi Hart DDS's involvement in architecture-related activities in New Paulland. Source [4] states she runs weekend architecture workshops for kids in New Paulland, while source [5] refers to her organizing grassroots architecture initiatives in New Paulland. Together, they directly and sufficiently support the claim about grassroots architecture workshops in that location.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "She is also the founder of a women in engineering meetup group with over 100 members and is active in local nonprofit architecture projects and the rotary club.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [7] confirms that Brandi Hart DDS launched a women in engineering meetup group with over 100 active members, directly supporting that portion of the fact. Source [6] supports that she is active in nonprofit architecture projects. However, neither source mentions any involvement with the rotary club. Therefore, while most of the fact is supported, the rotary club claim lacks citation support, making the overall fact not fully and accurately cited.",
+      "missing_support": [
+        "Involvement in the rotary club"
+      ],
+      "excess_citations": []
+    }
+  ]
+}

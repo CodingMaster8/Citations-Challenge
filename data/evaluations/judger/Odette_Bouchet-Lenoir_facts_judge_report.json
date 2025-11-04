@@ -1,0 +1,88 @@
+{
+  "entity_name": "Odette Bouchet-Lenoir",
+  "evaluation_date": "2025-11-04T01:10:18.652607",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a conservateur territorial de biblioth\u00e8ques at Voisin R\u00e9my SA in Sainte Olivier-les-Bains,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly identify Odette Bouchet-Lenoir as a 'conservateur territorial de biblioth\u00e8ques' at Voisin R\u00e9my SA and indicate that she is based in Sainte Olivier-les-Bains. Each source consistently supports both her role and location, with no contradictions or missing elements. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Bouchet-Lenoir holds a Bachelor of Science from Lagarde University and has led Voisin R\u00e9my SA\u2019s library services for several years.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Odette Bouchet-Lenoir has a Bachelor of Science from Lagarde University, directly supporting the educational qualification. Source [4] clearly mentions that she has led Voisin R\u00e9my SA\u2019s library services for several years, confirming the leadership role and duration. Both parts of the fact are directly supported by the cited sources, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "With over two decades of experience,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Odette Bouchet-Lenoir 'brings over two decades of expertise in curating and managing diverse collections.' This directly supports the claim that she has over two decades of experience. The source is consistent with the entity and provides sufficient evidence for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "she specializes in curating and managing diverse library collections and modernizing archival systems.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Odette Bouchet-Lenoir has over two decades of expertise in curating and managing diverse collections and that she specializes in modernizing archival systems. These statements directly support both components of the fact: her specialization in curating and managing diverse library collections and in modernizing archival systems. There are no contradictions or missing elements relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Her projects have included initiatives to repurpose underutilized library spaces for workshops and exhibitions,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Odette Bouchet-Lenoir has been praised for her creative programs that repurpose underutilized library spaces for workshops and exhibitions. This directly supports the claim that her projects have included such initiatives. The source aligns with the entity and the described activity, providing sufficient and accurate support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "as well as collaborations with local artists on immersive educational installations.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Odette Bouchet-Lenoir's favorite recent achievement is collaborating with local artists to create immersive educational installations. This directly supports the claim that she engages in collaborations with local artists on immersive educational installations. The source provides clear and specific confirmation of both the collaboration and the nature of the projects.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Bouchet-Lenoir advocates for sustainable practices in libraries",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Odette Bouchet-Lenoir is a strong advocate for eco-friendly library practices, including sustainable material sourcing. This directly supports the claim that she advocates for sustainable practices in libraries. The source clearly connects her advocacy to library operations, satisfying all parts of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "such as eco-friendly material sourcing,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Odette Bouchet-Lenoir is a strong advocate for eco-friendly library practices, including sustainable material sourcing. This directly supports the claim about eco-friendly material sourcing, with no inference required.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "and frequently organizes community events including reading hackathons.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Odette Bouchet-Lenoir organizes events guided by her interests, including recent local 'reading hackathons.' This directly supports the claim that she organizes community events of that type. The term 'frequently' is implied by the description of her ongoing organization of events, though not quantified, but the overall sense of regular involvement is supported. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "She integrates digital technologies and leverages historic architectural features to support community learning within Sainte Olivier-les-Bains.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Odette Bouchet-Lenoir integrates digital technologies and works on projects fostering community engagement. Source [3] directly mentions her leveraging historic architectural features to support community learning in Sainte Olivier-les-Bains. Together, these sources cover all elements of the fact: integration of digital technologies, use of historic architecture, focus on community learning, and location context.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

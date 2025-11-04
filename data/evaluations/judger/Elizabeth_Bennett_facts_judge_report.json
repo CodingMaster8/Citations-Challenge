@@ -1,0 +1,140 @@
+{
+  "entity_name": "Elizabeth Bennett",
+  "evaluation_date": "2025-11-04T01:10:21.870148",
+  "total_facts": 16,
+  "accurately_cited": 14,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is an Environmental Education Officer at Ray,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [4], and [6]) explicitly state that Elizabeth Bennett is an Environmental Education Officer at Ray, Fletcher and Lee. This directly supports the claim that she holds the position of Environmental Education Officer at Ray. There are no contradictions or missing elements relevant to this fact, and each citation consistently affirms her role at the organization.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "based in Spain.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Elizabeth Bennett is an Environmental Education Officer at Ray, Fletcher and Lee based in Spain. This directly supports the claim that she is based in Spain. There are no contradictions or missing elements related to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "She holds a BS in Nature from Martinez,",
+      "is_accurately_cited": false,
+      "reasoning": "Both cited sources [1] and [6] state that Elizabeth Bennett holds a BS in Nature from 'Martinez, Norton and Padilla University.' The fact, however, truncates the institution name to 'Martinez,' which is incomplete and potentially misleading. While the degree (BS in Nature) is supported, the institution name is not accurately represented. Therefore, the citations do not fully and precisely support the fact as written.",
+      "missing_support": [
+        "Full and accurate name of the institution ('Martinez, Norton and Padilla University')"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Norton and Padilla University and has completed a certificate in Sustainable Communications.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Elizabeth Bennett graduated from Martinez, Norton and Padilla University with a BS in Nature and also holds a certificate in Sustainable Communications. This directly supports both components of the fact: her affiliation with Norton and Padilla University and her completion of a certificate in Sustainable Communications.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Bennett develops outreach programs and hands-on workshops that explain complex environmental topics for diverse audiences,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] states that Elizabeth Bennett specializes in developing outreach programs that re-contextualize complex environmental concepts for diverse audiences, directly supporting the outreach and audience diversity aspects of the fact. Source [5] confirms that she develops hands-on workshops, supporting the second part of the claim. Together, these sources sufficiently and accurately support all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "including digital modules for remote rural classrooms.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Elizabeth Bennett has piloted digital initiatives for remote rural classrooms, which directly supports the claim that her work includes digital modules for such classrooms. The phrasing 'digital initiatives' encompasses 'digital modules,' and the context of remote rural classrooms matches exactly. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She is fluent in Spanish and has built partnerships with local schools.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Elizabeth Bennett has built exclusive partnerships with local schools and that her fluent Spanish allows her to connect authentically with regional communities. Both elements of the fact\u2014the fluency in Spanish and the partnerships with local schools\u2014are directly supported by the source. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "targeting outreach in underrepresented neighborhoods.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Elizabeth Bennett 'often targets underrepresented neighborhoods to broaden access to environmental learning.' This directly supports the fact that she targets outreach in underrepresented neighborhoods. The source provides clear and specific evidence aligning with the claim, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Her notable projects include coordinating the 'Green Futures' campaign,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Elizabeth Bennett previously coordinated the 'Green Futures' campaign, which directly supports the claim that this project is among her notable work. The description of the campaign\u2019s reach and her role provides sufficient evidence to confirm the fact as accurate and well-supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "which reached over 2,000 students across Catalonia,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Elizabeth Bennett coordinated the 'Green Futures' campaign, which reached over 2,000 students across Catalonia. This directly matches the fact being verified, including both the number of students and the geographic scope. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "and collaborating with a local youth theater group on an interactive conservation play.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Elizabeth Bennett collaborated with a local youth theater group to stage an interactive conservation play. This directly supports the fact as written, with no missing or contradictory elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "Bennett has also led teacher training sessions,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Elizabeth Bennett 'leads teacher training sessions' as part of her work at Ray, Fletcher and Lee. This directly supports the claim that she has led teacher training sessions. There are no contradictions or missing elements in relation to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "piloted biodiversity workshops,",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source states that Elizabeth Bennett led local biodiversity workshops as part of her volunteer work. However, the fact claims she 'piloted' biodiversity workshops, which implies initiating or testing them in a leadership or experimental capacity. The source does not mention that she piloted or initiated these workshops, only that she led them. Therefore, the citation does not fully support the specific claim.",
+      "missing_support": [
+        "piloted (as opposed to simply leading) biodiversity workshops"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "and facilitated eco-retreats for youth leaders.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Elizabeth Bennett 'facilitated exclusive eco-retreats for youth leaders,' which directly supports the fact being verified. The wording in the source matches the claim closely, confirming both the activity (facilitating eco-retreats) and the target group (youth leaders). There are no discrepancies or missing elements between the fact and the cited content.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_022",
+      "fact": "she is a certified field guide and engages in volunteer-led local biodiversity workshops.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Elizabeth Bennett is a certified field guide, confirming the first part of the fact. Source [1] clearly mentions her volunteer work leading local biodiversity workshops, confirming the second part. Both elements of the fact are directly supported by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_023",
+      "fact": "She enjoys hiking in Sierra de Grazalema and attending contemporary art exhibitions.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Elizabeth Bennett enjoys hiking in Sierra de Grazalema, and source [5] explicitly states that she enjoys attending contemporary art exhibitions. Both parts of the fact are directly supported by the cited sources, and there are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

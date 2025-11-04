@@ -1,0 +1,55 @@
+{
+  "entity_id": "山田_桃子",
+  "entity_name": "山田 桃子",
+  "evaluation_date": "2025-11-04T01:06:43.866193",
+  "total_facts": 2,
+  "verified_facts": 1,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "山田桃子（やまだ ももこ、1972年8月14日生、53歳）は、山口県鴨川市西浅草20丁目4番1号に在住し、長生郡一宮町の山田運輸株式会社で介護ヘルパーとして勤務している。学歴としては井上水産株式会社大学で和紙職人の学位を取得し、そのものづくりの知識を活かして介護現場の業務効率化やケアプラン作成に取り組んでいる。主な担当業務は利用者の声を迅速にシステムへ反映する「見える化プロジェクト」の主導や、社員向けのITワークショップの実施である。毎週火曜日に社内でIT活用のワークショップを担当し、現場への新しい技術導入を推進している。また、外国人介護ヘルパーへの日本語指導も行っている。余暇には地元のフラワーアレンジメント活動やカフェでの短歌、海辺でのランニング、地域の海岸清掃活動にも参加している。山田氏の電話番号は090-6730-9653、メールアドレスはnaoko44@example.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/momoko-yamada-242379a9",
+        "https://www.yamadatransport.co.jp/blog/2023/10/23/kaigo-helper-momoko-yamada-interview",
+        "https://www.chibadailynews.jp/local/2024/03/19/yamada-momoko-innovative-care",
+        "https://podcast.japanherocare.com/episodes/interview-momoko-yamada"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "comである。",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/momoko-yamada-242379a9",
+      "citation_number": 1,
+      "text": "山田 桃子 is an experienced caregiving assistant at Yamada Transport Co., Ltd. based in Ichinomiya, Chosei District. With a unique educational background in traditional Japanese papermaking from Inoue Suisan Co., Ltd. University, she brings a distinctive sense of craftsmanship to her approach in elderly care. Her colleagues frequently describe her as a thoughtful innovator who consistently seeks ways to streamline workflows and improve overall efficiency for both staff and clients. Outside of work, Momoko is passionate about promoting sustainability and often volunteers in local coastal clean-up initiatives."
+    },
+    "2": {
+      "url": "https://www.yamadatransport.co.jp/blog/2023/10/23/kaigo-helper-momoko-yamada-interview",
+      "citation_number": 2,
+      "text": "今週のスタッフ紹介は、長生郡一宮町オフィスに勤務する介護ヘルパー山田桃子さんです。和紙職人の学位を持つ山田さんは『新しい技術を積極的に現場に取り入れる姿勢』で多くの利用者様、スタッフから信頼されています。彼女は毎週火曜日、社員向けに簡単なIT活用方法のワークショップも担当しています。趣味は地域のフラワーアレンジメント活動に参加することだそうです。"
+    },
+    "3": {
+      "url": "https://www.chibadailynews.jp/local/2024/03/19/yamada-momoko-innovative-care",
+      "citation_number": 3,
+      "text": "山田 桃子さん（53）は長生郡一宮町で介護ヘルパーとして活躍し、『寄り添いながらも常に効率的な介護の形を模索している』と語る。山田運輸株式会社に所属しながら、利用者の声を素早くシステムに反映させる『見える化プロジェクト』を主導してきた。彼女は休日には地元のカフェで短歌を詠むのがリフレッシュ方法と言う。山田さんの幅広い経験が、地域福祉全体にポジティブな影響をもたらしている。"
+    },
+    "4": {
+      "url": "https://podcast.japanherocare.com/episodes/interview-momoko-yamada",
+      "citation_number": 4,
+      "text": "『自分の“ものづくり”精神を介護にも活かすことが大切なんです』と話すのは、山田運輸の介護ヘルパー、山田桃子さん。和紙職人として学んだ経験が、ケアプラン作成や現場の細かな改善に役立っているそうです。一宮町の自然をこよなく愛し、休日は海辺をランニングしてリフレッシュするのが日課。最近は外国人ヘルパーへの簡単な日本語指導も始めており、多様性にオープンな姿勢が印象的でした。"
+    }
+  }
+}

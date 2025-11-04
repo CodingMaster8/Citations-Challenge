@@ -1,0 +1,279 @@
+{
+  "entity_id": "brian_hurley",
+  "entity_name": "Brian Hurley",
+  "evaluation_date": "2025-11-04T01:06:19.838356",
+  "total_facts": 23,
+  "verified_facts": 14,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Brian Hurley,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on September 3,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1999,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a chartered loss adjuster at Flores Group,",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brianhurley-floresgroup/",
+        "https://adaptinginsure.com/podcast/episode-41-innovation-with-brian-hurley"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "based in Lauraport,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brianhurley-floresgroup/",
+        "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star",
+        "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "MK.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "He holds a Bachelor of Science in Hydrographic Engineering from Leach,",
+      "validated_sources": [
+        1,
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brianhurley-floresgroup/",
+        "https://blog.floresgroup.com/2023/adjusting-to-change-spotlight-brian-hurley",
+        "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Wright and Chan University.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brianhurley-floresgroup/",
+        "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "At Flores Group,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brianhurley-floresgroup/",
+        "https://blog.floresgroup.com/2023/adjusting-to-change-spotlight-brian-hurley",
+        "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star",
+        "https://adaptinginsure.com/podcast/episode-41-innovation-with-brian-hurley",
+        "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Hurley specialises in loss adjustment for complex industrial claims and is noted for integrating adaptive methodologies and digital benchmarking tools,",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://blog.floresgroup.com/2023/adjusting-to-change-spotlight-brian-hurley",
+        "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "such as Morph,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "into his workflow.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.floresgroup.com/2023/adjusting-to-change-spotlight-brian-hurley"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "He authored an internal guide on adaptive claims processes that has improved team efficiency and was recently recognised as a \"Rising Star\" within the firm.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.floresgroup.com/2023/adjusting-to-change-spotlight-brian-hurley",
+        "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Hurley is an active member of the Lauraport Running Society,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brianhurley-floresgroup/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "regularly participating in charity marathons.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brianhurley-floresgroup/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "He also volunteers at a local STEM outreach program for secondary school students.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Additionally,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "he has a keen interest in collecting modern art and travel,",
+      "validated_sources": [
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://adaptinginsure.com/podcast/episode-41-innovation-with-brian-hurley",
+        "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "and has highlighted the parallels between exploring new places and addressing challenging insurance cases.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Hurley resides at 75178 Brown Fort Suite 514,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "Port Joseph,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "LA 89220,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "and can be reached at +1-267-974-0053x011 or gilbert67@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/brianhurley-floresgroup/",
+      "citation_number": 1,
+      "text": "Brian Hurley is a chartered loss adjuster at Flores Group, based in Lauraport, MK. Bringing a strong background in hydrographic sciences from his time at Leach, Wright and Chan University, Brian is recognised for his analytical skills and attention to detail. He is particularly interested in adaptive methodologies and enjoys exploring new benchmarking techniques. Outside of work, Brian is an active member of the Lauraport Running Society and regularly participates in charity marathons."
+    },
+    "2": {
+      "url": "https://blog.floresgroup.com/2023/adjusting-to-change-spotlight-brian-hurley",
+      "citation_number": 2,
+      "text": "At Flores Group, we pride ourselves on our team’s commitment to continuous improvement, exemplified by professionals like Brian Hurley. With a degree in Hydrographic Engineering, Brian has specialised in loss adjustment for complex industrial claims, continually integrating adaptive tools into his workflow. He's also a keen follower of Morph’s technology updates, often suggesting innovative solutions for client needs. Brian recently authored an internal guide on adaptive claims processes, which has already improved team efficiency."
+    },
+    "3": {
+      "url": "https://www.localnewslauraport.co.uk/business/flores-groups-brian-hurley-named-rising-star",
+      "citation_number": 3,
+      "text": "Brian Hurley, 26, was recently named a 'Rising Star' at Flores Group for his exemplary work as a loss adjuster in Lauraport. Having graduated from Leach, Wright and Chan University with a BS in Hydrographic, Hurley is renowned for his ability to apply analytical benchmarks when resolving client claims. Colleagues cite his methodical approach and dedication to professional development. In his spare time, Brian volunteers at a local STEM outreach program for secondary school students."
+    },
+    "4": {
+      "url": "https://adaptinginsure.com/podcast/episode-41-innovation-with-brian-hurley",
+      "citation_number": 4,
+      "text": "In this episode, we talk to Brian Hurley from Flores Group about how adaptive strategies are transforming the insurance sector. Brian discusses his journey from studying hydrographics to becoming a chartered loss adjuster at one of the industry's most forward-thinking firms. He shares insights on the value of benchmarking processes and how his side hobby of collecting modern art influences his problem-solving at work. Listeners will hear about the importance of responding to change for both clients and adjusters alike."
+    },
+    "5": {
+      "url": "https://insureinsight.com/interviews/flores-groups-brian-hurley-on-digital-benchmarking",
+      "citation_number": 5,
+      "text": "Flores Group’s Brian Hurley explains how digital benchmarking is rapidly changing claims assessment in the UK. Based out of Lauraport, Brian combines his hydrographic science background with a knack for technology, making him a go-to resource for digital adaptation within the team. He mentions that staying current with tools like Morph ensures efficient, accurate resolutions for clients. Brian also highlights his passion for travel, drawing parallels between exploring new places and tackling challenging insurance cases."
+    }
+  }
+}

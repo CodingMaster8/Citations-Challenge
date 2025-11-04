@@ -1,0 +1,252 @@
+{
+  "entity_id": "prof._ann_jessel_b.eng.",
+  "entity_name": "Prof. Ann Jessel B.Eng.",
+  "evaluation_date": "2025-11-04T01:06:27.329178",
+  "total_facts": 18,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Prof. Ann Jessel B.Eng.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": ",",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "born on December 21,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "1999,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "is a Medizininformatik specialist and caregiver based in Kelheim,",
+      "validated_sources": [
+        1,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/annjessel",
+        "https://www.kelheimer-zeitung.de/news/scheibe-gmbh-innovationen",
+        "https://healthtechvoices.de/interviews/prof-ann-jessel-scheibe-gmbh"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Germany.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "She resides at Cemil-Fröhlich-Allee 57/98,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "93030 Strausberg,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "and can be contacted at +49(0)4413723885 or weimermagdalena@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "After earning her degree in Medizininformatik from Martin University,",
+      "validated_sources": [
+        2,
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+        "https://healthtechvoices.de/interviews/prof-ann-jessel-scheibe-gmbh",
+        "https://blog.caregenius.de/posts/young-pfleger-profile-ann-jessel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Ann joined Scheibe GmbH,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/annjessel",
+        "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+        "https://www.kelheimer-zeitung.de/news/scheibe-gmbh-innovationen",
+        "https://martinuni-alumni.org/magazine/class-notes-2024",
+        "https://blog.caregenius.de/posts/young-pfleger-profile-ann-jessel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "where she has worked for three years.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://martinuni-alumni.org/magazine/class-notes-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "At Scheibe GmbH,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/annjessel",
+        "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+        "https://www.kelheimer-zeitung.de/news/scheibe-gmbh-innovationen",
+        "https://martinuni-alumni.org/magazine/class-notes-2024",
+        "https://blog.caregenius.de/posts/young-pfleger-profile-ann-jessel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "she develops and implements digital solutions for patient care,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/annjessel",
+        "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+        "https://healthtechvoices.de/interviews/prof-ann-jessel-scheibe-gmbh",
+        "https://blog.caregenius.de/posts/young-pfleger-profile-ann-jessel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "including the integration of wearables with patient tracking systems and the creation of a dynamic daily scheduling tool.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+        "https://www.kelheimer-zeitung.de/news/scheibe-gmbh-innovationen"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Ann has also contributed to the enhancement of electronic health record systems and led the initiative for a monthly 'tech and tea' discussion group within the company.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.kelheimer-zeitung.de/news/scheibe-gmbh-innovationen",
+        "https://healthtechvoices.de/interviews/prof-ann-jessel-scheibe-gmbh"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "She has presented at MedTechConnect on sensor analytics in clinical practice and facilitates seminars focusing on technology in patient care.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/annjessel",
+        "https://martinuni-alumni.org/magazine/class-notes-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Ann is fluent in French and volunteers at a local community garden in addition to organizing regional coding meetups for young professionals.",
+      "validated_sources": [
+        2,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+        "https://openhealthpodcast.de/episodes/data-driven-care-ann-jessel",
+        "https://martinuni-alumni.org/magazine/class-notes-2024"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/annjessel",
+      "citation_number": 1,
+      "text": "As a Pfleger at Scheibe GmbH, Prof. Ann Jessel B.Eng. leverages her background in Medizininformatik to drive innovative patient care solutions. Based in Kelheim, she is particularly passionate about digital healthcare systems and workflow optimization within clinical environments. Ann is a proactive team player, frequently collaborating with developers to bridge the gap between clinical needs and technology. Outside work, she enjoys facilitating seminars on technology’s role in patient well-being."
+    },
+    "2": {
+      "url": "https://scheibe-gmbh.de/blog/meet-prof-ann-jessel",
+      "citation_number": 2,
+      "text": "Today, we're spotlighting Prof. Ann Jessel B.Eng., one of the energetic talents shaping healthcare at Scheibe GmbH. Armed with a B.S. in Medizininformatiker from Martin University, Ann has brought fresh perspectives to our Kelheim team, focusing on harnessing advanced technologies to support our care staff. Her recent initiative to integrate wearables with our patient tracking systems has received glowing feedback. Ann also volunteers at a local community garden, citing it as a source of her creativity."
+    },
+    "3": {
+      "url": "https://www.kelheimer-zeitung.de/news/scheibe-gmbh-innovationen",
+      "citation_number": 3,
+      "text": "Scheibe GmbH's staff continues to innovate, thanks in part to contributors like Ann Jessel. As a specialist in medical informatics, Ann has enhanced several processes in Kelheim, including the development of a dynamic daily scheduling tool for the nursing team. Her colleagues frequently cite her analytical mindset and commitment to professional development. Recently, Ann initiated a monthly 'tech and tea' discussion group within the company."
+    },
+    "4": {
+      "url": "https://healthtechvoices.de/interviews/prof-ann-jessel-scheibe-gmbh",
+      "citation_number": 4,
+      "text": "\"I believe the future of care lies in our ability to generate and harness technology that genuinely supports staff and patients,\" explains Prof. Ann Jessel B.Eng., currently a caregiver at Scheibe GmbH. With roots in Medizininformatik from Martin University, Ann is dedicated to research-based improvements in clinical routines. Her insights, especially after working hands-on with electronic health record systems, suggest a hybrid model for digital transformation. She also mentions her goal to co-author a whitepaper on next-gen bedside data tools."
+    },
+    "5": {
+      "url": "https://openhealthpodcast.de/episodes/data-driven-care-ann-jessel",
+      "citation_number": 5,
+      "text": "Ann Jessel from Scheibe GmbH joined us to discuss how enhanced data management transforms everyday care. Drawing on her technology expertise and role in a busy Kelheim facility, Ann shared practical strategies for making new tools stick. \"When teams see immediate benefits, like more time for patient interaction, they’re onboard,\" she said. Off the clock, Ann is known for organizing coding meetups for other young professionals in the region."
+    },
+    "6": {
+      "url": "https://martinuni-alumni.org/magazine/class-notes-2024",
+      "citation_number": 6,
+      "text": "Congratulations to Prof. Ann Jessel B.Eng., who recently marked her third year at Scheibe GmbH in Kelheim. Ann, an alumna of our Medizininformatiker program, has combined her technical training with a hands-on approach in the care sector. She recently presented at MedTechConnect on integrating sensor analytics into everyday clinical practice. Ann also speaks fluent French, a skill she’s used to connect with international colleagues."
+    },
+    "7": {
+      "url": "https://blog.caregenius.de/posts/young-pfleger-profile-ann-jessel",
+      "citation_number": 7,
+      "text": "At just 25, Prof. Ann Jessel B.Eng. represents the new generation of German Pfleger blending informatics and empathy. Since joining Scheibe GmbH after her degree from Martin University, Ann has revitalized several standard protocols by introducing enhanced documentation tools. Her mentor describes Ann as both reliable and relentlessly curious. Outside of healthcare, she’s avidly learning about renewable energy applications for clinics."
+    }
+  }
+}

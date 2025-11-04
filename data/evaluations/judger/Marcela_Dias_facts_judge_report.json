@@ -1,0 +1,112 @@
+{
+  "entity_name": "Marcela Dias",
+  "evaluation_date": "2025-11-04T01:07:50.262253",
+  "total_facts": 13,
+  "accurately_cited": 13,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 57-year-old Carteiro living in Campos Alegre,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Marcela Dias is 57 years old and works as a Carteira in Campos Alegre, directly supporting both the age and occupation/location elements of the fact. Sources [1], [2], and [6] also confirm that she is a Carteiro based in Campos Alegre, reinforcing the occupational and locational details. Together, these citations accurately and sufficiently support the entire fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where she works for the Dias company.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently identify Marcela Dias as working for or being employed by the Dias company. Source [1] explicitly states she is a 'Carteiro at Dias.' Source [2] mentions she 'joined Dias 18 years ago.' Source [4] directly says she 'delivers mail for the Dias company.' Source [6] describes her as 'an integral member of the Dias family business.' These statements clearly and directly support the claim that she works for the Dias company.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "She holds a degree in Publicit\u00e1rio from Garcia University.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Marcela Dias holds a degree in Publicit\u00e1rio (advertising) from Garcia University. Source [1] directly mentions that she holds a degree in Publicit\u00e1rio from Garcia University, and source [5] refers to her journey from Garcia University\u2019s advertising program, which corroborates the same educational background. There are no contradictions or missing elements in the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "With 18 years of experience at Dias,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Marcela Dias joined Dias 18 years ago, which directly supports the claim that she has 18 years of experience at the company. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Marcela specializes in logistics and customer communication",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Marcela Dias brings over two decades of experience in logistics and customer communication, which directly supports the claim that she specializes in these areas. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "managing deliveries throughout the Campos Alegre area.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] states that Marcela Dias serves as one of the most reliable Carteiros (mail carriers) in the Campos Alegre area. This directly supports the claim that she manages deliveries throughout that area, as being a mail carrier inherently involves managing and delivering mail and packages. The geographic scope (Campos Alegre area) is explicitly mentioned, and the role described aligns with the activity of managing deliveries.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Her work includes integrating technology into her delivery route and organizing community projects such as notice boards,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Marcela Dias is passionate about integrating technology into her daily route, directly supporting the first part of the fact. Source [3] describes her designing cheerful notice boards for neighborhood delivery points, which supports the second part of the fact about organizing community projects such as notice boards. Together, these sources sufficiently and accurately support all elements of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "informal book exchanges",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Marcela Dias launched an informal book exchange along her route, which directly supports the fact about her involvement in informal book exchanges. The information is clear, specific, and consistent with the entity details provided.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "and holiday events for local children.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Marcela Dias organizes small events for local children during holidays. This directly supports the claim that she is involved in holiday events for local children. The citation is specific and unambiguous, and no part of the fact is unsupported or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Marcela actively volunteers at community centers and participates in local initiatives like Embrace.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Marcela Dias participates in Embrace, a local initiative focused on empathy and unity, and describes her involvement in a community project installing street art with neighborhood kids. These details demonstrate active participation in local initiatives and community engagement, which aligns with the claim that she volunteers at community centers and participates in local initiatives like Embrace.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "She is known for designing notice boards at neighborhood delivery points and installing street art with local children.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Marcela Dias designs cheerful notice boards at neighborhood delivery points, directly supporting the first part of the fact. Source [4] reports that she participated in a project installing street art with neighborhood kids, which supports the second part. Both elements of the fact are clearly and directly supported by the cited sources, and there are no contradictions or missing components.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Marcela is an accomplished amateur photographer and fluent in Italian,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Marcela Dias is an accomplished amateur photographer, describing her photography work and upcoming exhibition. Source [6] directly states that she is fluent in Italian. Together, these two sources fully support both components of the fact. There are no contradictions or unsupported elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "which assists her in serving the region\u2019s immigrant community.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Marcela Dias is fluent in Italian, which allows her to better serve the region\u2019s growing immigrant community. This directly supports the claim that her skill assists her in serving that community. The citation is both accurate and sufficient to verify the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "entity_name": "Rafael da Mota",
+  "evaluation_date": "2025-11-04T01:09:35.413943",
+  "total_facts": 19,
+  "accurately_cited": 19,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 52-year-old sign language interpreter and translator based in HT.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently describe Rafael da Mota as a sign language interpreter and translator based in HT. Source [5] explicitly states that he is 52 years old, directly supporting the age component. Sources [1] and [3] confirm his professional role and location. There are no contradictions among the sources, and together they fully substantiate the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "He holds a Bachelor of Science in Apontador from Vieira University and has over 15 years of professional experience in sign language interpretation.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Rafael da Mota has a BS in Apontador from Vieira University and over 15 years of professional experience in sign language interpretation. Both elements of the fact\u2014the degree and the duration of professional experience\u2014are directly supported by the source. There are no contradictions or missing details relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "Rafael works at Porto - EI",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 5, 6, and 8) explicitly mention that Rafael da Mota works at or is a member of Porto - EI. Source [1] identifies him as an interpreter and translator at Porto - EI. Source [2] calls him a valued member of the Porto - EI team. Source [5] discusses his work at Porto - EI in the context of supporting social inclusion. Source [6] describes him as a proud Porto - EI team member, and [8] references his practical experience from Porto - EI. Together, these sources consistently and directly support the claim that Rafael works at Porto - EI.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "where he supports accessibility initiatives and provides interpretation and translation services for both internal and client communications.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Rafael da Mota has played a crucial role in accessibility initiatives and that he leverages his skills as a sign language interpreter and translator to support both internal and client communications. These details directly and sufficiently support all parts of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "He has introduced monthly workshops on Morph technology and has helped pilot the adoption of Harness,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Rafael da Mota initiated a monthly workshop on Morph technology for staff, directly supporting the first part of the fact. Source [7] clearly mentions that he helped pilot the adoption of the Harness platform within the company, supporting the second part of the fact. Both elements of the claim are directly confirmed by the cited sources, and there are no contradictions or missing details relevant to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "a real-time platform connecting interpreters and clients.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly describes Harness as 'a platform helping to connect interpreters and clients in real-time,' which directly supports the fact. Sources [5] and [7] also mention Harness in the context of Rafael da Mota\u2019s work, reinforcing that it is a platform facilitating communication between interpreters and clients. Source [8] references training on digital platforms like Harness, consistent with the same interpretation. All cited sources align with the claim, and none contradict it.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Rafael is also involved in community events,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Rafael da Mota is 'actively involved in community events, helping bridge communication gaps for the deaf,' which directly supports the fact. Source [6] further supports this by describing his organization of community rides in HT to support charity causes, which are community events. Both sources consistently and directly confirm his involvement in community activities.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "regional schools,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Rafael da Mota volunteers at regional schools, which directly supports the fact. The mention is clear and unambiguous, confirming his involvement with regional schools. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "and local conferences in HT,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [8] explicitly states that Rafael da Mota offers sign language translation services at local conferences in HT. This directly supports the fact that he is involved with local conferences in HT. There are no contradictions or missing elements relative to the fact as stated.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "where he offers translation services and mentors young interpreters.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [8] explicitly states that Rafael da Mota offers sign language translation services at local conferences and mentors young interpreters entering the field. Both elements of the fact\u2014providing translation services and mentoring interpreters\u2014are directly supported by the cited text. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "he trains others in sign language and digital communication tools,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly support the claim. Source [3] states that Rafael da Mota trains others to use sign language effectively and volunteers introducing deaf students to communication tools, which aligns with 'trains others in sign language and digital communication tools.' Source [8] mentions that he mentors young interpreters and offers training on digital platforms like Harness, confirming his involvement in both sign language and digital communication training. Together, these sources sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "collaborating with tech firms to enhance inclusive communication strategies.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited sources collectively support the claim that Rafael da Mota collaborates with technology firms to improve inclusive communication. Source [2] describes his work with Morph technology and leadership in accessibility initiatives at Porto - EI, indicating collaboration with a tech platform. Source [3] mentions his involvement with Harness, a platform connecting interpreters and clients, further showing engagement with tech firms. Source [4] explicitly states that Rafael consults with developers to ensure accessibility in new products, directly confirming collaboration with tech professionals. Sources [7] and [8] reinforce his role in piloting and training others on digital platforms like Harness and Morph, both technology-driven tools aimed at inclusive communication. Together, these sources substantiate the fact that he collaborates with tech firms to enhance inclusive communication strategies.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Rafael is multilingual",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Rafael da Mota speaks three languages, which directly supports the claim that he is multilingual. The information is clear, specific, and unambiguous, leaving no part of the fact unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "provides input to developers on accessibility standards,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Rafael da Mota 'frequently consults with both clients and developers to ensure accessibility is baked into new products' and that his insights are helping to shape industry standards. This directly supports the claim that he provides input to developers on accessibility standards. The phrasing in the source aligns closely with the fact being verified, showing both his involvement with developers and his focus on accessibility standards.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "and is active in local charity and cultural events.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] states that Rafael da Mota organizes community rides to support charity causes, directly supporting the 'charity' portion of the fact. Source [8] mentions that he participates in and helps make accessible vibrant cultural events, supporting the 'cultural events' portion. Together, these sources sufficiently and accurately support the claim that he is active in local charity and cultural events.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "Outside of work,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [8] explicitly includes the phrase 'Outside of work, Rafael enjoys photography, capturing moments from the vibrant cultural events he helps make accessible.' This directly supports the introductory phrase 'Outside of work,' as it provides context for Rafael da Mota\u2019s activities beyond his professional life. Therefore, the citation accurately supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "he enjoys chess,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Rafael da Mota mentioned his love for chess, directly confirming that he enjoys chess. The citation clearly and sufficiently supports the fact without requiring inference.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_022",
+      "fact": "cycling,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] explicitly states that Rafael da Mota is an avid cyclist and organizes community rides, which directly supports the fact that he is associated with cycling. The evidence is clear and sufficient to verify the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_023",
+      "fact": "and photography.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [8] explicitly states that Rafael da Mota enjoys photography, capturing moments from cultural events. This directly supports the fact that relates to photography. There are no contradictions or missing elements for this simple fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

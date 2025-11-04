@@ -1,0 +1,212 @@
+{
+  "entity_id": "jessica_wohlgemut",
+  "entity_name": "Jessica Wohlgemut",
+  "evaluation_date": "2025-11-04T01:06:31.503283",
+  "total_facts": 17,
+  "verified_facts": 9,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Jessica Wohlgemut,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/",
+        "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut",
+        "https://www.nordkurier.de/lokales/neustrelitz/jessica-wohlgemut-macht-pflege-innovativ-3049487745.html",
+        "https://pflegepodcast.de/episode-33-jessica-wohlgemut-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on June 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1991,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 34-year-old Pfleger employed at Weihmann in Neustrelitz,",
+      "validated_sources": [
+        1,
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/",
+        "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut",
+        "https://www.nordkurier.de/lokales/neustrelitz/jessica-wohlgemut-macht-pflege-innovativ-3049487745.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "BB.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She resides at Aurelia-Schuchhardt-Weg 52,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "06656 Göppingen and can be contacted by phone at +49(0)7661095522 or by email at schmidtsueleyman@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Wohlgemut holds a Bachelor of Science in Pilot Studies from Gehringer Trubin e.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/",
+        "https://pflegepodcast.de/episode-33-jessica-wohlgemut-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "V.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "University.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/",
+        "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut",
+        "https://www.nordkurier.de/lokales/neustrelitz/jessica-wohlgemut-macht-pflege-innovativ-3049487745.html",
+        "https://pflegepodcast.de/episode-33-jessica-wohlgemut-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "At Weihmann,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/",
+        "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut",
+        "https://www.nordkurier.de/lokales/neustrelitz/jessica-wohlgemut-macht-pflege-innovativ-3049487745.html",
+        "https://pflegepodcast.de/episode-33-jessica-wohlgemut-interview"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "she is known for implementing technology integration within her unit and facilitating workshops aimed at optimizing care routines.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She has initiated projects such as a patient feedback system to support continual improvement in healthcare delivery.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.nordkurier.de/lokales/neustrelitz/jessica-wohlgemut-macht-pflege-innovativ-3049487745.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Additionally,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Wohlgemut is a certified facilitator and has worked on improving communication between patients and caregivers.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "In her free time,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "she is involved with a local coding club and enjoys hiking in the Mecklenburger Seenplatte.",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut",
+        "https://pflegepodcast.de/episode-33-jessica-wohlgemut-interview"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/jessica-wohlgemut-139874a5/",
+      "citation_number": 1,
+      "text": "Jessica Wohlgemut brings a unique blend of skills to her role as a Pfleger at Weihmann in Neustrelitz. With a Bachelor of Science in Pilot Studies from Gehringer Trubin e.V. University, Jessica's background in structured processes and a keen interest in generating innovative solutions enhances our care environment. Her colleagues note her talent for facilitating workshops aimed at de-engineering everyday routines for greater efficiency. Jessica is passionate about interdepartmental collaboration and is known for spearheading technology integration within her unit."
+    },
+    "2": {
+      "url": "https://weihmann-gesundheit.de/blog/innovative-pflegekonzepte-mit-jessica-wohlgemut",
+      "citation_number": 2,
+      "text": "In a recent series of staff spotlights, we spoke with Jessica Wohlgemut, one of our dedicated Pfleger at Weihmann. Since joining the team in Neustrelitz, Jessica has championed several initiatives to improve communication between patients and caregivers, drawing on her problem-solving skills honed during her studies at Gehringer Trubin e.V. University. She’s also a certified facilitator with a knack for breaking down complex issues into manageable steps. Outside work, Jessica enjoys hiking in the Mecklenburger Seenplatte and exploring local history."
+    },
+    "3": {
+      "url": "https://www.nordkurier.de/lokales/neustrelitz/jessica-wohlgemut-macht-pflege-innovativ-3049487745.html",
+      "citation_number": 3,
+      "text": "Jessica Wohlgemut, 34, knows how to combine technical know-how with genuine care for her patients in Neustrelitz’s Weihmann center. Educated in the rigorous program at Gehringer Trubin e.V. University, she now brings an analytical mindset to the challenges of modern healthcare. Wohlgemut has recently facilitated a new patient feedback system that helps the team quickly identify areas for improvement. Her enthusiasm for generating practical solutions has even inspired younger staff to pursue further training."
+    },
+    "4": {
+      "url": "https://pflegepodcast.de/episode-33-jessica-wohlgemut-interview",
+      "citation_number": 4,
+      "text": "\"When I started at Weihmann in Neustrelitz, my focus was always on facilitating change, not just following procedure,\" shares Jessica Wohlgemut in this week's episode. Her background isn’t what you might expect—she holds a BS in Pilot from Gehringer Trubin e.V. University, where she developed strong skills in structured thinking and rapid problem-solving. Jessica talks about how her fascination with de-engineered systems influences her approach to patient care. In her spare time, she volunteers at a local coding club, teaching kids the basics of automation."
+    }
+  }
+}

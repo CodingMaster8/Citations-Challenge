@@ -1,0 +1,233 @@
+{
+  "entity_id": "marita_cuesta",
+  "entity_name": "Marita Cuesta",
+  "evaluation_date": "2025-11-04T01:06:37.026962",
+  "total_facts": 20,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Marita Cuesta,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2",
+        "https://www.finanzaslevante.es/blog/marita-cuesta-ventanas-reflejan-compromiso",
+        "https://sevillahoy.es/economia/lavadores-ventanas-historias-marita-cuesta",
+        "https://redifinetalks.com/episodes/marita-cuesta-cooperativa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on August 4,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1980,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "resides in Sevilla,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Spain,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "and is currently 45 years old.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "She works as a window cleaner (Lavador de Ventanas) at Finanzas del Levante S.Coop.",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2",
+        "https://www.finanzaslevante.es/blog/marita-cuesta-ventanas-reflejan-compromiso",
+        "https://redifinetalks.com/episodes/marita-cuesta-cooperativa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "in Sevilla,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "holding this position for nearly seven years.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Marita earned a BS in Operador from Comercializadora Matas & Asociados S.C.P University.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2",
+        "https://www.finanzaslevante.es/blog/marita-cuesta-ventanas-reflejan-compromiso"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Her professional responsibilities at Finanzas del Levante S.Coop.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2",
+        "https://www.finanzaslevante.es/blog/marita-cuesta-ventanas-reflejan-compromiso",
+        "https://sevillahoy.es/economia/lavadores-ventanas-historias-marita-cuesta",
+        "https://redifinetalks.com/episodes/marita-cuesta-cooperativa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "include leading a cleaning team,",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.finanzaslevante.es/blog/marita-cuesta-ventanas-reflejan-compromiso",
+        "https://sevillahoy.es/economia/lavadores-ventanas-historias-marita-cuesta"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "implementing safety procedures,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://sevillahoy.es/economia/lavadores-ventanas-historias-marita-cuesta"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "and managing projects involving high-rise buildings.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://sevillahoy.es/economia/lavadores-ventanas-historias-marita-cuesta"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "She has contributed to the improvement of shift systems within her cooperative and participated in initiatives related to environmental sustainability.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2",
+        "https://redifinetalks.com/episodes/marita-cuesta-cooperativa"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Marita is also involved in local volunteer clean-up efforts in her community.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Her current address is Via de Serafina Barco 10 Puerta 2,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Badajoz,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "43520,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "and her contact information includes the phone number +34982 873 654 and email demetriovalencia@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/marita-cuesta-8aa72b1b2",
+      "citation_number": 1,
+      "text": "Marita Cuesta is a dedicated Lavador de Ventanas at Finanzas del Levante S.Coop. based in Sevilla, where she has worked for nearly seven years. With a BS in Operador from Comercializadora Matas & Asociados S.C.P University, Marita combines technical skill with a passion for service excellence. Her colleagues often praise her for her commitment to redefining standards of cleanliness and safety, and she’s proudly contributed to several initiatives aimed at environmental sustainability. Outside of work, Marita enjoys participating in local volunteer clean-up efforts."
+    },
+    "2": {
+      "url": "https://www.finanzaslevante.es/blog/marita-cuesta-ventanas-reflejan-compromiso",
+      "citation_number": 2,
+      "text": "Desde que Marita Cuesta se incorporó al equipo de Finanzas del Levante S.Coop., la atención al detalle en la limpieza de ventanas ha alcanzado un nuevo nivel. Marita, quien obtuvo su licenciatura en operador comercial por la Universidad Comercializadora Matas & Asociados S.C.P, encarna los valores de compromiso y dedicación que representa nuestra cooperativa. Ella lidera el pequeño grupo de trabajo de limpieza, insistiendo en la entrega de resultados impecables y conscientes del entorno. Nos sentimos afortunados de contar con una persona tan universalmente respetada por su ética de trabajo y su interés constante en la innovación."
+    },
+    "3": {
+      "url": "https://sevillahoy.es/economia/lavadores-ventanas-historias-marita-cuesta",
+      "citation_number": 3,
+      "text": "En el bullicioso distrito financiero de Sevilla, Marita Cuesta representa con orgullo a Finanzas del Levante S.Coop. Aunque lleva poco más de una década en el sector, sus compañeros la describen como una profesional que sabe entregar más allá de lo esperado. «Para Marita, no se trata solo de ventanas limpias, sino de redefinir cómo su trabajo contribuye al bienestar general», comenta un supervisor. Su reciente capacitación en procedimientos de seguridad le ha permitido liderar proyectos en edificios de gran altura."
+    },
+    "4": {
+      "url": "https://redifinetalks.com/episodes/marita-cuesta-cooperativa",
+      "citation_number": 4,
+      "text": "HOST: Hoy tenemos con nosotros a Marita Cuesta, lavadora de ventanas en Finanzas del Levante, ubicada aquí en Sevilla. Marita, sé que no solo trabajas en limpieza, también te apasiona entregar una experiencia universal a todos tus clientes. ¿Cómo influyó tu formación en Comercializadora Matas & Asociados S.C.P en tu forma de trabajar? MARITA: \"Pues creo que lo fundamental ha sido la capacidad de adaptarme y siempre buscar la innovación en cada encargo. Uno de mis proyectos favoritos fue colaborar en la reestructuración del sistema de turnos dentro de mi cooperativa.\""
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "entity_name": "Rachel Sharp-Johnson",
+  "evaluation_date": "2025-11-04T01:09:31.846642",
+  "total_facts": 15,
+  "accurately_cited": 13,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Rachel Sharp-Johnson,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention Rachel Sharp-Johnson by name and provide consistent contextual details about her professional role, location, and background. Since the fact to verify only states her name, the citations sufficiently confirm her existence and identity as presented. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_003",
+      "fact": "1973,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources mention the year 1973 or provide any information related to Rachel Sharp-Johnson's birth year, career milestones, or events tied to that date. The sources focus on her current professional role, education, and activities, but contain no temporal details that could verify the fact '1973,'. Therefore, the fact is not supported by the provided citations.",
+      "missing_support": [
+        "Any reference to the year 1973 or related temporal information about Rachel Sharp-Johnson"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "resides in Jennamouth,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Rachel Sharp-Johnson is based in or works in Jennamouth. Source [1] mentions she is 'Based in Jennamouth, SY,' and source [3] refers to her as a neurosurgeon 'at Walker-Franklin in Jennamouth.' These direct statements confirm her residence or professional base in Jennamouth, sufficiently supporting the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "She currently serves as a neurosurgeon at Walker-Franklin in Jennamouth.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly identify Rachel Sharp-Johnson as a neurosurgeon at Walker-Franklin located in Jennamouth. Source [1] describes her as a dedicated neurosurgeon at Walker-Franklin based in Jennamouth, and source [3] directly quotes her as a neurosurgeon at Walker-Franklin in Jennamouth. The use of present-tense language in both sources supports the claim that she currently serves in that role. There are no contradictions or missing elements relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "where she has over two decades of experience in complex brain and spinal surgeries.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Rachel Sharp-Johnson 'leverages over two decades of experience in complex brain and spinal surgeries.' This directly supports the fact being verified, matching both the duration ('over two decades') and the area of expertise ('complex brain and spinal surgeries'). No parts of the fact are unsupported or contradicted by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Dr. Sharp-Johnson holds a BS in Legal from Reed Inc University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Dr. Rachel Sharp-Johnson earned or holds a BS in Legal from Reed Inc University. Source [1] directly mentions she 'earned her BS in Legal from Reed Inc University,' and source [2] refers to her 'legal background from Reed Inc University.' These statements fully support the claim that she holds that degree from that institution. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "and she integrates her legal education into her approach to patient consent and advocacy.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Rachel Sharp-Johnson earned a BS in Legal from Reed Inc University, which informs her holistic approach to patient consent and advocacy. This directly supports the claim that she integrates her legal education into her approach to patient consent and advocacy. Source [2] reinforces that she has a legal background from Reed Inc University, though it does not specifically mention consent or advocacy. Source [3] mentions that her patient-centered philosophy is influenced by her legal studies, which aligns with the idea of integrating legal education into patient-related practices. Together, these sources sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "she has led the 'Enhance,'",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Dr. Rachel Sharp-Johnson spearheaded the 'Enhance, Transform, Exclusive' initiative. The term 'spearhead' directly supports the claim that she led the initiative. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Exclusive' initiative,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly mentions that Dr. Rachel Sharp-Johnson spearheaded the 'Enhance, Transform, Exclusive' initiative. This directly supports the fact referring to the 'Exclusive' initiative. The source clearly attributes the initiative to her, confirming the connection between Rachel Sharp-Johnson and the 'Exclusive' initiative.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "which introduced new post-operative care protocols and pilot telemedicine programs that improved recovery times and increased care accessibility for rural patients.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Dr. Rachel Sharp-Johnson spearheaded an initiative to revolutionize post-operative care protocols and that her piloted approaches reduced patient recovery times by 20%, directly supporting the 'new post-operative care protocols' and 'improved recovery times' portions of the fact. Source [4] quotes her discussing the launch of a pilot telemedicine program aimed at connecting with rural patients, which supports the 'pilot telemedicine programs' and 'increased care accessibility for rural patients' elements. Together, these sources comprehensively and accurately support all components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "She has performed hundreds of surgeries,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that over her career, Dr. Rachel Sharp-Johnson has performed hundreds of delicate surgeries. This directly supports the claim that she has performed hundreds of surgeries. The citation is specific, relevant, and consistent with the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "attracting patients from across SY due to her expertise in advanced surgical techniques.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Rachel Sharp-Johnson has performed hundreds of delicate surgeries, often on patients traveling from across SY for her expertise. This directly supports the claim that she attracts patients from across SY due to her expertise in advanced surgical techniques. The source also mentions her ability to transform patient outcomes with exclusive new procedures, which aligns with the notion of advanced surgical techniques. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "Dr. Sharp-Johnson actively mentors junior surgeons and leads public talks on brain injury awareness.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Rachel Sharp-Johnson is currently mentoring junior surgeons in her department, directly supporting the first part of the fact. Source [3] clearly mentions that she enjoys leading public talks on brain injury awareness, which supports the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or unsupported claims.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_022",
+      "fact": "Additionally,",
+      "is_accurately_cited": false,
+      "reasoning": "The fact statement 'Additionally,' is incomplete and does not present any verifiable claim or information about Rachel Sharp-Johnson. The cited sources provide detailed biographical and professional information about her, but since the fact itself contains no substantive content, there is nothing to verify or support. Therefore, the citations cannot be said to accurately support this fact.",
+      "missing_support": [
+        "The fact does not contain any verifiable content to support."
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_023",
+      "fact": "she participates in charity cycling events supporting neurological research and is noted for her skill as a pianist.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Rachel Sharp-Johnson is an avid cyclist who regularly participates in charity races benefiting neurological research, directly supporting the first part of the fact. Source [4] describes her as an accomplished pianist, confirming the second part. Both elements of the fact are clearly and directly supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

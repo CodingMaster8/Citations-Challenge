@@ -1,0 +1,247 @@
+{
+  "entity_id": "dr_kate_stokes",
+  "entity_name": "Dr Kate Stokes",
+  "evaluation_date": "2025-11-04T01:06:11.472755",
+  "total_facts": 19,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Dr Kate Stokes,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kate-stokes",
+        "https://blog.gibsonstevens.com/meet-our-team/dr-kate-stokes",
+        "https://www.gamechangerspodcast.com/episodes/dr-kate-stokes-catering",
+        "https://delawarebusinessinsider.com/interviews/kate-stokes-gibson-stevens",
+        "https://hospitalityinnovators.org/community/dr-kate-stokes-innovation-award"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on October 20,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1976,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is the catering manager at Gibson-Stevens in Lake Craig,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kate-stokes",
+        "https://blog.gibsonstevens.com/meet-our-team/dr-kate-stokes",
+        "https://delawarefoodiechronicle.com/news/gibson-stevens-upgrade-catering-tech",
+        "https://delawarebusinessinsider.com/interviews/kate-stokes-gibson-stevens"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Delaware.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kate-stokes",
+        "https://delawarefoodiechronicle.com/news/gibson-stevens-upgrade-catering-tech"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Based at 166 Wheeler Manors,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Lake Fionashire,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "TQ6Y 8FA,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "she has over 15 years of experience in the hospitality and food service industry.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kate-stokes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Stokes holds a BS in Games from Webb-Begum University,",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kate-stokes",
+        "https://blog.gibsonstevens.com/meet-our-team/dr-kate-stokes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "which informs her innovative approach to event logistics and menu strategy.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Since joining Gibson-Stevens three years ago,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://delawarefoodiechronicle.com/news/gibson-stevens-upgrade-catering-tech"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "she has led initiatives such as implementing a tech-driven event management platform,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.gibsonstevens.com/meet-our-team/dr-kate-stokes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "introducing an inventory tracking system that reduced waste by nearly 20 percent,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://delawarefoodiechronicle.com/news/gibson-stevens-upgrade-catering-tech"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and piloting a farm-to-table lunch series for corporate clients.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://cateringleadersmonthly.com/feature/dr-kate-stokes-spotlight"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "She launched a digital guest feedback loop now used company-wide and recently earned certification in sustainable food practices.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://hospitalityinnovators.org/community/dr-kate-stokes-innovation-award"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Her achievements include receiving the Hospitality Innovator Award and organizing a regional symposium on sustainable catering trends.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://hospitalityinnovators.org/community/dr-kate-stokes-innovation-award"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Stokes is a member of the Delaware Green Kitchen Network and volunteers at local culinary schools.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.gibsonstevens.com/meet-our-team/dr-kate-stokes",
+        "https://delawarefoodiechronicle.com/news/gibson-stevens-upgrade-catering-tech"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Her contact details are +44(0)1184960658 and shane72@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/kate-stokes",
+      "citation_number": 1,
+      "text": "Dr Kate Stokes is an accomplished catering manager at Gibson-Stevens, based in Lake Craig, Delaware. With over 15 years of experience in the hospitality and food service industry, she is known for her commitment to innovative event solutions and seamless client experiences. Kate earned her BS in Games from Webb-Begum University, a background she credits with her creative approach to menu strategy and team leadership. Her interests in innovation and practical implementation have set her apart, as has her recent certification in sustainable food practices."
+    },
+    "2": {
+      "url": "https://blog.gibsonstevens.com/meet-our-team/dr-kate-stokes",
+      "citation_number": 2,
+      "text": "At Gibson-Stevens, we’re proud to highlight Dr Kate Stokes, who leads our catering division with a passion for re-engineering event experiences. Based in Lake Craig, Dr Stokes continually introduces novel concepts to her team, including a recently launched tech-driven event management platform. With a degree in Games from Webb-Begum University, Kate regularly draws connections between game theory and optimizing catering logistics. When she’s not at work, she enjoys volunteering at local culinary schools."
+    },
+    "3": {
+      "url": "https://delawarefoodiechronicle.com/news/gibson-stevens-upgrade-catering-tech",
+      "citation_number": 3,
+      "text": "In a recent initiative to modernize their catering operations, Gibson-Stevens has been guided by catering manager Dr Kate Stokes. Stokes, who joined the Lake Craig-based company three years ago, spearheaded the adoption of a new inventory tracking system that has reduced waste by nearly 20 percent. Known for her innovative mindset, she credits her background in games studies for giving her a 'fresh outlook' on problem-solving in the food business. Outside of work, Dr Stokes is a member of the Delaware Green Kitchen Network."
+    },
+    "4": {
+      "url": "https://www.gamechangerspodcast.com/episodes/dr-kate-stokes-catering",
+      "citation_number": 4,
+      "text": "\"What I really love is implementing ideas that start as tiny sparks,\" says Dr Kate Stokes, catering manager at Gibson-Stevens, during this week’s episode. Kate discusses how her education at Webb-Begum University, in a somewhat unconventional field for catering, has positively influenced her approach to team motivation and event design. She particularly enjoys re-engineering standard processes for greater efficiency and guest satisfaction. Kate also reveals her plan to introduce quarterly innovation workshops for her staff."
+    },
+    "5": {
+      "url": "https://delawarebusinessinsider.com/interviews/kate-stokes-gibson-stevens",
+      "citation_number": 5,
+      "text": "Dr Kate Stokes of Gibson-Stevens sat down with us at our Lake Craig office to chat about her journey from a degree in games to a career in catering management. Fascinated by the parallels between strategizing in games and orchestrating large events, she’s applied her education to ongoing improvements in the company’s offerings. At 49, Kate reflects on how her interest in innovation continues to drive her career choices. She hopes to expand Gibson-Stevens’ local sourcing partnerships in the coming year."
+    },
+    "6": {
+      "url": "https://cateringleadersmonthly.com/feature/dr-kate-stokes-spotlight",
+      "citation_number": 6,
+      "text": "Katie Stokes, now a fixture at Gibson-Stevens, has become renowned for her ability to implement client feedback and re-engineer traditional catering processes. Operating out of Lake Craig, Katie is always on the lookout for ways to make each event unique, recently piloting a farm-to-table lunch series for corporate clients. Her alma mater, Webb-Begum University, fostered her systematic approach to project management. She is also an amateur potter, which she says helps her stay patient and creative under pressure."
+    },
+    "7": {
+      "url": "https://hospitalityinnovators.org/community/dr-kate-stokes-innovation-award",
+      "citation_number": 7,
+      "text": "Last month, Dr Kate Stokes received the Hospitality Innovator Award for her forward-thinking work as catering manager at Gibson-Stevens. Stokes, who resides in Lake Craig, implemented a digital guest feedback loop that has since been adopted company-wide. Drawing inspiration from her background in games, she continues to prioritize both innovation and practical implementation in day-to-day operations. She’s also organizing a regional symposium on sustainable catering trends this fall."
+    }
+  }
+}

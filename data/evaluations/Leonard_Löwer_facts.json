@@ -1,0 +1,207 @@
+{
+  "entity_id": "leonard_löwer",
+  "entity_name": "Leonard Löwer",
+  "evaluation_date": "2025-11-04T01:06:20.152662",
+  "total_facts": 18,
+  "verified_facts": 8,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Leonard Löwer,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonard-loewer-638479/",
+        "https://www.kreusel-gmbh.de/blog/2024/03/meet-leonard-loewer-elder-care-advocate/",
+        "https://www.qanews.de/2024/05/wolfach-leonard-loewer-sets-standards-in-senior-care/",
+        "https://podcastseniorcare.de/episodes/conversation-with-leonard-loewer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 27,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1985,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "resides in Wolfach,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "QA,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "at Trappstr.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "1,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "00336 Siegen.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He is an Altenpfleger at Kreusel GmbH & Co. KGaA,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonard-loewer-638479/",
+        "https://www.kreusel-gmbh.de/blog/2024/03/meet-leonard-loewer-elder-care-advocate/",
+        "https://www.qanews.de/2024/05/wolfach-leonard-loewer-sets-standards-in-senior-care/",
+        "https://podcastseniorcare.de/episodes/conversation-with-leonard-loewer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "where he has worked for seven years.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.kreusel-gmbh.de/blog/2024/03/meet-leonard-loewer-elder-care-advocate/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Löwer holds a Bachelor of Science in Early Childhood Education from Seip University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonard-loewer-638479/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "He has completed a certification in dementia care and is recognized by the regional health board for his innovative contributions to elder care.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonard-loewer-638479/",
+        "https://www.qanews.de/2024/05/wolfach-leonard-loewer-sets-standards-in-senior-care/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "At his workplace,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "he has implemented programs such as Expand and Morph to enhance engagement for senior residents and organizes monthly cultural events drawing on local traditions.",
+      "validated_sources": [
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.kreusel-gmbh.de/blog/2024/03/meet-leonard-loewer-elder-care-advocate/",
+        "https://www.qanews.de/2024/05/wolfach-leonard-loewer-sets-standards-in-senior-care/",
+        "https://podcastseniorcare.de/episodes/conversation-with-leonard-loewer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Löwer also volunteers with a caregiver support group in Wolfach.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.kreusel-gmbh.de/blog/2024/03/meet-leonard-loewer-elder-care-advocate/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Additionally,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "he incorporates technology to personalize activities and maintains ongoing communication with residents' families to provide holistic care.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://podcastseniorcare.de/episodes/conversation-with-leonard-loewer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "He can be contacted at 06975 12981 or juettnerjacob@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/leonard-loewer-638479/",
+      "citation_number": 1,
+      "text": "Leonard Löwer is an experienced Altenpfleger based in Wolfach, currently working with Kreusel GmbH & Co. KGaA. After completing his Bachelor of Science in Early Childhood Education at Seip University, Leonard has dedicated over a decade to improving quality of life for seniors. He is also committed to continuous professional growth, recently earning a certification in dementia care. Colleagues say Leonard’s passion for expanding best practices in elder care makes him a valued member of the Kreusel team."
+    },
+    "2": {
+      "url": "https://www.kreusel-gmbh.de/blog/2024/03/meet-leonard-loewer-elder-care-advocate/",
+      "citation_number": 2,
+      "text": "At Kreusel GmbH & Co. KGaA, we are proud of our dedicated staff – and Leonard Löwer exemplifies our values every day. Having joined us seven years ago, Leonard brings creativity to his role as an Altenpfleger, always seeking new ways to enrich the lives of residents through programs like Expand and Morph. Outside of work, Leonard volunteers with a local support group for caregivers in Wolfach. His forward-thinking approach sets a benchmark for compassionate care in our organization."
+    },
+    "3": {
+      "url": "https://www.qanews.de/2024/05/wolfach-leonard-loewer-sets-standards-in-senior-care/",
+      "citation_number": 3,
+      "text": "Leonard Löwer, a respected elder care professional in Wolfach, has been recognized by the regional health board for his innovative approach at Kreusel GmbH & Co. KGaA. Trained at Seip University, Löwer implements the 'Expand' model to foster greater engagement among senior residents. The 40-year-old is also known for organizing monthly cultural events at the facility, drawing on his love for local traditions. His methods are now being adopted by other care institutions in the area."
+    },
+    "4": {
+      "url": "https://podcastseniorcare.de/episodes/conversation-with-leonard-loewer",
+      "citation_number": 4,
+      "text": "Today on 'Voices in Care,' host Markus Klein sits down with Leonard Löwer from Kreusel GmbH & Co. KGaA. Leonard discusses how his background in education has informed his approach as an Altenpfleger, especially when introducing creative programs like Morph to his daily routine. He emphasizes the importance of ongoing dialogue with families to ensure holistic care. Leonard also shares how his interest in technology helps personalize activities for each resident."
+    }
+  }
+}

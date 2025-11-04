@@ -1,0 +1,322 @@
+{
+  "entity_id": "rafael_da_mota",
+  "entity_name": "Rafael da Mota",
+  "evaluation_date": "2025-11-04T01:19:06.702191",
+  "total_facts": 23,
+  "verified_facts": 19,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Rafael da Mota,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on May 14,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1973,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 52-year-old sign language interpreter and translator based in HT.",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rafael-mota-portoEI",
+        "https://htnewsnow.com/local/rafael-da-mota-brings-sign-language-to-the-forefront",
+        "https://www.htbusinessreview.com/interview-portoei-sign-language-leads-rafael-mota"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He holds a Bachelor of Science in Apontador from Vieira University and has over 15 years of professional experience in sign language interpretation.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rafael-mota-portoEI"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Rafael works at Porto - EI,",
+      "validated_sources": [
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rafael-mota-portoEI",
+        "https://portoei.com/blog/rafael-da-mota-sign-language-success",
+        "https://www.htbusinessreview.com/interview-portoei-sign-language-leads-rafael-mota",
+        "https://journeysofinclusion.com/profiles/rafael-da-mota-accessibility-champion",
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where he supports accessibility initiatives and provides interpretation and translation services for both internal and client communications.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://portoei.com/blog/rafael-da-mota-sign-language-success"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "He has introduced monthly workshops on Morph technology and has helped pilot the adoption of Harness,",
+      "validated_sources": [
+        2,
+        7
+      ],
+      "source_urls": [
+        "https://portoei.com/blog/rafael-da-mota-sign-language-success",
+        "https://techforgoodmag.com/features/harnessing-innovation-with-rafael-da-mota"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "a real-time platform connecting interpreters and clients.",
+      "validated_sources": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://htnewsnow.com/local/rafael-da-mota-brings-sign-language-to-the-forefront",
+        "https://www.htbusinessreview.com/interview-portoei-sign-language-leads-rafael-mota",
+        "https://techforgoodmag.com/features/harnessing-innovation-with-rafael-da-mota",
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Rafael is also involved in community events,",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rafael-mota-portoEI",
+        "https://journeysofinclusion.com/profiles/rafael-da-mota-accessibility-champion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "regional schools,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://htnewsnow.com/local/rafael-da-mota-brings-sign-language-to-the-forefront"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "and local conferences in HT,",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "where he offers translation services and mentors young interpreters.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "In addition to interpreting,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "he trains others in sign language and digital communication tools,",
+      "validated_sources": [
+        3,
+        8
+      ],
+      "source_urls": [
+        "https://htnewsnow.com/local/rafael-da-mota-brings-sign-language-to-the-forefront",
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "collaborating with tech firms to enhance inclusive communication strategies.",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://portoei.com/blog/rafael-da-mota-sign-language-success",
+        "https://htnewsnow.com/local/rafael-da-mota-brings-sign-language-to-the-forefront",
+        "https://www.voiceofinterpreters.com/episodes/adapting-technology-with-rafael-da-mota",
+        "https://techforgoodmag.com/features/harnessing-innovation-with-rafael-da-mota",
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Rafael is multilingual,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://techforgoodmag.com/features/harnessing-innovation-with-rafael-da-mota"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "provides input to developers on accessibility standards,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.voiceofinterpreters.com/episodes/adapting-technology-with-rafael-da-mota"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "and is active in local charity and cultural events.",
+      "validated_sources": [
+        6,
+        8
+      ],
+      "source_urls": [
+        "https://journeysofinclusion.com/profiles/rafael-da-mota-accessibility-champion",
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Outside of work,",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "he enjoys chess,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.htbusinessreview.com/interview-portoei-sign-language-leads-rafael-mota"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "cycling,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://journeysofinclusion.com/profiles/rafael-da-mota-accessibility-champion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "and photography.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/rafael-mota-portoEI",
+      "citation_number": 1,
+      "text": "Rafael da Mota is an experienced Intérprete e tradutor de língua de sinais at Porto - EI, based in HT. With a BS in Apontador from Vieira University, Rafael combines academic expertise with over 15 years of professional experience in sign language interpretation. He is actively involved in community events, helping bridge communication gaps for the deaf. Rafael is passionate about new technologies, particularly Morph and Harness, using them to enhance inclusive communication strategies."
+    },
+    "2": {
+      "url": "https://portoei.com/blog/rafael-da-mota-sign-language-success",
+      "citation_number": 2,
+      "text": "This week we highlight Rafael da Mota, a valued member of the Porto - EI team. Rafael has played a crucial role in our accessibility initiatives, leveraging his skills as an intérprete e tradutor de língua de sinais to support both internal and client communications. Since joining, Rafael has also initiated a monthly workshop on Morph technology for our staff, demonstrating his commitment to continuous learning and sharing his knowledge. His leadership has set new benchmarks in how we approach inclusion throughout our company."
+    },
+    "3": {
+      "url": "https://htnewsnow.com/local/rafael-da-mota-brings-sign-language-to-the-forefront",
+      "citation_number": 3,
+      "text": "Rafael da Mota, a local sign language interpreter based in HT, has been at the forefront of accessibility advocacy in the community. With a degree from Vieira University, Rafael's unique expertise covers not just interpretation but also training others to use sign language effectively. He's recently been featured for his involvement with Harness, a platform helping to connect interpreters and clients in real-time. In addition to his professional duties, Rafael volunteers at regional schools, introducing deaf students to the latest communication tools."
+    },
+    "4": {
+      "url": "https://www.voiceofinterpreters.com/episodes/adapting-technology-with-rafael-da-mota",
+      "citation_number": 4,
+      "text": "\"I've always believed that technology should serve as a bridge, not a barrier,\" shares Rafael da Mota, an interpreter at Porto - EI. During our conversation, Rafael discussed his journey from studying at Vieira University to finding his passion for Morph and how it transforms sign language translation. His commitment to user-centric solutions is clear, as he frequently consults with both clients and developers to ensure accessibility is baked into new products. Rafael's insights on integrating AI-driven tools into sign language services are helping to shape industry standards."
+    },
+    "5": {
+      "url": "https://www.htbusinessreview.com/interview-portoei-sign-language-leads-rafael-mota",
+      "citation_number": 5,
+      "text": "In our in-depth interview, Rafael da Mota explained how his work at Porto - EI supports not just translation, but also the social inclusion of deaf clients. His academic foundation at Vieira University prepared him well for the demands of real-time interpretation. Rafael, age 52, emphasized the positive impact of projects like Harness in making daily communications smoother for everyone. He also mentioned his love for chess, which, he feels, sharpens his focus needed in high-pressure interpreting situations."
+    },
+    "6": {
+      "url": "https://journeysofinclusion.com/profiles/rafael-da-mota-accessibility-champion",
+      "citation_number": 6,
+      "text": "Rafael da Mota's daily routine is a blend of interpreting, teaching, and researching ways to make sign language services more accessible. A proud Porto - EI team member, Rafael often collaborates with tech firms to explore how Morph can support multilingual events. His background in Apontador enriches his interdisciplinary methods. Off-hours, he's an avid cyclist, often organizing community rides in HT to support charity causes."
+    },
+    "7": {
+      "url": "https://techforgoodmag.com/features/harnessing-innovation-with-rafael-da-mota",
+      "citation_number": 7,
+      "text": "For Rafael da Mota, innovation means more than technology—it's about people. A leading sign language interpreter at Porto - EI, Rafael has helped pilot the adoption of the Harness platform within the company, ensuring smoother communication for deaf team members. His degree from Vieira University led him to blend traditional interpretation with emerging Morph technologies. Rafael also speaks three languages, which he says helps him tailor solutions for diverse audiences."
+    },
+    "8": {
+      "url": "https://www.htcommunityvoices.org/rafael-da-mota-spotlight-inclusive-education",
+      "citation_number": 8,
+      "text": "Rafael da Mota has made significant strides in inclusive education, offering sign language translation services at local conferences in HT. With roots in Apontador studies and practical experience from Porto - EI, Rafael mentors young interpreters entering the field. He’s recently begun offering training on digital platforms like Harness to expand access. Outside of work, Rafael enjoys photography, capturing moments from the vibrant cultural events he helps make accessible."
+    }
+  }
+}

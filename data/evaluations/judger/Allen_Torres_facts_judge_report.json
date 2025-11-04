@@ -1,0 +1,106 @@
+{
+  "entity_name": "Allen Torres",
+  "evaluation_date": "2025-11-04T01:10:17.059502",
+  "total_facts": 12,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 34-year-old aeronautical engineer based in Bulgaria (BG).",
+      "is_accurately_cited": false,
+      "reasoning": "Both sources [2] and [4] confirm that Allen Torres is an aeronautical engineer and that he is based in Bulgaria (BG). However, neither source provides any information about his age (34 years old). Therefore, while the occupation and location are supported, the age component is not verified by the cited sources.",
+      "missing_support": [
+        "Age (34 years old)"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "He has been employed at Jones Ltd for over five years,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Allen Torres has been with Jones Ltd for over five years, which directly supports the claim about his employment duration and employer. There are no contradictions or missing elements in relation to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "progressing within the company\u2019s aeronautical engineering division.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Allen Torres has been with Jones Ltd for over five years, steadily progressing within the aeronautical engineering division. This directly supports the fact that he is progressing within the company\u2019s aeronautical engineering division. The source provides clear and specific confirmation of both the progression and the division context, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Torres holds a Bachelor of Science in Planning from Davis-Mayo University.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Allen Torres holds a Bachelor of Science in Planning from Davis-Mayo University. This directly supports the fact without requiring inference or additional context. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Since relocating to BG in 2019,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Allen Torres relocated to BG in 2019. This directly supports the fact being verified, as it confirms both the relocation and the year. There are no contradictions or missing details relevant to this specific fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "he has played a key role in building partnerships with local suppliers and has contributed to Jones Ltd\u2019s regional expansion efforts.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Allen Torres has been instrumental in building partnerships with local suppliers, directly supporting the first part of the fact. It also mentions that the interview was about Jones Ltd\u2019s regional expansion, implying his involvement in those efforts. Together, these details sufficiently support the claim that he played a key role in supplier partnerships and contributed to regional expansion.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "His expertise includes rapid prototyping,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Allen Torres specializes in rapid prototyping at Jones Ltd. This directly supports the claim that his expertise includes rapid prototyping. There are no contradictory or missing elements in relation to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "aircraft systems planning",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Allen Torres is an aeronautical engineer whose expertise is in aircraft systems planning. This directly supports the fact being verified. There are no contradictions or missing elements, and the citation provides sufficient and specific evidence for the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "and the implementation of modular assembly concepts to improve production output and efficiency.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly quotes Allen Torres discussing the integration of modular assembly concepts and directly links this implementation to improved output rates and maintained quality. This directly supports the claim that he was involved in implementing modular assembly concepts to improve production output and efficiency. The citation is specific and sufficient to verify the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Torres has participated in major upgrades to the company's UAV product line and developed an internal tool for streamlining cross-team communication.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Allen Torres has worked on several major upgrades to the company's UAV product line, directly supporting the first part of the fact. Source [3] clearly mentions that he contributed to the development of an internal tool for streamlining cross-team communication, supporting the second part. Both elements of the fact are directly corroborated by the cited sources, and there are no contradictions or missing details relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "He is also involved in mentoring new hires at Jones Ltd and has led internal knowledge-sharing sessions focused on innovative deployment strategies.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Allen Torres mentors new hires at Jones Ltd, guiding them through technical and project management challenges. Source [1] confirms his active participation in internal knowledge-sharing sessions focused on innovative deployment strategies. Together, these sources directly support both components of the fact \u2014 mentoring new hires and leading knowledge-sharing sessions on innovative deployment strategies. There are no contradictions or unsupported elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Torres volunteers at local schools in Bulgaria and participates in competitive chess tournaments.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Allen Torres volunteers at local schools in BG (which reasonably refers to Bulgaria), supporting the first part of the fact. Source [4] confirms that he enjoys competitive chess and participates in local tournaments, supporting the second part. Both elements of the fact are directly supported by the cited sources, and there are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

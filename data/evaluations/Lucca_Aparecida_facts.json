@@ -1,0 +1,260 @@
+{
+  "entity_id": "lucca_aparecida",
+  "entity_name": "Lucca Aparecida",
+  "evaluation_date": "2025-11-04T01:06:44.283433",
+  "total_facts": 19,
+  "verified_facts": 15,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Lucca Aparecida,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on May 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1964,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 61-year-old professional residing in Poland (PL).",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Lucca serves as a Tintureiro at Melo,",
+      "validated_sources": [
+        1,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lucca-aparecida-profile-56982b/",
+        "https://industryinsights.com/interview-lucca-aparecida-success-through-incentives",
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where over a 30-year career in the textile sector has focused on optimizing dyeing operations and leading process improvements.",
+      "validated_sources": [
+        2,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://melo-empresa.com/blog/team-spotlight-lucca-aparecida",
+        "https://industryinsights.com/interview-lucca-aparecida-success-through-incentives",
+        "https://podcastplayer.pl/episodes/fabric-industry-leaders-lucca-aparecida-ep45"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Graduating from Rocha University with a degree in supervision,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lucca-aparecida-profile-56982b/",
+        "https://melo-empresa.com/blog/team-spotlight-lucca-aparecida",
+        "https://gazetawork.pl/business/liderzy/lucca-aparecida-melo-tintureiro-profile",
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Lucca has implemented eco-friendly initiatives at Melo,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://melo-empresa.com/blog/team-spotlight-lucca-aparecida"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "including a project that reduced water usage by 15%.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://melo-empresa.com/blog/team-spotlight-lucca-aparecida"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Lucca has also launched internal training and peer mentoring programs for new tintureiros,",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://gazetawork.pl/business/liderzy/lucca-aparecida-melo-tintureiro-profile",
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "supporting workforce development within the company.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://gazetawork.pl/business/liderzy/lucca-aparecida-melo-tintureiro-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "In addition to technical roles,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Lucca has organized information sessions on technical vocations for local youth and participated in fundraising for workshop equipment at a vocational school.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Lucca is known for a hands-on approach to quality control and regular involvement in community volunteering.",
+      "validated_sources": [
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://melo-empresa.com/blog/team-spotlight-lucca-aparecida",
+        "https://gazetawork.pl/business/liderzy/lucca-aparecida-melo-tintureiro-profile",
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Outside of professional work,",
+      "validated_sources": [
+        2,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://melo-empresa.com/blog/team-spotlight-lucca-aparecida",
+        "https://industryinsights.com/interview-lucca-aparecida-success-through-incentives",
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Lucca enjoys cycling in the mornings,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://industryinsights.com/interview-lucca-aparecida-success-through-incentives"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "collects rare books,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://communitypl.org/profiles/lucca-aparecida-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and has an interest in automotive history and vintage motorcycles.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://gazetawork.pl/business/liderzy/lucca-aparecida-melo-tintureiro-profile",
+        "https://podcastplayer.pl/episodes/fabric-industry-leaders-lucca-aparecida-ep45"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Lucca's work has contributed to both increased production efficiency and the retention of talent at Melo.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://gazetawork.pl/business/liderzy/lucca-aparecida-melo-tintureiro-profile"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/lucca-aparecida-profile-56982b/",
+      "citation_number": 1,
+      "text": "I’m Lucca Aparecida, currently serving as Tintureiro at Melo in PL. With over two decades of experience in textile processing, I take pride in shaping production efficiency and team morale within the dyeing department. I graduated from Rocha University with a BS in Supervisor, and throughout my career I've developed a passion for continuous improvement and knowledge sharing. I'm always looking to connect with professionals interested in innovation and workplace motivation."
+    },
+    "2": {
+      "url": "https://melo-empresa.com/blog/team-spotlight-lucca-aparecida",
+      "citation_number": 2,
+      "text": "Team member Lucca Aparecida has been instrumental in optimizing our dyeing operations. Bringing a background in supervision from Rocha University, Lucca seamlessly combines technical knowledge with a drive to incentivize team growth. Lucca spearheaded our recent eco-friendly initiative, helping to reduce water usage by 15%. Outside of work, Lucca enjoys volunteering at local community centers."
+    },
+    "3": {
+      "url": "https://gazetawork.pl/business/liderzy/lucca-aparecida-melo-tintureiro-profile",
+      "citation_number": 3,
+      "text": "Lucca Aparecida, a respected leader at Melo, stands out for a hands-on approach to quality control in textile dyeing. Colleagues say Lucca’s focus on efficiency and encouragement has helped retain talent within the division. With a degree from Rocha University and a knack for problem-solving, Lucca helped launch the company's first internal training program for new tintureiros. Sources note an interest in automotive history, something Lucca discusses often during breaks."
+    },
+    "4": {
+      "url": "https://industryinsights.com/interview-lucca-aparecida-success-through-incentives",
+      "citation_number": 4,
+      "text": "In our interview, Lucca Aparecida detailed how a supervisor mindset, honed at Rocha University, intertwines with daily tasks as a Tintureiro at Melo. 'I believe energy is contagious. When workers feel they're making a difference, performance improves,' Aparecida says. Over the years, Lucca has spearheaded efforts to drive process improvements and strengthen safety measures. Outside the plant, Aparecida enjoys early morning cycling before work."
+    },
+    "5": {
+      "url": "https://podcastplayer.pl/episodes/fabric-industry-leaders-lucca-aparecida-ep45",
+      "citation_number": 5,
+      "text": "Host: 'Today we're joined by Lucca Aparecida from Melo. Lucca, how do you keep your team engaged?' Lucca: 'Incentivizing people is key. I focus on listening to my team and recognizing small wins, building a culture that values growth.' With over 30 years in the textile sector, Lucca shares insights into adapting traditional techniques for modern environmental targets. The conversation also touched on Lucca's passion for vintage motorcycles."
+    },
+    "6": {
+      "url": "https://communitypl.org/profiles/lucca-aparecida-feature",
+      "citation_number": 6,
+      "text": "Lucca Aparecida, who is 61 and resides in PL, is recognized locally for both a successful career at Melo and steadfast community involvement. As Tintureiro, Lucca paved the way for peer mentoring programs and regularly hosts information sessions for youth about technical vocations. A graduate of Rocha University, Lucca’s dedication to education continues, recently fundraising for new workshop equipment at a local vocational school. Friends also mention Lucca’s remarkable collection of rare books."
+    }
+  }
+}

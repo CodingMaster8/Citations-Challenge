@@ -1,0 +1,222 @@
+{
+  "entity_id": "caroline_souza",
+  "entity_name": "Caroline Souza",
+  "evaluation_date": "2025-11-04T01:06:19.440313",
+  "total_facts": 16,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Caroline Souza,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 26,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1997,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a workforce coordinator currently serving as Apontador de mão-de-obra at Casa Grande Brito S.A. in Denmark.",
+      "validated_sources": [
+        1,
+        2,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carolinesouza",
+        "https://www.casagrandebrito.com/blog/meet-our-team-caroline-souza",
+        "https://www.dkcareers.dk/insights/caroline-souza-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Based in Odense,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.peopleofdk.dk/interviews/focus-on-caroline-souza"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "she holds a Bachelor of Science in Cameraman from Cassiano University,",
+      "validated_sources": [
+        1,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carolinesouza",
+        "https://www.cassianouniversityalumni.dk/profiles/caroline-souza"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "graduating as part of the class of 2020.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.cassianouniversityalumni.dk/profiles/caroline-souza"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Since joining Casa Grande Brito S.A. two years ago,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.casagrandebrito.com/blog/meet-our-team-caroline-souza"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "she has managed labor resources across multiple industrial project sites and contributed to a pilot program for digital workforce tracking in 2024.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.dkindustrynews.dk/articles/caroline-souza-streamlining-operations-at-casa-grande-brito"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Caroline is responsible for daily workforce assignments and has developed in-house training materials,",
+      "validated_sources": [
+        5,
+        8
+      ],
+      "source_urls": [
+        "https://www.peopleofdk.dk/interviews/focus-on-caroline-souza",
+        "https://www.dkcareers.dk/insights/caroline-souza-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "as well as collaborated on process improvements for workforce scheduling.",
+      "validated_sources": [
+        3,
+        8
+      ],
+      "source_urls": [
+        "https://www.dkindustrynews.dk/articles/caroline-souza-streamlining-operations-at-casa-grande-brito",
+        "https://www.dkcareers.dk/insights/caroline-souza-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "She frequently attends professional workshops,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/carolinesouza"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "volunteers for company community events,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.casagrandebrito.com/blog/meet-our-team-caroline-souza"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "and mentors students interested in technical careers.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.futureresources.dk/podcasts/episode45-transcript"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Caroline remains active in the Cassiano University alumni network and collaborates on short documentary projects with classmates.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://www.cassianouniversityalumni.dk/profiles/caroline-souza"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "She is currently learning Python and participating in Danish language courses to enhance communication with her team.",
+      "validated_sources": [
+        5,
+        8
+      ],
+      "source_urls": [
+        "https://www.peopleofdk.dk/interviews/focus-on-caroline-souza",
+        "https://www.dkcareers.dk/insights/caroline-souza-profile"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/carolinesouza",
+      "citation_number": 1,
+      "text": "Caroline Souza currently serves as Apontador de mão-de-obra at Casa Grande Brito S.A., leveraging her background in media production. A graduate of Cassiano University with a BS in Cameraman, Caroline brings a keen eye for detail to her daily work managing workforce allocation. She has a reputation for streamlining processes and fostering team development. Outside of work, she actively participates in professional workshops aimed at personal and team growth."
+    },
+    "2": {
+      "url": "https://www.casagrandebrito.com/blog/meet-our-team-caroline-souza",
+      "citation_number": 2,
+      "text": "Caroline Souza joined Casa Grande Brito S.A. two years ago and has since become an indispensable member of our workforce management team. With a background in camera operation and a degree from Cassiano University, Caroline approaches her role as Apontador de mão-de-obra with creativity and precision. She continuously seeks new ways to leverage technology for increased efficiency. Caroline is passionate about fostering a collaborative environment and often volunteers for company-organized community events."
+    },
+    "3": {
+      "url": "https://www.dkindustrynews.dk/articles/caroline-souza-streamlining-operations-at-casa-grande-brito",
+      "citation_number": 3,
+      "text": "At Casa Grande Brito S.A., Caroline Souza plays a central role in coordinating labor resources across multiple project sites. With a foundation in video production and formal training from Cassiano University, Caroline applies strong organizational skills to industrial operations. Colleagues note her adaptability and knack for introducing process improvements. In 2024, she contributed to a pilot program for digital workforce tracking, earning praise from management."
+    },
+    "4": {
+      "url": "https://www.futureresources.dk/podcasts/episode45-transcript",
+      "citation_number": 4,
+      "text": "Host: 'Today we’re joined by Caroline Souza from Casa Grande Brito S.A. Caroline, your journey from studying to be a camerawoman to managing labor resources is unique—what inspired the transition?' Caroline: 'Thank you! I realized during university at Cassiano that I loved coordinating people on set as much as working behind the camera. Now, as Apontador de mão-de-obra, I enjoy identifying how teams can grow together. Outside of work, I mentor students interested in technical careers.'"
+    },
+    "5": {
+      "url": "https://www.peopleofdk.dk/interviews/focus-on-caroline-souza",
+      "citation_number": 5,
+      "text": "Caroline Souza, currently based in Odense, manages daily workforce assignments for a large industrial firm. With her background in camerawork from Cassiano University, she says that organization and timing come naturally to her. Colleagues often praise Caroline for her ability to remain calm under pressure. She has recently taken up Danish language courses to better connect with her team."
+    },
+    "7": {
+      "url": "https://www.cassianouniversityalumni.dk/profiles/caroline-souza",
+      "citation_number": 7,
+      "text": "Caroline Souza (class of 2020) is a proud alumna of Cassiano University’s Cameraman program. Now thriving at Casa Grande Brito S.A. as a workforce coordinator, she credits her experience directing student productions with developing her leadership style. Caroline remains active in the alumni community, recently organizing a peer networking event. She also collaborates on short documentary projects with former classmates."
+    },
+    "8": {
+      "url": "https://www.dkcareers.dk/insights/caroline-souza-profile",
+      "citation_number": 8,
+      "text": "At only 27, Caroline Souza is already shaping operational efficiency at one of Denmark’s prominent construction companies. As an Apontador de mão-de-obra, she draws on her formal training in camerawork from Cassiano University and her strong interest in professional growth. Caroline regularly contributes to in-house training materials. She’s currently learning Python to further automate workforce scheduling."
+    }
+  }
+}

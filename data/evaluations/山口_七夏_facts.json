@@ -1,0 +1,55 @@
+{
+  "entity_id": "山口_七夏",
+  "entity_name": "山口 七夏",
+  "evaluation_date": "2025-11-04T01:06:31.619884",
+  "total_facts": 1,
+  "verified_facts": 1,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "山口七夏（やまぐち・ななか、1962年10月15日生、63歳）は、橋本電気株式会社の映画監督であり、現在は墨田区に在住している。彼女は三重県豊島区四区町24丁目27番6号パレス西川637に居住し、企業CMや短編映画、長編映画、プロモーション動画の制作など幅広い映像作品を手掛けてきた。株式会社佐藤保険大学のアニメーター学科を卒業し、アニメーションの知識と技術を活かして、テクノロジーとシナジーを重視したマルチチャネル・クリエイティブ開発を推進している。最近ではVR技術を導入した映像制作や、アジア各国との国際共同制作、地元・墨田区を舞台とした映画制作も行っている。所属企業では新人や若手スタッフへの指導や、区内でのワークショップ・文化イベントの開催にも携わっているほか、サステナブルなフィルム制作の推進、地元アーティストとの協働プロジェクトも多数実施している。近年のプロジェクトでは広告映像の再定義が高く評価され、2023年には業界表彰を受賞した。連絡先は電話080-9242-4212、メールアドレスhayashinaoki@example.net。",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/nanaka-yamaguchi-3945879a",
+        "https://blog.hashimoto-electric.co.jp/2023/12/synergy-in-cinema-yamaguchi",
+        "https://cinemajapan.net/news/2024/yamaguchi-confirms-new-film",
+        "https://www.tokyo-art-interviews.com/nanaka-yamaguchi-artist-profile",
+        "https://visualsmagazine.jp/interview/2024-yamaguchi-nanaka-innovation"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/nanaka-yamaguchi-3945879a",
+      "citation_number": 1,
+      "text": "山口 七夏 is an accomplished film director currently leading creative projects at 橋本電気株式会社, spearheading innovative campaigns that bridge cinema and technology. With a BS in animation earned from 株式会社佐藤保険 University, 山口 brings both technical expertise and artistic vision to every production. Her recent projects have embraced multi-channel storytelling, engaging audiences across digital platforms. Outside of her directing work, she regularly mentors young filmmakers in the 墨田区 area and supports initiatives for sustainable film production."
+    },
+    "2": {
+      "url": "https://blog.hashimoto-electric.co.jp/2023/12/synergy-in-cinema-yamaguchi",
+      "citation_number": 2,
+      "text": "映画監督の山口七夏（橋本電気株式会社）は、今年も業界に新しい風を吹き込んでいます。彼女は常に『シナジー』というキーワードを大切にしており、複数チャネルを融合させたユニークな映像作品を手掛けています。墨田区在住で地元のアーティストとの協働も積極的に行い、近年ではVR技術も取り入れはじめました。スタッフの間では『常に未来を見据えている』と評判です。"
+    },
+    "3": {
+      "url": "https://cinemajapan.net/news/2024/yamaguchi-confirms-new-film",
+      "citation_number": 3,
+      "text": "橋本電気株式会社の映画監督・山口七夏氏が、来年公開予定の新作映画について語った。彼女は株式会社佐藤保険大学で得たアニメーションの知識を活かし、斬新な映像表現を追求している。業界関係者によると、山口監督の作品は『テクノロジーと感性が見事に調和している』と高く評価されている。ちなみに今作では地元・墨田区の街並みも重要な舞台になるそうだ。"
+    },
+    "5": {
+      "url": "https://www.tokyo-art-interviews.com/nanaka-yamaguchi-artist-profile",
+      "citation_number": 5,
+      "text": "映画監督・山口七夏さんは、橋本電気株式会社での作品作りの傍ら、アートイベントのオーガナイザーとしても活動している。彼女は株式会社佐藤保険大学アニメーター学科卒業の後、企業CMや短編映画で数々の賞を受賞してきた。『複数のメディアを組み合わせて新しい世界観を作るのが得意』と自負する山口さん。最近はアジア各国との国際共同制作にも力をいれ始めている。"
+    },
+    "7": {
+      "url": "https://visualsmagazine.jp/interview/2024-yamaguchi-nanaka-innovation",
+      "citation_number": 7,
+      "text": "山口七夏監督は、橋本電気株式会社チーム内でも“イノベーティブな発想”で知られる存在です。株式会社佐藤保険大学でアニメーター専攻を修了後、長編映画からプロモーション動画まで幅広く手掛けてきました。「映像を通じて異なる業界をつなげたい」というビジョンを掲げ、近年は企業コラボ案件も増加中。休日はアートブックを集めるのが楽しみだそうです。"
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "entity_id": "elizabeth_bennett",
+  "entity_name": "Elizabeth Bennett",
+  "evaluation_date": "2025-11-04T01:19:21.396293",
+  "total_facts": 23,
+  "verified_facts": 18,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Elizabeth Bennett,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on October 19,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1996,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is an Environmental Education Officer at Ray,",
+      "validated_sources": [
+        1,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education",
+        "https://podcastwise.es/episodes/connecting-nature-elizabeth-bennett",
+        "https://educatees.org/stories/educator-spotlight-elizabeth-bennett"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Fletcher and Lee,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education",
+        "https://newsdaily.es/new-voices-environment/elizabeth-bennett-feature",
+        "https://blog.rayfletcherlee.com/our-people/elizabeth-bennett-empowering-future",
+        "https://esinterviews.com/inspiring-women/elizabeth-bennett-engagement-strategies",
+        "https://educatees.org/stories/educator-spotlight-elizabeth-bennett"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "based in Spain.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "She holds a BS in Nature from Martinez,",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education",
+        "https://educatees.org/stories/educator-spotlight-elizabeth-bennett"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Norton and Padilla University and has completed a certificate in Sustainable Communications.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "At Ray,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Fletcher and Lee,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education",
+        "https://newsdaily.es/new-voices-environment/elizabeth-bennett-feature",
+        "https://blog.rayfletcherlee.com/our-people/elizabeth-bennett-empowering-future",
+        "https://esinterviews.com/inspiring-women/elizabeth-bennett-engagement-strategies",
+        "https://educatees.org/stories/educator-spotlight-elizabeth-bennett"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Bennett develops outreach programs and hands-on workshops that explain complex environmental topics for diverse audiences,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education",
+        "https://blog.rayfletcherlee.com/our-people/elizabeth-bennett-empowering-future",
+        "https://esinterviews.com/inspiring-women/elizabeth-bennett-engagement-strategies"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "including digital modules for remote rural classrooms.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://blog.rayfletcherlee.com/our-people/elizabeth-bennett-empowering-future"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She is fluent in Spanish and has built partnerships with local schools,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://newsdaily.es/new-voices-environment/elizabeth-bennett-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "targeting outreach in underrepresented neighborhoods.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://newsdaily.es/new-voices-environment/elizabeth-bennett-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Her notable projects include coordinating the 'Green Futures' campaign,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://newsdaily.es/new-voices-environment/elizabeth-bennett-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "which reached over 2,000 students across Catalonia,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://newsdaily.es/new-voices-environment/elizabeth-bennett-feature"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "and collaborating with a local youth theater group on an interactive conservation play.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://educatees.org/stories/educator-spotlight-elizabeth-bennett"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "Bennett has also led teacher training sessions,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://esinterviews.com/inspiring-women/elizabeth-bennett-engagement-strategies"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "piloted biodiversity workshops,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "and facilitated eco-retreats for youth leaders.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://podcastwise.es/episodes/connecting-nature-elizabeth-bennett"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "In addition to her work,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "she is a certified field guide and engages in volunteer-led local biodiversity workshops.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/elizabeth-bennett-nature-education",
+        "https://educatees.org/stories/educator-spotlight-elizabeth-bennett"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "She enjoys hiking in Sierra de Grazalema and attending contemporary art exhibitions.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://blog.rayfletcherlee.com/our-people/elizabeth-bennett-empowering-future",
+        "https://esinterviews.com/inspiring-women/elizabeth-bennett-engagement-strategies"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/elizabeth-bennett-nature-education",
+      "citation_number": 1,
+      "text": "Elizabeth Bennett is an Environmental Education Officer at Ray, Fletcher and Lee based in Spain. She specializes in developing outreach programs that re-contextualize complex environmental concepts for diverse audiences. Elizabeth graduated from Martinez, Norton and Padilla University with a BS in Nature, and also holds a certificate in Sustainable Communications. Her passion for connecting communities with nature is evident through her volunteer work leading local biodiversity workshops."
+    },
+    "2": {
+      "url": "https://newsdaily.es/new-voices-environment/elizabeth-bennett-feature",
+      "citation_number": 2,
+      "text": "As highlighted in News Daily ES, Elizabeth Bennett has brought significant energy and innovation to her role at Ray, Fletcher and Lee by building exclusive partnerships with local schools. She often targets underrepresented neighborhoods to broaden access to environmental learning. Previously, Bennett coordinated the 'Green Futures' campaign, which reached over 2,000 students across Catalonia. Her fluent Spanish allows her to connect authentically with regional communities."
+    },
+    "3": {
+      "url": "https://blog.rayfletcherlee.com/our-people/elizabeth-bennett-empowering-future",
+      "citation_number": 3,
+      "text": "At Ray, Fletcher and Lee, Elizabeth Bennett stands out for her creative approach to re-contextualizing ecology workshops for young learners. Having studied at Martinez, Norton and Padilla University, she draws from her academic background to design hands-on modules. In her time with us, Elizabeth has piloted digital initiatives for remote rural classrooms, making environmental education more inclusive than ever. In her spare time, she enjoys hiking in Sierra de Grazalema."
+    },
+    "4": {
+      "url": "https://podcastwise.es/episodes/connecting-nature-elizabeth-bennett",
+      "citation_number": 4,
+      "text": "\"Working as an educational liaison, I've learned that you need to target your messaging to really reach people,\" shares Elizabeth Bennett in episode 48 of the 'Eco Voices' podcast. Currently serving as an Environmental Education Officer at Ray, Fletcher and Lee, she also discusses her time studying natural sciences in Madrid. Bennett reflects on a recent project where she facilitated exclusive eco-retreats for youth leaders, aiming to spark grassroots conservation efforts. Listeners appreciated her practical tips for engaging communities with nature."
+    },
+    "5": {
+      "url": "https://esinterviews.com/inspiring-women/elizabeth-bennett-engagement-strategies",
+      "citation_number": 5,
+      "text": "In our recent interview, Elizabeth Bennett emphasized the importance of exclusive learning environments that inspire young people to re-engage with nature. She spoke about her current projects at Ray, Fletcher and Lee, where she develops hands-on workshops and leads teacher training sessions. Elizabeth, 29, is known for her strategic thinking and ability to connect policy with practice. Outside of work, she enjoys attending contemporary art exhibitions."
+    },
+    "6": {
+      "url": "https://educatees.org/stories/educator-spotlight-elizabeth-bennett",
+      "citation_number": 6,
+      "text": "Elizabeth Bennett, Environmental Education Officer at Ray, Fletcher and Lee, has made it her mission to make science approachable for all ages. With a BS in Nature from Martinez, Norton and Padilla University, she consistently tailors curriculum to meet the exclusive needs of each community. Most recently, Elizabeth collaborated with a local youth theater group to stage an interactive conservation play. She is also a certified field guide, a credential she received last year."
+    }
+  }
+}

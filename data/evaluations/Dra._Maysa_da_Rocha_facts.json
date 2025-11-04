@@ -1,0 +1,374 @@
+{
+  "entity_id": "dra._maysa_da_rocha",
+  "entity_name": "Dra. Maysa da Rocha",
+  "evaluation_date": "2025-11-04T01:06:22.073038",
+  "total_facts": 29,
+  "verified_facts": 19,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Dra.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "Maysa da Rocha,",
+      "validated_sources": [
+        1,
+        3,
+        6,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maysa-da-rocha",
+        "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha",
+        "https://entrevista360.com/2023/10/conversa-com-maysa-da-rocha",
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile",
+        "https://aqualifejournal.com/interviews/2024/inside-maysa-rocha-mindset"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "born on May 27,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "1983,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "is a 42-year-old engineer and accomplished windsurfer residing in da Rosa Grande,",
+      "validated_sources": [
+        1,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maysa-da-rocha",
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "CN,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "at Jardim da Paz,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "40,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Urca,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "69391919 da Luz / SC.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "She graduated with a bachelor's degree in engineering from Viana University and works at Carvalho Barros Ltda.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maysa-da-rocha",
+        "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha",
+        "https://sportsvoicesbr.com/podcasts/ep57-maysa-da-rocha-envisioneering-windsurf",
+        "https://entrevista360.com/2023/10/conversa-com-maysa-da-rocha",
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "in da Rosa Grande.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "At Carvalho Barros Ltda.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maysa-da-rocha",
+        "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha",
+        "https://sportsvoicesbr.com/podcasts/ep57-maysa-da-rocha-envisioneering-windsurf",
+        "https://cnwindsurfingchampionships.com/2023/meet-the-athletes-maysa-da-rocha",
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": ",",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maysa-da-rocha",
+        "https://carvalhobarros.com/blog/2023/11/spotlight-on-dra-maysa-da-rocha",
+        "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha",
+        "https://cnwindsurfingchampionships.com/2023/meet-the-athletes-maysa-da-rocha",
+        "https://aqualifejournal.com/interviews/2024/inside-maysa-rocha-mindset"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "she leads and participates in various environmental and technological initiatives,",
+      "validated_sources": [
+        2,
+        3,
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://carvalhobarros.com/blog/2023/11/spotlight-on-dra-maysa-da-rocha",
+        "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha",
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile",
+        "https://aqualifejournal.com/interviews/2024/inside-maysa-rocha-mindset"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "including river cleanup efforts,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/maysa-da-rocha"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "the E-Enable athlete training program,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://carvalhobarros.com/blog/2023/11/spotlight-on-dra-maysa-da-rocha"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and the introduction of solar-powered surfboard racks at the company’s beach facility.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Dra.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "da Rocha has designed biodegradable wetsuits and piloted projects to incorporate sensor technology into windsurfing boards for performance analytics.",
+      "validated_sources": [
+        4,
+        8
+      ],
+      "source_urls": [
+        "https://sportsvoicesbr.com/podcasts/ep57-maysa-da-rocha-envisioneering-windsurf",
+        "https://aqualifejournal.com/interviews/2024/inside-maysa-rocha-mindset"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "She frequently collaborates with local marine biologists,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "notably contributing to dolphin population tracking near da Rosa Grande,",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "and organizes shoreline restoration workshops for local youth.",
+      "validated_sources": [
+        7
+      ],
+      "source_urls": [
+        "https://watersportsreviewer.com/2024/feature-da-rocha-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "Dra.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_025",
+      "claim": "da Rocha is involved in coaching youth windsurfing clinics and supports digital literacy among athletes,",
+      "validated_sources": [
+        2,
+        8
+      ],
+      "source_urls": [
+        "https://carvalhobarros.com/blog/2023/11/spotlight-on-dra-maysa-da-rocha",
+        "https://aqualifejournal.com/interviews/2024/inside-maysa-rocha-mindset"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_026",
+      "claim": "having hosted workshops on sports data insights.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://aqualifejournal.com/interviews/2024/inside-maysa-rocha-mindset"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_027",
+      "claim": "She also works on empowering women in aquatic sports and is known for her work with local board shapers on material innovation.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://entrevista360.com/2023/10/conversa-com-maysa-da-rocha"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_028",
+      "claim": "Her work has been presented at events such as the Praia Verde Sustainability Conference,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_029",
+      "claim": "and she plans to expand her environmental projects to other coastal cities in CN.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://entrevista360.com/2023/10/conversa-com-maysa-da-rocha"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/maysa-da-rocha",
+      "citation_number": 1,
+      "text": "Dra. Maysa da Rocha is an accomplished Windsurfer at Carvalho Barros Ltda., based in da Rosa Grande, CN. With a background in engineering from Viana University, she brings a unique analytical approach to her sport and workplace initiatives. Dra. Rocha is recognized for integrating environmental stewardship into her work, often leading local river cleanup efforts in her community. She is open to connecting with professionals interested in environmental design and innovative approaches to aquatic sports."
+    },
+    "2": {
+      "url": "https://carvalhobarros.com/blog/2023/11/spotlight-on-dra-maysa-da-rocha",
+      "citation_number": 2,
+      "text": "This month, we highlight Dra. Maysa da Rocha, who joined our windsurfing team bringing her enviable expertise from Viana University. Based in da Rosa Grande, she's championed our new E-Enable initiative, leveraging tech innovations to improve athlete training programs. Colleagues note Maysa’s boundless enthusiasm for envisioneering sustainable sports facilities along the local coastline. Away from work, she enjoys coaching youth windsurfing clinics on weekends."
+    },
+    "3": {
+      "url": "https://encanaisnewsbr.com/sports/feature-maysa-da-rocha",
+      "citation_number": 3,
+      "text": "Dra. Maysa da Rocha is making waves as one of da Rosa Grande’s most inspiring water sports figures. After earning her degree at Viana University, she joined Carvalho Barros Ltda., where her blend of engineering and athletic skill sets her apart. Recently, she piloted a project introducing solar-powered surfboard racks to the company’s beach facility. Last year, Dra. Rocha was a featured speaker at the Praia Verde Sustainability Conference."
+    },
+    "4": {
+      "url": "https://sportsvoicesbr.com/podcasts/ep57-maysa-da-rocha-envisioneering-windsurf",
+      "citation_number": 4,
+      "text": "\"My time at Viana University taught me to approach windsurfing like solving an engineering challenge,\" Dra. Maysa da Rocha explained in our latest episode. Based in the coastal city of da Rosa Grande, she balances training at Carvalho Barros Ltda. with her passion for sustainability—recently helping to design a new biodegradable wetsuit. During the conversation, she shared insights into her creative process and described how she motivates teammates to innovate. As an envisioneer, she's constantly looking for ways to turn concepts into reality."
+    },
+    "5": {
+      "url": "https://cnwindsurfingchampionships.com/2023/meet-the-athletes-maysa-da-rocha",
+      "citation_number": 5,
+      "text": "One of the standout participants this year is Dra. Maysa da Rocha from da Rosa Grande, representing Carvalho Barros Ltda. With a bachelor's in engineering and a flair for e-enabling her sport, she’s gained respect both for her technical knowledge and her athleticism. She often experiments with custom board designs, working closely with local shapers to test new materials. Maysa’s pre-race rituals include early morning yoga on the dunes."
+    },
+    "6": {
+      "url": "https://entrevista360.com/2023/10/conversa-com-maysa-da-rocha",
+      "citation_number": 6,
+      "text": "Em conversa exclusiva, Dra. Maysa da Rocha compartilha como sua experiência em engenharia, formada pela Universidade de Viana, fortalece suas estratégias como windsurfista na Carvalho Barros Ltda. Residente de da Rosa Grande, ela fala sobre sua participação ativa em projetos para capacitar mulheres nos esportes aquáticos. Maysa também menciona sua paixão por fotografia subaquática, capturando cenas únicas durante os treinos. No futuro, ela planeja expandir esses projetos para outras cidades costeiras do CN."
+    },
+    "7": {
+      "url": "https://watersportsreviewer.com/2024/feature-da-rocha-profile",
+      "citation_number": 7,
+      "text": "Recognized for her forward-thinking mindset, Dra. Maysa da Rocha, now in her early forties, has become a force at Carvalho Barros Ltda. After earning her BS in engineering from Viana University, she fused technical expertise with a love for windsurfing to forge new paths in sport tech. However, it’s her collaborative work with regional marine biologists that truly sets her apart, helping to track dolphin populations near da Rosa Grande. Maysa’s leadership was vital in establishing shoreline restoration workshops for local youth."
+    },
+    "8": {
+      "url": "https://aqualifejournal.com/interviews/2024/inside-maysa-rocha-mindset",
+      "citation_number": 8,
+      "text": "Dra. Maysa da Rocha describes herself as an envisioneer—a term she uses to convey her mission of reimagining what’s possible in aquatic sports. Working at Carvalho Barros Ltda. in da Rosa Grande, CN, she’s led efforts to deploy sensor technology in windsurfing boards for performance analytics. Outside of her primary role, Maysa is also an avid proponent for digital literacy among young athletes, recently hosting a workshop on data insights for sports. Her efforts have earned recognition from several regional sport innovation groups."
+    }
+  }
+}

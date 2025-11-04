@@ -1,0 +1,96 @@
+{
+  "entity_name": "\u00c9lodie Imbert",
+  "evaluation_date": "2025-11-04T01:08:59.206607",
+  "total_facts": 11,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 26-year-old sellier based in MT.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly identifies \u00c9lodie Imbert as a sellier based in MT, confirming her occupation and location. Source [5] states that she is 26 years old and also references her work as a leatherworker (sellier) at Olivier SA in MT. Together, these citations directly support all components of the fact: her age (26), profession (sellier), and location (MT). There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "She currently works at Olivier SA",
+      "is_accurately_cited": true,
+      "reasoning": "All five cited sources explicitly state or strongly imply that \u00c9lodie Imbert works at Olivier SA. Sources [1], [3], and [5] directly mention her work at Olivier SA in the present tense, indicating current employment. Source [2] notes she joined Olivier SA two years ago and continues to be featured as part of the company, suggesting ongoing employment. Source [4] specifies she is in her third year as a sellier with Olivier SA, confirming she currently works there. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where she specializes in the crafting and restoration of fine leather goods,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that \u00c9lodie Imbert is a dedicated sellier specializing in the crafting and restoration of fine leather goods. This directly supports the fact without requiring inference. There are no contradictions or missing elements relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "including custom saddlery and bespoke tack designs.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly mentions that \u00c9lodie Imbert's work involves custom saddlery and that she collaborated on bespoke tack designs. Both elements of the fact are directly supported by the cited text, with no inference required beyond what is stated.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Imbert joined Olivier SA two years ago after studying culinary arts at Lamy Bouvet S.A. University.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that \u00c9lodie Imbert joined Olivier SA two years ago and that her creative spark is influenced by her studies at Lamy Bouvet S.A. University. Both elements of the fact\u2014the timing of her joining the company and her educational background\u2014are directly supported by the cited text. There are no contradictions or missing details relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "She has incorporated techniques from her culinary background to optimize atelier workflows and technical processes.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] states that \u00c9lodie Imbert has a background in culinary arts and brings a unique attention to detail and understanding of technical processes to her current role, as well as a passion for optimizing workflow in the atelier. Source [3] confirms her training as a culinary chef and explicitly connects her restaurant experience to learning how to optimize small team operations. Together, these sources directly support the claim that she has incorporated techniques from her culinary background to improve atelier workflows and technical processes.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Imbert is a certified competitive rider",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that \u00c9lodie Imbert is 'a certified competitive rider herself.' This directly supports the fact without ambiguity or need for inference. The source clearly attributes the certification and competitive rider status to Imbert, matching the fact exactly.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "which informs her work designing leather goods tailored to client needs.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] states that \u00c9lodie Imbert is a certified competitive rider, which gives her unique insight into the needs of clients, and that she focuses on bringing advantages to riders in her design work. This directly supports the claim that her experience informs her work designing leather goods tailored to client needs.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "She recently completed a course in sustainable materials and integrates recycled materials into her collections.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that \u00c9lodie Imbert recently completed a course in sustainable materials, directly supporting the first part of the fact. Source [3] clearly mentions that her latest collection integrates recycled materials, supporting the second part. Together, the two sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Imbert is involved in the 'Unleash' makers\u2019 collective and regularly leads workshops for colleagues.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that \u00c9lodie Imbert is actively involved in the 'Unleash' makers\u2019 collective, directly supporting the first part of the fact. Source [1] clearly mentions that she regularly leads short workshops for her colleagues, supporting the second part. Together, the two sources fully substantiate both elements of the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She has been nominated for the regional Young Talent award and frequently participates in local artisan fairs.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that \u00c9lodie Imbert regularly participates in local artisan fairs and has just been nominated for the regional Young Talent award. Both elements of the fact are directly supported by the cited source, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

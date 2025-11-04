@@ -1,0 +1,88 @@
+{
+  "entity_name": "Marita Cuesta",
+  "evaluation_date": "2025-11-04T01:07:01.108907",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Marita Cuesta,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20134) clearly mention Marita Cuesta by name and provide consistent contextual information about her occupation, location, and background. Since the fact only states her name ('Marita Cuesta,'), the citations sufficiently confirm her existence and identity as presented. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "She works as a window cleaner (Lavador de Ventanas) at Finanzas del Levante S.Coop.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources explicitly identify Marita Cuesta as a window cleaner (Lavador de Ventanas) employed at Finanzas del Levante S.Coop. Source [1] directly states her role and employer, [2] describes her work in window cleaning at the same cooperative, and [4] features an interview introduction confirming her position as a window cleaner at Finanzas del Levante. The information is consistent across sources and fully supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "holding this position for nearly seven years.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Marita Cuesta has worked at Finanzas del Levante S.Coop. for nearly seven years, which directly supports the claim that she has held her position for nearly seven years. The time frame is clearly mentioned and aligns with the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Marita earned a BS in Operador from Comercializadora Matas & Asociados S.C.P University.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Marita Cuesta holds a degree in 'Operador' (or 'operador comercial') from Comercializadora Matas & Asociados S.C.P University. Source [1] mentions a 'BS in Operador' from that university, and source [2] confirms she obtained her 'licenciatura en operador comercial' from the same institution. The minor variation in phrasing ('BS' vs. 'licenciatura') is consistent with equivalent terminology for a bachelor's degree. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Her professional responsibilities at Finanzas del Levante S.Coop.",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources consistently describe Marita Cuesta\u2019s professional role and responsibilities at Finanzas del Levante S.Coop. Sources [1], [2], and [4] explicitly identify her as a window washer (lavadora de ventanas) at the cooperative in Sevilla. They also elaborate on her duties, such as leading a small cleaning team, maintaining high standards of cleanliness and safety, and contributing to environmental and procedural initiatives. Source [3] reinforces her professional identity and leadership in safety-related projects. Together, these citations provide sufficient and accurate support for the fact regarding her professional responsibilities at Finanzas del Levante S.Coop.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "include leading a cleaning team,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Marita Cuesta 'lidera el peque\u00f1o grupo de trabajo de limpieza,' which directly supports the claim that her responsibilities include leading a cleaning team. Source [3] mentions her leadership in projects but does not specifically refer to a cleaning team, though it is consistent with her leadership role. Therefore, the fact is accurately and sufficiently supported by the citations, primarily by source [2].",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "implementing safety procedures,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] states that Marita Cuesta received training in safety procedures and that this training enabled her to lead projects in high-rise buildings. This directly supports the claim that she is involved in implementing safety procedures, as her training and leadership in such projects imply active application of those procedures.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "and managing projects involving high-rise buildings.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Marita Cuesta's recent training in safety procedures has enabled her to lead projects in high-rise buildings. This directly supports the claim that she manages projects involving high-rise buildings. The wording 'liderar proyectos en edificios de gran altura' clearly corresponds to 'managing projects involving high-rise buildings.'",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "She has contributed to the improvement of shift systems within her cooperative and participated in initiatives related to environmental sustainability.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] directly quotes Marita Cuesta describing her collaboration in the reorganization of the shift system within her cooperative, which supports the claim about improving shift systems. Source [1] explicitly mentions her contributions to several initiatives aimed at environmental sustainability, confirming the second part of the fact. Together, these sources provide clear and specific evidence for both components of the statement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Marita is also involved in local volunteer clean-up efforts in her community.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that 'Outside of work, Marita enjoys participating in local volunteer clean-up efforts.' This directly supports the claim that she is involved in such activities in her community. The source clearly connects Marita Cuesta to local volunteer clean-up efforts, leaving no ambiguity or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

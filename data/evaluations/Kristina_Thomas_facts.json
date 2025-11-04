@@ -1,0 +1,296 @@
+{
+  "entity_id": "kristina_thomas",
+  "entity_name": "Kristina Thomas",
+  "evaluation_date": "2025-11-04T01:06:12.148037",
+  "total_facts": 21,
+  "verified_facts": 13,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Kristina Thomas,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kristina-thomas-jbse/",
+        "https://blog.clarklogan.org/psychotherapy-innovations/transition-support/",
+        "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+        "https://www.sechildtherapy.org/interviews/meet-kristina-thomas/",
+        "https://dailywellnessmag.com/featured-professionals/kristina-thomas-transition-expert/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on October 13,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1981,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 44-year-old psychotherapist based in Jonathanburgh,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kristina-thomas-jbse/",
+        "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+        "https://podcasts.therapyvoices.org/episodes/transition-versatility-episode13/",
+        "https://jonathanburghparentcouncil.net/mental-health/kristina-thomas-transition-support/",
+        "https://dailywellnessmag.com/featured-professionals/kristina-thomas-transition-expert/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "SE,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "residing at 3457 Murphy Path Suite 559,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "North William,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "VI 97130.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She currently works with Clark-Logan,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kristina-thomas-jbse/",
+        "https://blog.clarklogan.org/psychotherapy-innovations/transition-support/",
+        "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+        "https://www.sechildtherapy.org/interviews/meet-kristina-thomas/",
+        "https://jonathanburghparentcouncil.net/mental-health/kristina-thomas-transition-support/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "where she has been part of the team for five years,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.clarklogan.org/psychotherapy-innovations/transition-support/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "specializing in counseling children and adolescents through significant life transitions.",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://blog.clarklogan.org/psychotherapy-innovations/transition-support/",
+        "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+        "https://podcasts.therapyvoices.org/episodes/transition-versatility-episode13/",
+        "https://jonathanburghparentcouncil.net/mental-health/kristina-thomas-transition-support/",
+        "https://dailywellnessmag.com/featured-professionals/kristina-thomas-transition-expert/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Thomas holds a Bachelor of Science in haematology from Coleman-Perez University,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.sechildtherapy.org/interviews/meet-kristina-thomas/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "which informs her integrative approach to child psychotherapy by considering both physiological and psychological aspects of stress and adjustment.",
+      "validated_sources": [
+        2,
+        3,
+        6,
+        8
+      ],
+      "source_urls": [
+        "https://blog.clarklogan.org/psychotherapy-innovations/transition-support/",
+        "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+        "https://jonathanburghparentcouncil.net/mental-health/kristina-thomas-transition-support/",
+        "https://theversatiletherapist.org/guestblog/kristina-thomas-juggling-child-needs/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She has over 15 years of experience in mental health services and has initiated group therapy programs and community panels focused on children adapting to new family dynamics.",
+      "validated_sources": [
+        2,
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://blog.clarklogan.org/psychotherapy-innovations/transition-support/",
+        "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+        "https://dailywellnessmag.com/featured-professionals/kristina-thomas-transition-expert/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Kristina frequently collaborates with schools and families in Jonathanburgh to develop and implement transition support programs and has spoken at the SE Child Wellness Conference.",
+      "validated_sources": [
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+        "https://dailywellnessmag.com/featured-professionals/kristina-thomas-transition-expert/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "She also volunteers at wellness workshops,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kristina-thomas-jbse/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "participates on the city's youth sports advisory board,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://jonathanburghparentcouncil.net/mental-health/kristina-thomas-transition-support/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and is pursuing certification in art therapy to expand her skills.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.sechildtherapy.org/interviews/meet-kristina-thomas/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Outside her professional work,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "she enjoys hiking with her family and amateur photography around Jonathanburgh.",
+      "validated_sources": [
+        7,
+        8
+      ],
+      "source_urls": [
+        "https://dailywellnessmag.com/featured-professionals/kristina-thomas-transition-expert/",
+        "https://theversatiletherapist.org/guestblog/kristina-thomas-juggling-child-needs/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "Kristina can be contacted at +1-345-432-7118x568 or jmcclain@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/kristina-thomas-jbse/",
+      "citation_number": 1,
+      "text": "Kristina Thomas is a seasoned psychotherapist based in Jonathanburgh, SE, currently serving young clients at Clark-Logan. With a background in haematology from Coleman-Perez University, Kristina brings a unique scientific perspective to her mental health practice. She is known among colleagues for her adaptable approach in working with children through periods of significant life transition. Outside of work, Kristina is passionate about mindfulness practices and often volunteers at local wellness workshops."
+    },
+    "2": {
+      "url": "https://blog.clarklogan.org/psychotherapy-innovations/transition-support/",
+      "citation_number": 2,
+      "text": "In her recent feature on the Clark-Logan blog, Kristina Thomas discusses how she leverages principles from her haematology education at Coleman-Perez University to inform her strategies in child psychotherapy. Kristina, who joined the Clark-Logan team five years ago, emphasizes the importance of understanding both physical and psychological factors during major transitions in a young person’s life. She has recently introduced a group therapy segment for kids adjusting to new family dynamics. Her colleagues applaud her versatile teaching style during weekly team meetings."
+    },
+    "3": {
+      "url": "https://www.jonathanburghnews.com/local-spotlight/kristina-thomas-helps-children-transition/",
+      "citation_number": 3,
+      "text": "Kristina Thomas, a psychotherapist with Clark-Logan in Jonathanburgh, is making waves with her innovative approach to helping children through transitional phases. Her training in haematology from Coleman-Perez University gives her insights into the physiological impacts of stress that many mental health professionals may overlook. Thomas recently spoke at the annual SE Child Wellness Conference about building resilience in young clients. Local parents have praised her for organizing community panels on childhood adaptation."
+    },
+    "4": {
+      "url": "https://podcasts.therapyvoices.org/episodes/transition-versatility-episode13/",
+      "citation_number": 4,
+      "text": "\"I think what drew me to work with children, especially, was the idea that transition can be a catalyst for growth,\" says Kristina Thomas, a psychotherapist at Clark-Logan in Jonathanburgh. In the latest Therapy Voices podcast, she reflects on her journey from studying haematology at Coleman-Perez University to dedicating her career to child development and mental health. During the episode, Kristina shares how participation in local theatre productions has influenced her versatile therapeutic methods. She also offers advice for parents navigating big changes with their kids."
+    },
+    "5": {
+      "url": "https://www.sechildtherapy.org/interviews/meet-kristina-thomas/",
+      "citation_number": 5,
+      "text": "In our interview, Kristina Thomas of Clark-Logan opens up about her passion for supporting children through life's many changes. Having originally earned a BS in haematology at Coleman-Perez University, she brings a multidisciplinary perspective to her therapy sessions. Kristina's colleagues note her enthusiasm for collaborative care, often consulting with both educators and families. She is currently pursuing certification in art therapy to expand her versatile skill set."
+    },
+    "6": {
+      "url": "https://jonathanburghparentcouncil.net/mental-health/kristina-thomas-transition-support/",
+      "citation_number": 6,
+      "text": "Kristina Thomas, child psychotherapist at Clark-Logan, provided hands-on strategies for helping children cope with school transitions during last month's Parent Council meeting in Jonathanburgh. With over a decade of experience in youth counseling, her tips ranged from establishing routines to recognizing signs of adjustment difficulties. Kristina’s academic background in haematology has equipped her to consider both physical and emotional responses to change. She is also a member of the city’s youth sports advisory board."
+    },
+    "7": {
+      "url": "https://dailywellnessmag.com/featured-professionals/kristina-thomas-transition-expert/",
+      "citation_number": 7,
+      "text": "At age 44, Kristina Thomas continues to inspire as one of Jonathanburgh’s leading psychotherapists specializing in child transitions. Her rare combination of a science degree from Coleman-Perez University and over 15 years in mental health services allows Kristina to take a holistic approach with her clients at Clark-Logan. She regularly collaborates with local schools to develop tailored transition programs. Thomas also enjoys hiking in the nearby nature reserves with her family."
+    },
+    "8": {
+      "url": "https://theversatiletherapist.org/guestblog/kristina-thomas-juggling-child-needs/",
+      "citation_number": 8,
+      "text": "Guest blogger Kristina Thomas from Clark-Logan shares her insights on the importance of versatility when working with children experiencing change. Drawing on her haematology background from Coleman-Perez University, Kristina stresses how physical health often intersects with emotional adjustments in young people. Her latest project involves mentoring new therapists in flexible intervention planning. In her downtime, Kristina is an avid amateur photographer with a love for documenting urban life in Jonathanburgh."
+    }
+  }
+}

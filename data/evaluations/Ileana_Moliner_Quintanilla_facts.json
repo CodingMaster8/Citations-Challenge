@@ -1,20 +1,86 @@
 {
   "entity_id": "ileana_moliner_quintanilla",
   "entity_name": "Ileana Moliner Quintanilla",
-  "evaluation_date": "2025-11-03T19:19:34.434447",
-  "total_facts": 8,
-  "verified_facts": 6,
+  "evaluation_date": "2025-11-04T01:19:20.823215",
+  "total_facts": 19,
+  "verified_facts": 9,
   "facts": [
     {
       "fact_id": "fact_001",
-      "claim": "Ileana Moliner Quintanilla, born on May 15, 1987, currently resides in Valencia, KH, and is 38 years old",
+      "claim": "Ileana Moliner Quintanilla,",
       "validated_sources": [],
       "source_urls": [],
       "verification_status": "unverified"
     },
     {
       "fact_id": "fact_002",
-      "claim": "She works as a glass cutter at Leocadio Alvarado Enríquez S.L., where she has spent the past six years focusing on optimizing production workflows and integrating centralized processes on the shop floor",
+      "claim": "born on May 15,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1987,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "currently resides in Valencia,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4",
+        "https://www.valenciainnovates.com/industry/insight-glass-cutting-leocadio-alvarado-eq",
+        "https://www.leocadioalvarado.com/blog/revolutionizing-our-process-ileana-moliner",
+        "https://www.khentrepreneurs.es/podcast/s3e14-strategy-creativity-in-glasswork",
+        "https://elpaisvalencia.es/2024/05/12/perfiles-valencianos-ileana-moliner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "KH,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "and is 38 years old.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "She works as a glass cutter at Leocadio Alvarado Enríquez S.L.,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4",
+        "https://www.valenciainnovates.com/industry/insight-glass-cutting-leocadio-alvarado-eq",
+        "https://www.leocadioalvarado.com/blog/revolutionizing-our-process-ileana-moliner",
+        "https://www.khentrepreneurs.es/podcast/s3e14-strategy-creativity-in-glasswork",
+        "https://elpaisvalencia.es/2024/05/12/perfiles-valencianos-ileana-moliner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "where she has spent the past six years focusing on optimizing production workflows and integrating centralized processes on the shop floor.",
       "validated_sources": [
         1
       ],
@@ -24,21 +90,30 @@
       "verification_status": "verified"
     },
     {
-      "fact_id": "fact_003",
-      "claim": "Ileana holds a BS in Office Management from Minería TAHZ S.A. University, supporting her combination of administrative and technical skills",
+      "fact_id": "fact_009",
+      "claim": "Ileana holds a BS in Office Management from Minería TAHZ S.A. University,",
       "validated_sources": [
-        1,
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "supporting her combination of administrative and technical skills.",
+      "validated_sources": [
         5
       ],
       "source_urls": [
-        "https://www.linkedin.com/in/ileana-moliner-quintanilla-558812b4",
         "https://elpaisvalencia.es/2024/05/12/perfiles-valencianos-ileana-moliner"
       ],
       "verification_status": "verified"
     },
     {
-      "fact_id": "fact_004",
-      "claim": "She has introduced digital tracking for custom orders and implemented process improvements in supply chain and quality control at her company",
+      "fact_id": "fact_011",
+      "claim": "She has introduced digital tracking for custom orders and implemented process improvements in supply chain and quality control at her company.",
       "validated_sources": [
         2,
         3
@@ -50,8 +125,8 @@
       "verification_status": "verified"
     },
     {
-      "fact_id": "fact_005",
-      "claim": "Ileana's experience includes a prior internship with an industrial design firm",
+      "fact_id": "fact_012",
+      "claim": "Ileana's experience includes a prior internship with an industrial design firm.",
       "validated_sources": [
         3
       ],
@@ -61,8 +136,8 @@
       "verification_status": "verified"
     },
     {
-      "fact_id": "fact_006",
-      "claim": "She is active in a local chess club and teaches basic manufacturing concepts to high school students",
+      "fact_id": "fact_013",
+      "claim": "She is active in a local chess club and teaches basic manufacturing concepts to high school students.",
       "validated_sources": [
         1,
         3
@@ -74,8 +149,8 @@
       "verification_status": "verified"
     },
     {
-      "fact_id": "fact_007",
-      "claim": "Ileana is also recognized locally for participating in sustainability talks and early-morning cycling along the Turia Gardens",
+      "fact_id": "fact_014",
+      "claim": "Ileana is also recognized locally for participating in sustainability talks and early-morning cycling along the Turia Gardens.",
       "validated_sources": [
         5
       ],
@@ -85,8 +160,36 @@
       "verification_status": "verified"
     },
     {
-      "fact_id": "fact_008",
-      "claim": "Her contact details include an address at Acceso Goyo Durán 32 Puerta 0, Huelva, 07491, phone number +34974878634, and email qalberdi@example.org",
+      "fact_id": "fact_015",
+      "claim": "Her contact details include an address at Acceso Goyo Durán 32 Puerta 0,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Huelva,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "07491,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "phone number +34974878634,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "and email qalberdi@example.org.",
       "validated_sources": [],
       "source_urls": [],
       "verification_status": "unverified"
@@ -107,6 +210,11 @@
       "url": "https://www.leocadioalvarado.com/blog/revolutionizing-our-process-ileana-moliner",
       "citation_number": 3,
       "text": "When asked about streamlining the supply chain, Ileana Moliner Quintanilla, cortador de vidrio, highlights recent process improvements at Leocadio Alvarado Enríquez S.L. in Valencia. Ileana joined our team bringing a unique vision from her studies at Minería TAHZ S.A. University and a prior internship with an industrial design firm. 'Revolutionizing how we approach each project helps us stay ahead,' she explains. Ileana also volunteer-teaches basic manufacturing concepts to local high school students."
+    },
+    "4": {
+      "url": "https://www.khentrepreneurs.es/podcast/s3e14-strategy-creativity-in-glasswork",
+      "citation_number": 4,
+      "text": "Host: Today we're joined by Ileana Moliner Quintanilla from Leocadio Alvarado Enríquez S.L. in Valencia, a true innovator in the glass cutting field. Ileana, with your background in office management and your focus on centralizing production workflows, how do you balance creativity and efficiency? Ileana: That's a great question. I think strategizing every phase is key; my experience working with cross-functional teams has really allowed me to merge creativity with practical results. Plus, keeping an eye on new technologies is part of my daily routine."
     },
     "5": {
       "url": "https://elpaisvalencia.es/2024/05/12/perfiles-valencianos-ileana-moliner",

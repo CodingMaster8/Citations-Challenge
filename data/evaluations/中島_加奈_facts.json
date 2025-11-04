@@ -1,0 +1,48 @@
+{
+  "entity_id": "中島_加奈",
+  "entity_name": "中島 加奈",
+  "evaluation_date": "2025-11-04T01:06:23.871277",
+  "total_facts": 1,
+  "verified_facts": 1,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "中島加奈（なかじま かな）は、1987年8月29日生まれ、現在38歳の大学教授で、横浜市西区を拠点としている。CZに所在し、現住所は栃木県山武郡九十九里町大京町35丁目16番4号である。合同会社近藤電気大学で測量士の学士号（BS）を取得しており、都市計画および測量の理論と実践に精通している。2019年から斉藤鉱業株式会社の学術部門に勤務しており、プロダクト化や拡張可能なプロジェクトフレームワークの推進を牽引した。社内での複数部門横断型のコラボレーションを主導し、全社的なプロダクト化施策の立ち上げに携わった。教育分野では、斉藤鉱業株式会社の教授としてアーバンサーベイや拡張可能な学習環境の設計に従事しているほか、ヨーロッパでのインターン経験をもとに共同的な教育アプローチを展開している。地域のSTEMアウトリーチや技術分野の女性の活躍推進、スタッフ向けの年次ハイキング企画などにも関わるほか、余暇には陶芸を楽しんでいる。連絡先はjunkato@example.com、電話番号は070-2015-1997である。",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kana-nakajima-46827b93/",
+        "https://saito-mining.co.jp/blog/2024/03/12/pioneering-educators-nakajima-kana",
+        "https://technews-japan.jp/2024/05/22/nakajima-interview",
+        "https://podcast.upgrade-lab.jp/episodes/17"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/kana-nakajima-46827b93/",
+      "citation_number": 1,
+      "text": "中島 加奈 is a seasoned university professor currently based in 横浜市西区, CZ, where she inspires the next generation of engineers through her hands-on approach to teaching. With a strong academic background, holding a BS in 測量士 from 合同会社近藤電気 University, she brings both theoretical and practical expertise to her role. Her professional interests lie in productization and creating scalable, upgradable solutions, particularly within the urban planning and surveying fields. Outside the classroom, 中島 加奈 enjoys volunteering for local STEM outreach programs and advocating for women's advancement in technology."
+    },
+    "2": {
+      "url": "https://saito-mining.co.jp/blog/2024/03/12/pioneering-educators-nakajima-kana",
+      "citation_number": 2,
+      "text": "This month, we highlight university professor 中島 加奈, who joined 斉藤鉱業株式会社's academic division in 2019. Since then, she has driven the department’s transition toward more modular, extendable project frameworks, drawing on her expertise in surveying and her passion for upgradable workflows. Colleagues note that her innovative thinking has led to several cross-departmental collaborations, including the recent launch of a company-wide productization initiative. Outside of work, 加奈さん is known for organizing annual hiking retreats for staff, fostering team bonding and creativity."
+    },
+    "3": {
+      "url": "https://technews-japan.jp/2024/05/22/nakajima-interview",
+      "citation_number": 3,
+      "text": "In an exclusive interview with TechNews Japan, 中島 加奈 discusses the future of urban surveying and the importance of continuous innovation. As a professor at 斉藤鉱業株式会社, she emphasizes the need to adapt legacy systems by making them more extendable and upgradable, addressing increasing demands in Japan’s rapidly urbanizing areas. Born and raised in 横浜市西区, 中島 draws inspiration from her city's unique blend of tradition and modernity. She shared how her early experience interning in Europe shaped her approach to collaborative education."
+    },
+    "4": {
+      "url": "https://podcast.upgrade-lab.jp/episodes/17",
+      "citation_number": 4,
+      "text": "『Upgrade Lab』 welcomes 中島 加奈, a leading figure in the field of surveying and educational product development. Currently serving as a professor at 斉藤鉱業株式会社, 中島さん explores the challenges and opportunities in designing upgradable learning environments. She discusses how her degree from 合同会社近藤電気 University gave her an appreciation for both technical precision and adaptable methodologies. In her spare time, she’s also an amateur ceramic artist, using the craft as a way to unwind and consider new perspectives."
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "entity_name": "April Ayers",
+  "evaluation_date": "2025-11-04T01:11:05.457061",
+  "total_facts": 9,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 26-year-old solicitor based in Brazil (BR).",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that April Ayers is a solicitor at Cole, Cooper and Beasley and that she joined the firm last year at age 26, confirming her age and occupation. It also mentions her hosting workshops for small business owners in BR, which supports that she is based in Brazil. Source [1] corroborates her role as a solicitor at the same firm and references her previous work with nonprofits in BR, reinforcing the Brazil connection. Together, these sources sufficiently support all parts of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "She currently works at Cole,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20134) consistently identify April Ayers as a current solicitor or team member at Cole, Cooper and Beasley. Source [1] explicitly states she is 'currently a solicitor at Cole, Cooper and Beasley.' Sources [2] and [3] confirm her active role on the firm's legal team, and [4] includes a direct quote from her referencing her work at the firm. Together, these provide clear, direct, and consistent support that she currently works at Cole, Cooper and Beasley.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "specializing in customer-focused dispute resolution and commercial law.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that April Ayers is a solicitor at Cole, Cooper and Beasley, where she specializes in customer-focused dispute resolution and commercial law. This directly supports the fact being verified, with no missing or contradictory elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Ayers holds a Bachelor of Science degree in Opticianry from Lee Group University.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources explicitly state that April Ayers earned a degree in Opticianry from Lee Group University. Source [1] specifies a 'baccalaureate in Opticianry from Lee Group University,' source [2] mentions a 'BS degree from Lee Group University,' and source [3] notes she 'earned her degree as an optician at Lee Group University.' Together, these confirm both the field (Opticianry) and the institution (Lee Group University), supporting the claim that she holds a Bachelor of Science degree in Opticianry from that university.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "she interned with two regional nonprofits in Brazil.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that April Ayers 'interned with two regional nonprofits in BR.' The abbreviation 'BR' is a common shorthand for Brazil, and the number of organizations ('two') and their type ('regional nonprofits') directly match the fact being verified. Therefore, the citation accurately and sufficiently supports the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She has experience hosting workshops for small business owners in the local area and regularly volunteers at legal aid clinics.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that April Ayers has hosted workshops for small business owners in BR, which supports the first part of the fact. Source [1] clearly mentions that she regularly volunteers at local legal aid clinics, supporting the second part. Together, these two sources fully substantiate the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Cooper and Beasley at age 26,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that April Ayers is a solicitor at Cole, Cooper and Beasley and that she joined the firm at age 26. This directly supports the fact that connects her with Cooper and Beasley and her age of 26. The citation fully substantiates the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Ayers has pursued certification in mediation and served as a mentor for young women considering legal careers.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that April Ayers is currently pursuing certification in mediation, directly supporting the first part of the fact. Source [2] clearly mentions that she volunteers as a mentor for young women considering careers in law, which supports the second part of the fact. Both elements of the claim are directly supported by the cited sources, and there are no contradictions or missing components.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "She grew up in Brazil and carries her early experiences in customer service into her legal practice.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that April Ayers grew up in 'BR' (which contextually refers to Brazil) and that she credits her early work in customer service with instilling a people-first mindset that she carries into every case. Both elements of the fact\u2014the location of her upbringing and the influence of her customer service experience on her legal practice\u2014are directly supported by the cited source.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

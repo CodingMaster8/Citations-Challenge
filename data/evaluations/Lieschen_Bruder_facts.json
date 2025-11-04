@@ -1,0 +1,217 @@
+{
+  "entity_id": "lieschen_bruder",
+  "entity_name": "Lieschen Bruder",
+  "evaluation_date": "2025-11-04T01:19:07.097054",
+  "total_facts": 16,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Lieschen Bruder,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 24,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1975,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 50-year-old Augenoptiker based in TZ.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://tzcareers.today/profiles/lieschen-bruder-career-highlights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "She holds a Bachelor of Science in Erzieher from Sauer Buchholz AG & Co. OHG University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lieschen-bruder-178332tz"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "Bruder has spent over a decade working at Stadelmann,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://tzcareers.today/profiles/lieschen-bruder-career-highlights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "where she supervises diagnostics and counseling sessions and develops expertise in progressive lens technologies.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lieschen-bruder-178332tz",
+        "https://www.tzbusinessnews.com/2024/05/focus-on-vision-care-experts"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "She has introduced wellness workshops for patients and staff,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.stadelmannoptik.tz/2024/meet-lieschen-bruder"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "and is involved in ongoing professional training in digital refraction systems.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://healthvisiontz.com/interviews/lieschen-bruder-on-multichannel-approaches"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Bruder is known for piloting customer-service initiatives,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://tzcareers.today/profiles/lieschen-bruder-career-highlights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "implementing multi-channeled communication strategies,",
+      "validated_sources": [
+        1,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lieschen-bruder-178332tz",
+        "https://openearpodcast.tz/episodes/innovations-in-optics-with-lieschen-bruder",
+        "https://tzcareers.today/profiles/lieschen-bruder-career-highlights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "and collaborating with organizations such as the TZ Health Initiative to expand access to eye screenings in underserved communities.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.tzbusinessnews.com/2024/05/focus-on-vision-care-experts"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She regularly participates in local professional forums focused on accessible vision care and serves as a mentor for young professionals entering the field.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lieschen-bruder-178332tz",
+        "https://tzcareers.today/profiles/lieschen-bruder-career-highlights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Additionally,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Bruder explores adaptive lens materials and new frame designs to address diverse lifestyle needs.",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://blog.stadelmannoptik.tz/2024/meet-lieschen-bruder",
+        "https://openearpodcast.tz/episodes/innovations-in-optics-with-lieschen-bruder"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Her early education and experience in social pedagogy inform her holistic approach to patient care at Stadelmann.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/lieschen-bruder-178332tz",
+        "https://www.tzbusinessnews.com/2024/05/focus-on-vision-care-experts",
+        "https://healthvisiontz.com/interviews/lieschen-bruder-on-multichannel-approaches",
+        "https://openearpodcast.tz/episodes/innovations-in-optics-with-lieschen-bruder"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/lieschen-bruder-178332tz",
+      "citation_number": 1,
+      "text": "Lieschen Bruder is an experienced Augenoptiker at Stadelmann, where she has developed expertise in patient care and progressive lens technologies. With a BS in Erzieher from Sauer Buchholz AG & Co. OHG University, Lieschen blends her educational background in social pedagogy with a passion for innovative eyewear solutions. Her interests in redefining customer experience and implementing multi-channeled communication have enabled her to foster strong client relationships. Lieschen is also an active member of local professional forums, regularly contributing to discussions about accessible vision care in TZ."
+    },
+    "2": {
+      "url": "https://blog.stadelmannoptik.tz/2024/meet-lieschen-bruder",
+      "citation_number": 2,
+      "text": "At Stadelmann, our team is powered by passionate experts like Lieschen Bruder, an Augenoptiker dedicated to delivering personalized care. Driven by her commitment to redefining optical services, Lieschen leverages her extensive clinical skills and her knack for adopting multi-channeled outreach strategies. A graduate of Sauer Buchholz AG & Co. OHG University, she is known for introducing wellness workshops for both patients and staff. Lieschen also enjoys exploring new developments in adaptive lens materials."
+    },
+    "3": {
+      "url": "https://www.tzbusinessnews.com/2024/05/focus-on-vision-care-experts",
+      "citation_number": 3,
+      "text": "Stadelmann’s Lieschen Bruder is making waves in the local vision care sector, according to industry analysts. Having shifted from an early career in education to optometry, Bruder now supervises diagnostics and counseling sessions at the company’s main branch in TZ. Colleagues note her talent for implementing patient-centered approaches, often incorporating interactive digital tools to enhance service delivery. She recently collaborated with TZ Health Initiative to expand access to eye screenings in underserved communities."
+    },
+    "4": {
+      "url": "https://healthvisiontz.com/interviews/lieschen-bruder-on-multichannel-approaches",
+      "citation_number": 4,
+      "text": "\"I believe redefining how we engage with clients means reaching out through as many touchpoints as possible,\" says Lieschen Bruder, Augenoptiker at Stadelmann. Raised in the outskirts of TZ, Lieschen explains how her BS in Erzieher helped her understand diverse client needs before moving into optics. During our conversation, she emphasized the role of empathy and clear communication in cultivating trusted patient relationships. Lieschen also discussed her ongoing professional training in digital refraction systems, remarking that adapting to new technology keeps her practice dynamic."
+    },
+    "5": {
+      "url": "https://openearpodcast.tz/episodes/innovations-in-optics-with-lieschen-bruder",
+      "citation_number": 5,
+      "text": "Host: \"Lieschen Bruder, you’ve been a key figure at Stadelmann for quite some time. Can you tell us how your education influenced your career as an Augenoptiker?\" Lieschen: \"Absolutely. My background as an Erzieher taught me to look for holistic solutions—whether it's redefining consultation processes or supporting staff development.\" She continues, \"Working in TZ has really shaped my approach, especially when it comes to implementing multi-channeled strategies in patient outreach. I also love experimenting with new frame designs that cater to lifestyle needs.\""
+    },
+    "6": {
+      "url": "https://tzcareers.today/profiles/lieschen-bruder-career-highlights",
+      "citation_number": 6,
+      "text": "Lieschen Bruder, age 50, is a dynamic Augenoptiker based in TZ. She holds a bachelor’s from Sauer Buchholz AG & Co. OHG University and has spent over a decade at Stadelmann, where she’s recognized for piloting new customer-service initiatives. Outside her daily role, Lieschen volunteers as a mentor for young professionals entering the vision care field. Her recent focus has included exploring cross-disciplinary methods to implement more accessible, multi-channeled patient support systems."
+    }
+  }
+}

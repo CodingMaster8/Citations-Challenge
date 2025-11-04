@@ -1,0 +1,88 @@
+{
+  "entity_name": "Jafet Arregui",
+  "evaluation_date": "2025-11-04T01:08:32.808157",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 42-year-old operator based in Murcia,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Jafet Arregui is 42 years old and works at F\u00e1bregas y Carnero S.L.N.E in Murcia, confirming both his age and location. Sources [1], [2], and [6] also identify him as an operator based in Murcia, reinforcing the occupational and locational aspects of the claim. Together, these citations fully support the fact without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Arregui works at F\u00e1bregas y Carnero S.L.N.E.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 3, 5, 6, and 7) explicitly state or clearly imply that Jafet Arregui works at F\u00e1bregas y Carnero S.L.N.E. Source [1] directly names the company and his role there. Source [3] mentions him as an operator at F\u00e1bregas y Carnero. Source [5] includes a direct quote identifying him as being from F\u00e1bregas y Carnero. Sources [6] and [7] both explicitly describe him as an operator at F\u00e1bregas y Carnero S.L.N.E. in Murcia. There are no contradictions, and the evidence is consistent and sufficient to verify the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "where he specializes in incinerator operations and water treatment infrastructure.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Jafet Arregui specializes in or works in roles related to incinerator operations and water treatment infrastructure. Source [1] directly describes him as a specialist in waste incineration and water treatment infrastructure, while source [5] confirms his role bridges incinerator operations and water treatment. Together, they provide consistent and sufficient evidence supporting the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "He holds a degree in economics from Soluciones \u00c1lamo y asociados S.A.U University and is fluent in both English and Spanish.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Jafet Arregui has a background in economics from Soluciones \u00c1lamo y asociados S.A.U University and that he is fluent in English and Spanish. Both elements of the fact\u2014the educational background and language fluency\u2014are directly supported by the source without contradiction or ambiguity.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "His role includes developing and implementing innovative maintenance protocols,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Jafet Arregui has played a pivotal role as an incinerator operator and that his commitment to innovation has helped streamline maintenance protocols, reducing downtime. This directly supports the claim that his role includes developing and implementing innovative maintenance protocols. The evidence is specific and clearly linked to his responsibilities.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "resulting in a 12% reduction in facility downtime over a recent quarter.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Jafet Arregui helped streamline maintenance protocols, reducing downtime by 12% over the past quarter. This directly supports the claim of a 12% reduction in facility downtime over a recent quarter, matching both the percentage and timeframe described in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Arregui has also led projects involving the integration of smart sensors and real-time data dashboards,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Jafet Arregui collaborated with engineers to integrate a real-time data dashboard, which supports the 'real-time data dashboards' portion of the fact. Source [7] describes his leadership in a smart sensor installation project, directly supporting the 'integration of smart sensors' part. Together, these sources confirm that Arregui has led or been involved in projects integrating both smart sensors and real-time data dashboards, satisfying all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "as well as proposals for advanced monitoring systems piloted across the site.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Jafet Arregui made a proposal for advanced monitoring systems that is being piloted across the facility. This directly supports the claim that there are proposals for advanced monitoring systems piloted across the site. The wording in the source matches the fact\u2019s content closely, with no missing or contradictory elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "He regularly collaborates with engineers and management to enhance operational efficiency and shares insights on sustainability practices with colleagues.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Jafet Arregui collaborated with engineers to integrate a real-time data dashboard, directly supporting the claim that he works with engineers to enhance operational efficiency. Source [3] describes him as a bridge between technical teams and management, confirming collaboration with management to improve efficiency. Source [2] mentions that he leads informal seminars sharing insights on sustainability practices, supporting the second part of the fact. Together, these sources comprehensively and accurately support all elements of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "Arregui volunteers with a local water conservation group in Murcia.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Jafet Arregui volunteers with a local water conservation group and identifies his location as Murcia. This directly supports both elements of the fact: his volunteer activity and the location. There are no contradictions or missing details relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

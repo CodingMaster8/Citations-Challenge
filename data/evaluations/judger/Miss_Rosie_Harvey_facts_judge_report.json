@@ -1,0 +1,100 @@
+{
+  "entity_name": "Miss Rosie Harvey",
+  "evaluation_date": "2025-11-04T01:08:08.058102",
+  "total_facts": 11,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a civil service fast streamer currently employed at Swift,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Rosie Harvey is a civil service fast streamer and that she works at Swift, Roberts and Davies. Source [1] describes her as a 'dedicated civil service fast streamer currently thriving at Swift, Roberts and Davies,' directly confirming both her employment and her fast streamer status. Source [4] reinforces this by quoting her discussing her experience as a fast streamer at the same organization. Together, these sources sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Roberts and Davies in East Cheryl,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently state that Rosie Harvey works at Swift, Roberts and Davies and is based in East Cheryl. Source [1] explicitly says she is 'currently thriving at Swift, Roberts and Davies' and 'based in East Cheryl.' Sources [2], [3], [4], and [5] all reinforce this by mentioning her role at Swift, Roberts and Davies and her location in East Cheryl. Therefore, the fact that she is associated with Roberts and Davies in East Cheryl is fully supported by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "She holds a Bachelor of Science in Chemical Engineering from Davey,",
+      "is_accurately_cited": false,
+      "reasoning": "Source [1] states that Rosie Harvey holds a BS in Chemical Engineering from 'Davey, Rogers and Hart University,' which supports the degree type and field but specifies a longer institutional name than just 'Davey.' Sources [3] and [5] also reference 'Davey, Rogers and Hart University' and mention her degree in chemical sciences, but none refer to an institution simply called 'Davey.' Therefore, while the sources confirm her degree and field, they do not support the claim that the degree is from 'Davey' alone. The fact as written omits part of the university\u2019s name, making it inaccurate as cited.",
+      "missing_support": [
+        "The institution name 'Davey' (sources specify 'Davey, Rogers and Hart University')"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Rogers and Hart University",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [3], and [5]) explicitly state that Rosie Harvey attended or graduated from Davey, Rogers and Hart University. The fact being verified refers to 'Rogers and Hart University,' which is the core part of the institution's name as presented in the sources. Therefore, the citations accurately and sufficiently support the claim that Miss Rosie Harvey is associated with Rogers and Hart University.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "she has gained recognition for her leadership in process optimization and for spearheading the implementation of environmentally sustainable procurement practices within her organization.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Rosie Harvey became known for her innovative thinking around process optimization, which supports the claim that she gained recognition for leadership in that area. Source [3] directly mentions that she was highlighted for her leadership in the rollout of environmentally sustainable procurement practices at her organization. Together, these sources accurately and sufficiently support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Rosie frequently bridges technical and administrative teams,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that 'With her background in chemical science, she frequently bridges technical and administrative teams, fostering a culture of synergy and open dialogue.' This directly supports the fact that Rosie frequently bridges technical and administrative teams. The statement is clear, specific, and matches the fact exactly, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "leading multidisciplinary projects and driving the reform of digital filing processes.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly mentions that Rosie Harvey manages multidisciplinary projects, directly supporting the 'leading multidisciplinary projects' portion of the fact. Source [2] states that she spearheaded a drive for fundamental reform in digital filing processes, which clearly supports the 'driving the reform of digital filing processes' portion. Together, these two sources provide direct and sufficient evidence for both components of the fact, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "She is a certified mediator and has been involved in mentoring young professionals entering the public sector.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Miss Rosie Harvey is a certified mediator, directly supporting the first part of the fact. Source [1] clearly mentions that she volunteers as a mentor to young professionals entering the public sector, supporting the second part. Both components of the fact are directly corroborated by the cited sources, and there are no contradictions or unsupported claims.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Outside of work,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources provide information about Miss Rosie Harvey\u2019s activities outside of her professional role. Source [1] states that she volunteers as a mentor to young professionals in her spare time. Source [3] mentions her involvement in East Cheryl\u2019s annual science fair outside her nine-to-five job. Source [5] notes her fondness for marathon running, which she uses to manage stress. Each of these details directly supports the idea that the fact concerns her activities outside of work.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "she contributes to East Cheryl\u2019s annual science fair to promote STEM education and is known to participate in marathon running.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Rosie Harvey is deeply involved in East Cheryl\u2019s annual science fair, inspiring local students to pursue STEM careers, which directly supports the claim that she contributes to the fair to promote STEM education. Source [5] mentions that she has a fondness for marathon running, confirming the second part of the fact. Both elements of the fact are directly supported by the cited sources, and there are no contradictions or missing components.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "Rosie is currently pursuing a certificate in public sector analytics and maintains active engagement with the local professional community.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [4] explicitly states that Rosie Harvey is currently pursuing a certificate in public sector analytics, which supports the first part of the fact. However, the source does not mention her maintaining active engagement with the local professional community. Therefore, only part of the fact is supported by the citation, and the claim as a whole is not fully verified.",
+      "missing_support": [
+        "maintains active engagement with the local professional community"
+      ],
+      "excess_citations": []
+    }
+  ]
+}

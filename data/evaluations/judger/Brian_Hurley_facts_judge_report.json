@@ -1,0 +1,125 @@
+{
+  "entity_name": "Brian Hurley",
+  "evaluation_date": "2025-11-04T01:07:05.362234",
+  "total_facts": 14,
+  "accurately_cited": 13,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a chartered loss adjuster at Flores Group",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Brian Hurley is a chartered loss adjuster at Flores Group. Source [1] directly describes him as 'a chartered loss adjuster at Flores Group,' and source [4] confirms he became a chartered loss adjuster at the same firm. The information is consistent and directly supports the fact without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "based in Lauraport,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [3], and [5]) explicitly state that Brian Hurley is based in Lauraport. Source [1] mentions he is 'based in Lauraport, MK'; source [3] notes his work as a loss adjuster in Lauraport; and source [5] says he is 'based out of Lauraport.' These consistent references directly support the fact that Brian Hurley is based in Lauraport. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "He holds a Bachelor of Science in Hydrographic Engineering from Leach,",
+      "is_accurately_cited": false,
+      "reasoning": "Source [1] and [3] mention that Brian Hurley studied at 'Leach, Wright and Chan University' and has a background or degree in hydrographic sciences/engineering. However, the fact claims he holds a Bachelor of Science in Hydrographic Engineering from 'Leach' specifically. The sources do not indicate that 'Leach' is a standalone institution; rather, it appears as part of the full university name. Additionally, only source [3] explicitly mentions a 'BS in Hydrographic' (not 'Hydrographic Engineering'), and none explicitly state 'Bachelor of Science in Hydrographic Engineering from Leach.' Therefore, the claim is only partially supported and not accurately cited as written.",
+      "missing_support": [
+        "Exact degree title 'Bachelor of Science in Hydrographic Engineering'",
+        "Institution name 'Leach' as standalone university"
+      ],
+      "excess_citations": [
+        2
+      ]
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Wright and Chan University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [3] explicitly mention that Brian Hurley studied at or graduated from 'Leach, Wright and Chan University.' This directly supports the fact that he is associated with 'Wright and Chan University.' The references are consistent and specific, confirming the university name as part of his educational background.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "At Flores Group,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) explicitly mention Brian Hurley being associated with or working at Flores Group. Each source directly references Flores Group in connection with Brian Hurley, confirming that the fact 'At Flores Group,' is accurate and sufficiently supported. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Hurley specialises in loss adjustment for complex industrial claims and is noted for integrating adaptive methodologies and digital benchmarking tools.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Brian Hurley has specialised in loss adjustment for complex industrial claims and integrates adaptive tools into his workflow, which supports the first part of the fact. Source [5] describes Hurley as explaining how digital benchmarking is changing claims assessment and identifies him as a go-to resource for digital adaptation, supporting the second part of the fact. Together, these sources sufficiently and accurately support the claim that Hurley specialises in complex industrial loss adjustment and is noted for integrating adaptive methodologies and digital benchmarking tools.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "such as Morph,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [5] explicitly mentions that Brian Hurley refers to staying current with tools like Morph, which directly supports the fact that he is associated with or mentions 'Morph.' Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "into his workflow.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Brian Hurley has 'continually integrated adaptive tools into his workflow.' This directly supports the fact under verification, as it confirms that he incorporates such tools into his workflow. The citation is both accurate and sufficient for this specific fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "He authored an internal guide on adaptive claims processes that has improved team efficiency and was recently recognised as a 'Rising Star' within the firm.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Brian Hurley authored an internal guide on adaptive claims processes that has already improved team efficiency. Source [3] confirms that he was recently named a 'Rising Star' at Flores Group. Together, these two sources directly support all components of the fact: authorship of the guide, its impact on efficiency, and his recognition as a 'Rising Star'. There are no contradictions or unsupported elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Hurley is an active member of the Lauraport Running Society,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Brian Hurley is an active member of the Lauraport Running Society and regularly participates in charity marathons. This directly supports the fact as written, with no missing or contradictory elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "regularly participating in charity marathons",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Brian Hurley is an active member of the Lauraport Running Society and regularly participates in charity marathons. This directly supports the fact that he regularly participates in charity marathons, with no inference required.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "He also volunteers at a local STEM outreach program for secondary school students.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Brian Hurley volunteers at a local STEM outreach program for secondary school students. This directly matches the fact being verified, with no discrepancies or missing elements. The citation fully supports the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "he has a keen interest in collecting modern art and travel",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Brian Hurley has a side hobby of collecting modern art, and source [5] mentions his passion for travel. Together, these citations directly support both components of the fact \u2014 his interest in modern art and in travel. There are no contradictions or missing elements, and both sources are relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "and has highlighted the parallels between exploring new places and addressing challenging insurance cases.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Brian Hurley highlights his passion for travel and draws parallels between exploring new places and tackling challenging insurance cases. This directly supports the fact as written, with no missing or contradictory elements.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

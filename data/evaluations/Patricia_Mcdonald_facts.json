@@ -1,0 +1,229 @@
+{
+  "entity_id": "patricia_mcdonald",
+  "entity_name": "Patricia Mcdonald",
+  "evaluation_date": "2025-11-04T01:06:19.904351",
+  "total_facts": 13,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Patricia Mcdonald,",
+      "validated_sources": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/patricia-mcdonald-md",
+        "https://news.healthtimes.com/articles/front-line-innovation-hunter-inc",
+        "https://www.medimpactdaily.com/interviews/patricia-mcdonald-hunter-inc",
+        "https://beckincuniversity.edu/alumni/patricia-mcdonald-impact",
+        "https://www.wscommunityhealth.org/stories/patricia-mcdonald"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on November 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1969,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 55-year-old physician based in WS,",
+      "validated_sources": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/patricia-mcdonald-md",
+        "https://podcasts.healforward.org/episodes/dr-patricia-mcdonald-on-transforming-patient-care",
+        "https://www.medimpactdaily.com/interviews/patricia-mcdonald-hunter-inc",
+        "https://beckincuniversity.edu/alumni/patricia-mcdonald-impact",
+        "https://www.wscommunityhealth.org/stories/patricia-mcdonald"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "where she practices at Hunter Inc’s central hospital.",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/patricia-mcdonald-md",
+        "https://news.healthtimes.com/articles/front-line-innovation-hunter-inc",
+        "https://podcasts.healforward.org/episodes/dr-patricia-mcdonald-on-transforming-patient-care",
+        "https://www.wscommunityhealth.org/stories/patricia-mcdonald"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She earned a BS in Biomedical Sciences from Beck Inc University in 1991.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/patricia-mcdonald-md",
+        "https://beckincuniversity.edu/alumni/patricia-mcdonald-impact"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "At Hunter Inc,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/patricia-mcdonald-md",
+        "https://news.healthtimes.com/articles/front-line-innovation-hunter-inc",
+        "https://podcasts.healforward.org/episodes/dr-patricia-mcdonald-on-transforming-patient-care",
+        "https://www.medimpactdaily.com/interviews/patricia-mcdonald-hunter-inc",
+        "https://beckincuniversity.edu/alumni/patricia-mcdonald-impact"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Dr. Mcdonald has led initiatives to improve front-line healthcare service delivery,",
+      "validated_sources": [
+        2,
+        4,
+        7
+      ],
+      "source_urls": [
+        "https://news.healthtimes.com/articles/front-line-innovation-hunter-inc",
+        "https://podcasts.healforward.org/episodes/dr-patricia-mcdonald-on-transforming-patient-care",
+        "https://www.wscommunityhealth.org/stories/patricia-mcdonald"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "including piloting a telehealth outreach program and spearheading mobile health education for front-line staff.",
+      "validated_sources": [
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://hunterinc.com/blog/the-monetization-of-frontline-medicine",
+        "https://www.wscommunityhealth.org/stories/patricia-mcdonald"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "She has also coordinated community health drives and regional fundraisers supporting telemedicine education.",
+      "validated_sources": [
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.medimpactdaily.com/interviews/patricia-mcdonald-hunter-inc",
+        "https://www.wscommunityhealth.org/stories/patricia-mcdonald"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Her work includes developing strategies to monetize underutilized hospital services while focusing on transforming healthcare systems for efficiency and sustainability.",
+      "validated_sources": [
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://hunterinc.com/blog/the-monetization-of-frontline-medicine",
+        "https://podcasts.healforward.org/episodes/dr-patricia-mcdonald-on-transforming-patient-care",
+        "https://www.medimpactdaily.com/interviews/patricia-mcdonald-hunter-inc"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Dr. Mcdonald remains actively involved in alumni mentorship at her alma mater and regularly participates in local medical workshops.",
+      "validated_sources": [
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.medimpactdaily.com/interviews/patricia-mcdonald-hunter-inc",
+        "https://beckincuniversity.edu/alumni/patricia-mcdonald-impact"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Colleagues have noted her hands-on approach in adopting new healthcare technologies and implementing interdepartmental collaborations.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://news.healthtimes.com/articles/front-line-innovation-hunter-inc",
+        "https://hunterinc.com/blog/the-monetization-of-frontline-medicine"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/patricia-mcdonald-md",
+      "citation_number": 1,
+      "text": "I am Patricia Mcdonald, a dedicated physician at Hunter Inc's central hospital in WS. My professional journey began with a BS in Biomedical Sciences from Beck Inc University, which laid the foundation for my focus on innovative patient care. I am passionate about transforming healthcare delivery on the front-line and believe in empowering colleagues to implement monetizable clinical solutions. Outside of work, I enjoy mentoring young talent and participating in community health drives."
+    },
+    "2": {
+      "url": "https://news.healthtimes.com/articles/front-line-innovation-hunter-inc",
+      "citation_number": 2,
+      "text": "Dr. Patricia Mcdonald, hospital doctor at Hunter Inc in WS, has spearheaded several initiatives aimed at transforming service delivery on the front-line. Her hands-on approach and ability to quickly adapt to new healthcare technologies have significantly improved patient outcomes over the past year. Mcdonald credits her alma mater, Beck Inc University, for fostering her curiosity in biomedical research. Colleagues note her keen interest in digital health platforms that drive sustainable growth."
+    },
+    "3": {
+      "url": "https://hunterinc.com/blog/the-monetization-of-frontline-medicine",
+      "citation_number": 3,
+      "text": "Patricia Mcdonald, MD, from our hospital team, recently shared insights into how frontline medical staff can adopt transformative practices that also drive revenue. Drawing on her biomedical background and daily experiences in WS, Dr. Mcdonald emphasized that monetizing innovation doesn't detract from patient care—in fact, it often enhances it. She also highlighted the importance of interdepartmental collaboration and is currently piloting a new telehealth outreach initiative. Learn more about her strategies in our latest staff spotlight."
+    },
+    "4": {
+      "url": "https://podcasts.healforward.org/episodes/dr-patricia-mcdonald-on-transforming-patient-care",
+      "citation_number": 4,
+      "text": "On today's episode, we sit down with Dr. Patricia Mcdonald, a leading physician at Hunter Inc's hospital in WS. She discusses her journey from Beck Inc University to her current role, with a particular focus on transforming front-line healthcare into a more adaptable, monetizable model. Patricia shares anecdotes from her work on the outbreak response team, where she helped streamline critical protocols. Her pragmatic optimism and innovative spirit inspire both her peers and her patients."
+    },
+    "5": {
+      "url": "https://www.medimpactdaily.com/interviews/patricia-mcdonald-hunter-inc",
+      "citation_number": 5,
+      "text": "\"When I started at Hunter Inc, I knew I wanted to transform the front-line experience for both patients and staff,\" says Patricia Mcdonald, whose approach to holistic care is informed by her biomedical training. Residing and working in WS, she champions projects that seek to monetize underutilized hospital services. Mcdonald recently led a successful fundraiser for regional telemedicine education, reflecting her dedication to accessible, forward-thinking healthcare. She believes in continuous learning and regularly speaks at local medical workshops."
+    },
+    "6": {
+      "url": "https://beckincuniversity.edu/alumni/patricia-mcdonald-impact",
+      "citation_number": 6,
+      "text": "As an alumna of Beck Inc University, Dr. Patricia Mcdonald (Class of '91) has carved out a distinguished path as a physician at Hunter Inc. in WS. Now 55, she recalls her undergraduate years fondly, particularly her work in the university research labs, which fueled her passion for biomedical innovation. Her current focus is on transforming front-line delivery systems for better efficiency and sustainability. Dr. Mcdonald remains actively involved with the university's alumni mentorship programs."
+    },
+    "7": {
+      "url": "https://www.wscommunityhealth.org/stories/patricia-mcdonald",
+      "citation_number": 7,
+      "text": "Dr. Patricia Mcdonald has become a well-known figure in WS for her unwavering commitment to improving hospital operations at Hunter Inc. Beyond her hospital duties, she's frequently seen coordinating outreach events aimed at teaching families how to navigate modern healthcare. Her academic background in biomedical sciences is apparent in the way she approaches problem-solving—always seeking practical, transformative solutions. This year, Dr. Mcdonald launched a local initiative to increase front-line staff participation in mobile health education."
+    }
+  }
+}

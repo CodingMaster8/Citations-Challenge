@@ -1,0 +1,113 @@
+{
+  "entity_name": "Caitlin Strickland",
+  "evaluation_date": "2025-11-04T01:09:01.289953",
+  "total_facts": 12,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Caitlin Strickland,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention Caitlin Strickland by name and provide consistent biographical and professional details about her. Since the fact only consists of her name, the citations sufficiently confirm her existence and identity as described. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_003",
+      "fact": "1976,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources mention the year 1976 or provide any information that could confirm or relate to this date. The sources discuss Caitlin Strickland\u2019s professional background, education, and current work, but do not include any birth year, founding year, or other date references that could support the fact '1976,'. Therefore, the fact is not supported by the provided citations.",
+      "missing_support": [
+        "1976"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "She serves as a Nature Conservation Officer with Lee,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Caitlin Strickland is a 'dedicated Nature Conservation Officer with Lee, Christensen and Wade,' which directly supports the claim that she serves as a Nature Conservation Officer with Lee. The source provides clear and specific confirmation of her role and affiliation, matching the fact's content.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "where she has more than two decades of field experience.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Caitlin Strickland brings over two decades of field experience to her role as a Nature Conservation Officer. This directly supports the claim that she has more than two decades of field experience. The citation is specific and unambiguous, and no part of the fact is unsupported or contradicted.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Strickland holds a degree in Sports Science from Adams,",
+      "is_accurately_cited": false,
+      "reasoning": "Both cited sources mention that Caitlin Strickland earned a degree in Sports Science (or a Sports degree) from 'Adams, Harvey and Brown University.' However, the fact claims she holds a degree in Sports Science from 'Adams,' which is not the same as 'Adams, Harvey and Brown University.' The sources do not support the claim that the degree is from an institution simply called 'Adams.' Therefore, the fact is not accurately supported by the citations.",
+      "missing_support": [
+        "Degree specifically from 'Adams' (not 'Adams, Harvey and Brown University')"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Harvey and Brown University.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [3] explicitly state that Caitlin Strickland earned her degree from Adams, Harvey and Brown University. This directly supports the fact that she is associated with Harvey and Brown University. There are no contradictions or missing elements, and both citations consistently confirm the same educational institution.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "she manages habitat restoration projects,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] states that Caitlin Strickland has a proven track record in project management and has recently led habitat restoration efforts in the region. This directly supports the claim that she manages habitat restoration projects, as leading such efforts implies management responsibilities. The source provides sufficient and relevant evidence for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "oversees river ecosystem monitoring initiatives,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] states that Caitlin Strickland has been a driving force behind the implementation of a river ecosystem monitoring project. This directly supports the claim that she oversees river ecosystem monitoring initiatives, as being a driving force behind implementation implies a leadership or oversight role in such initiatives.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "and collaborates with regional stakeholders.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Caitlin Strickland has been invaluable for 'fostering collaboration with regional stakeholders.' This directly supports the claim that she collaborates with regional stakeholders. The wording in the source matches the fact closely, and no inference is required beyond what is plainly stated.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "She has led the integration of technology to streamline wildlife tracking efforts and has partnered with a regional university to develop conservation internships for students.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Caitlin Strickland described a project where integrating technology helped streamline wildlife tracking efforts, directly supporting the first part of the fact. It also mentions her collaboration with a regional university to develop hands-on conservation internships for students, which supports the second part. Both elements of the fact are clearly and directly supported by the cited source, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "Strickland also runs monthly public workshops and regularly documents local flora and fauna through photography.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Caitlin Strickland supports monthly public workshops aimed at increasing environmental awareness and that she is a keen photographer documenting local flora and fauna. These details directly support both components of the fact: her involvement in monthly workshops and her regular documentation of local flora and fauna through photography. The source provides sufficient and specific evidence for the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "She volunteers with local youth outdoor programs and enjoys hiking as well as native gardening in her leisure time.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Caitlin Strickland volunteers with local youth outdoor programs. Source [3] directly mentions that she enjoys hiking and experimenting with native gardening techniques. Together, these two sources fully support all elements of the fact: her volunteer work with youth outdoor programs, her enjoyment of hiking, and her interest in native gardening.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

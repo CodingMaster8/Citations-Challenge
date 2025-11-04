@@ -1,0 +1,90 @@
+{
+  "entity_name": "Olivia Monteiro",
+  "evaluation_date": "2025-11-04T01:09:26.167860",
+  "total_facts": 10,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a Professor at Garcia based in Casa Grande,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently describe Olivia Monteiro as a professor at Garcia and indicate that she is based in Casa Grande. Source [1] explicitly states she is a 'Professor at Garcia' and 'based in Casa Grande.' Source [4] confirms she is 'a professor at Garcia' and ties her work to Casa Grande. Source [5] also identifies her as 'currently teaching at Garcia,' which supports the professor role, though it does not mention Casa Grande directly. The combination of [1] and [4] fully supports both elements of the fact, and [5] provides corroborating context for her teaching position.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She holds a degree in Contatology from Gomes das Neves e Filhos University and resides at Conjunto de Machado.",
+      "is_accurately_cited": false,
+      "reasoning": "All three cited sources (1, 3, and 5) confirm that Olivia Monteiro earned a degree from Gomes das Neves e Filhos University, which supports the first part of the fact. However, none of the sources mention that she resides at Conjunto de Machado. Instead, sources [1] and [3] explicitly state that she is based in Casa Grande. Therefore, the residence detail is unsupported and contradicted by the citations.",
+      "missing_support": [
+        "Residence at Conjunto de Machado"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "At Garcia,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) explicitly state that Olivia Monteiro is affiliated with or teaches at Garcia, confirming the portion of the fact that places her at that institution. Each source consistently identifies her as a professor or educator at Garcia, with no contradictions. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Monteiro is known for integrating architectural perspectives into her coursework,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly describe Olivia Monteiro as incorporating architectural or design thinking into her teaching. Source [1] mentions her 'reputation for integrating architectural thinking into her curriculum.' Source [2] notes that she 'combines elements of architectural theory' in her lectures. Source [3] states she 'developed unique cross-disciplinary modules that blend her interests in architecture with educational theory.' Source [5] says she 'has built a reputation for introducing architectural perspectives into standard curricula.' These statements directly support the claim that she is known for integrating architectural perspectives into her coursework. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "including the development of cross-disciplinary modules and an elective on sustainable design thinking.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Olivia Monteiro developed unique cross-disciplinary modules blending architecture and educational theory, directly supporting the first part of the fact. Source [4] confirms that she recently launched an elective course on sustainable design thinking, supporting the second part. Together, these sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She regularly organizes student-led workshops and interactive lectures that combine architectural theory with educational concepts.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Olivia Monteiro regularly organizes workshops that encourage student-led initiatives, directly supporting the 'regularly organizes student-led workshops' portion of the fact. Source [2] describes her design of interactive lectures that combine elements of architectural theory, which supports the 'interactive lectures that combine architectural theory with educational concepts' portion. Together, the two sources fully substantiate the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Monteiro has received the Innovator in Education Award for 2024 in recognition of her creative work at Garcia.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Casa Grande's Olivia Monteiro recently received the Innovator in Education Award for 2024, thanks to her creative work at Garcia. This directly supports all elements of the fact: the award name, the year (2024), the recipient (Olivia Monteiro), and the reason (creative work at Garcia). There are no discrepancies or missing details relative to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "She also mentors young educators and participates in professional networks such as Educators Unite,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Olivia Monteiro mentors young educators, directly supporting the mentorship portion of the fact. Source [5] confirms her participation in the professional network Educators Unite, satisfying the second part of the claim. Source [1] generally mentions her involvement in professional networks focused on educational innovation, which is consistent with the claim but not necessary to verify it. Together, these sources accurately and sufficiently support both elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "focusing on educational innovation.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Olivia Monteiro is actively involved in professional networks focused on educational innovation. This directly supports the claim that she is focusing on educational innovation. The evidence is clear and specific, with no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "Monteiro volunteers with a local urban gardening project and enjoys activities such as hiking the Cerro Verde trails and sketching local architecture.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Olivia Monteiro volunteers with a local urban gardening project, directly supporting the first part of the fact. Source [5] clearly mentions that she enjoys hiking the Cerro Verde trails and sketching local architecture, supporting the second part. Together, these two sources fully substantiate all elements of the fact, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entity_name": "Samantha Dennis",
+  "evaluation_date": "2025-11-04T01:07:19.279604",
+  "total_facts": 9,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a chemical engineer based in Pollardton,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly identify Samantha Dennis as a chemical engineer and associate her with Pollardton. Source [2] describes her as a seasoned chemical engineer and mentions her hiking the Pollardton trails, implying she is based there. Source [5] directly states she is a chemical engineer at Cooke and Sons in Pollardton. Together, these citations accurately and sufficiently support the claim that she is a chemical engineer based in Pollardton.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Dennis holds a BS in Leisure from Myers-King University.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Samantha Dennis holds a BS in Leisure from Myers-King University, directly confirming both the degree type and the institution. Source [4] supports this by noting that her background started in leisure studies at Myers-King University, which aligns with the claim though it is phrased less formally. Together, these citations sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "she is recognized for her expertise in integrating mesh technology within chemical processes and has consulted on large-scale industrial projects in the region.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Samantha Dennis is recognized for her innovative approach to integrating mesh technology within chemical processes, directly supporting the first part of the fact. Source [3] reinforces this recognition by describing her as widely respected for her expertise in mesh integration and adds that she is often called upon to consult on large-scale industrial projects across the region, which supports the second part of the fact. Together, the two sources fully substantiate the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She recently led a sustainability initiative that reduced plant waste by 12% and delivered a keynote at the MY Business Leadership Summit.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Samantha Dennis spearheaded a sustainability initiative that reduced plant waste by 12%, directly supporting the first part of the fact. Source [3] clearly notes that she delivered a keynote at the MY Business Leadership Summit, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Her work emphasizes process optimization and business-focused engineering solutions,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] describes Samantha Dennis as having a deep interest in business-focused solutions that bridge the gap between the lab and the boardroom, directly supporting the 'business-focused engineering solutions' portion of the fact. Source [3] reinforces this by noting her commitment to redefining workflows in favor of agile, business-focused solutions. Source [4] explicitly mentions her passion for bringing business-focused engineering solutions to fruition and her advocacy for integrating mesh design principles into process optimization, which directly supports the 'process optimization' element. Together, these sources sufficiently and accurately support the claim that her work emphasizes process optimization and business-focused engineering solutions.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "and she is involved in an ongoing research collaboration with the Central MY Science Institute.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Samantha Dennis mentioned her ongoing research collaboration with the Central MY Science Institute. This directly supports the claim that she is involved in such a collaboration. There are no discrepancies or missing elements between the fact and the cited source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Dennis volunteers with a local STEM mentorship program and pursues ceramics as a creative outlet.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Samantha Dennis volunteers with a local STEM mentorship program, directly supporting the first part of the fact. Source [5] clearly mentions that she has recently picked up ceramics as a creative outlet, supporting the second part. Together, the two sources fully and accurately substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "She is also known for hiking local trails in Pollardton with her rescue dog,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that when Samantha Dennis isn\u2019t working, she can be found hiking the Pollardton trails with her rescue dog, Tilly. This directly supports the claim that she is known for hiking local trails in Pollardton with her rescue dog. All elements of the fact\u2014the activity (hiking), the location (Pollardton), and the presence of a rescue dog\u2014are clearly supported by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "Tilly.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Samantha Dennis hikes the Pollardton trails with her rescue dog, Tilly. This directly supports the fact that 'Tilly' is associated with Samantha Dennis, confirming the accuracy of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

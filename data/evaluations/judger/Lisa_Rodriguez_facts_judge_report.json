@@ -1,0 +1,104 @@
+{
+  "entity_name": "Lisa Rodriguez",
+  "evaluation_date": "2025-11-04T01:08:07.704495",
+  "total_facts": 11,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Lisa Rodriguez,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 5, and 6) consistently identify Lisa Rodriguez as a professional working at Oneal PLC in Marcbury, Alabama, with a background in media from Hogan PLC University. Even though the fact itself is incomplete ('Lisa Rodriguez,'), the sources clearly confirm her identity and professional context, which aligns with the entity being verified. There are no contradictions among the sources, and all provide consistent biographical and professional details about Lisa Rodriguez.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a print production planner at Oneal PLC in Marcbury,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly identify Lisa Rodriguez as a print production planner at Oneal PLC located in Marcbury, Alabama. Source [1] describes her role and mentions her volunteer work in Marcbury, while source [5] directly states her title and location. Together, they fully support the fact without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She holds a Bachelor of Science in Media from Hogan PLC University and resides in Marcbury,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently state that Lisa Rodriguez earned a BS (Bachelor of Science) in Media from Hogan PLC University. Source [1] explicitly mentions she is a graduate of Hogan PLC University with a BS in Media. Sources [5] and [7] both confirm her background or degree in Media from Hogan PLC University. Regarding residence, [1] notes she volunteers with a local literacy program in Marcbury, AL, and [5] identifies her as being at Oneal PLC in Marcbury, Alabama, which reasonably supports that she resides there. Therefore, the fact is fully supported by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "With over 15 years of experience,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Lisa Rodriguez brings over 15 years of experience, which directly supports the fact. There is no contradiction or missing detail relevant to the claim, and the citation fully substantiates the statement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Rodriguez coordinates production schedules and leads initiatives to optimize print production efficiency and quality.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Lisa Rodriguez coordinates production schedules to maximize efficiency and ensure top-quality results, which directly supports the claim about coordinating schedules and optimizing efficiency and quality. It also mentions that she led an initiative to reduce waste by 20%, which supports the part about leading initiatives to improve production efficiency. Therefore, all elements of the fact are supported by the cited source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "including streamlining workflows and reducing waste by 20%.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Lisa Rodriguez is passionate about streamlining workflows and has recently led an initiative to reduce waste by 20%. This directly supports both elements of the fact \u2014 streamlining workflows and reducing waste by 20%. The citation is specific and consistent with the fact statement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She has spearheaded a transition to eco-friendly materials and regularly sets quarterly workflow improvement goals for her team.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Lisa Rodriguez 'spearheaded a recent transition to eco-friendly materials,' directly supporting the first part of the fact. Source [5] includes a direct quote from Lisa saying she sets a goal every quarter to streamline at least one workflow, which supports the claim that she regularly sets quarterly workflow improvement goals for her team. Both parts of the fact are clearly and directly supported by the cited sources, and there are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Rodriguez is currently pursuing a Six Sigma Green Belt certification and has served as a panelist for the Chamber\u2019s Quality in Print seminar series.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Lisa Rodriguez is currently studying for a Six Sigma Green Belt certification, directly supporting the first part of the fact. Source [6] clearly mentions that she has been on the panel for the Chamber\u2019s Quality in Print seminar series, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She mentors junior staff in operations management and teaches weekend photography workshops at the local community center.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Lisa Rodriguez mentors junior staff interested in operational management, directly supporting the first part of the fact. Source [6] clearly mentions that she teaches weekend photography workshops at the local community center, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Additionally,",
+      "is_accurately_cited": false,
+      "reasoning": "The fact statement 'Additionally,' is incomplete and does not present any verifiable claim or information about Lisa Rodriguez. Therefore, it cannot be evaluated for accuracy or citation support. While the cited sources [2]-[6] contain detailed information about Lisa Rodriguez\u2019s professional background, education, and activities, none of them can be said to support this fragmentary statement.",
+      "missing_support": [
+        "The fact does not contain any substantive claim to verify."
+      ],
+      "excess_citations": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Rodriguez volunteers with a local literacy program and gives guest lectures at Hogan PLC University.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Lisa Rodriguez volunteers with a local literacy program in Marcbury, AL, directly supporting the first part of the fact. Source [7] clearly mentions that she regularly returns to Hogan PLC University for guest lectures, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or missing details relevant to the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "entity_name": "Lu\u00edsa Jesus",
+  "evaluation_date": "2025-11-04T01:07:47.696259",
+  "total_facts": 10,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_005",
+      "fact": "is a quality manager at Fonseca Le\u00e3o - ME",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 3, 5, and 6) explicitly identify Lu\u00edsa Jesus as the 'gestora de qualidade' (quality manager) or as responsible for the quality sector at Fonseca Le\u00e3o - ME. These statements directly confirm her role and the company name, fully supporting the fact. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where she has worked since 2021.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Lu\u00edsa Jesus has been at Fonseca Le\u00e3o - ME since 2021 ('estou desde 2021 na Fonseca Le\u00e3o - ME'). This directly supports the claim about where she has worked since that year. The source clearly identifies both the organization and the start date, providing sufficient and accurate support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "She holds a degree in Maitre from Universidade Sousa Camargo S.A. and is currently pursuing a postgraduate degree in Industrial Management.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Lu\u00edsa Jesus is 'Graduada em Maitre pela Universidade Sousa Camargo S.A.', confirming her degree. Source [6] repeats this and further adds that she 'atualmente cursa uma p\u00f3s-gradua\u00e7\u00e3o em Gest\u00e3o Industrial', which directly supports the claim that she is pursuing a postgraduate degree in Industrial Management. Both parts of the fact are clearly and directly supported by the cited sources, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "Lu\u00edsa gained experience in the consultancy sector.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Lu\u00edsa Jesus had previous experience ('passagens anteriores') in the consultancy sector. This directly supports the claim that she gained experience in that sector. The information is clear and unambiguous, and no part of the fact is unsupported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "She is responsible for leading initiatives to improve internal processes,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Lu\u00edsa Jesus 'lidera projetos de moderniza\u00e7\u00e3o nos processos internos', which directly supports that she leads initiatives to improve internal processes. Source [1] mentions her focus on 'melhoria cont\u00ednua dos processos', reinforcing her responsibility in process improvement. Source [2] describes her as responsible for the quality sector and involved in initiatives to improve integration and efficiency, which aligns with leading internal process improvement efforts. Source [6] also notes that she leads the quality sector and promotes adaptations for process sustainability, further supporting the claim. All cited sources consistently support the fact without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "implement ISO standards",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Lu\u00edsa Jesus works with continuous process improvement and the implementation of ISO standards. This directly supports the fact that she implements ISO standards, with no missing or contradictory information.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "and coordinate internal training projects aimed at team development.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Lu\u00edsa Jesus 'j\u00e1 coordenou projetos de treinamento interno voltados \u00e0 capacita\u00e7\u00e3o de equipes,' which directly supports the claim that she coordinates internal training projects aimed at team development. The phrasing in the source aligns closely with the fact, confirming both the coordination role and the focus on team development. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "she has overseen projects that have reduced nonconformities by over 20% and introduced digital document management to streamline operations.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Lu\u00edsa Jesus, as quality manager, has led modernization projects since taking her position. It also reports that continuous training has reduced nonconformities by more than 20% and that digital document management was a major recent improvement. These details directly support both parts of the fact: the reduction of nonconformities by over 20% and the introduction of digital document management to streamline operations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Lu\u00edsa has also earned a Six Sigma Yellow Belt certification and led efforts in integrating departments and facilitating real-time audit processes through digital tools.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Lu\u00edsa Jesus recently earned a Six Sigma Yellow Belt certification, directly supporting the first part of the fact. Source [2] describes her leadership in initiatives to facilitate integration between departments and the use of digital tools to enable real-time audit tracking, which supports the second part of the fact. Together, the two sources fully substantiate the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Lu\u00edsa volunteers in programs that support young people entering the local job market and participates in industry innovation groups in GD.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Lu\u00edsa Jesus is a volunteer in programs for the insertion of young people into the local job market, directly supporting the first part of the fact. Source [2] confirms that she participates in groups discussing innovation in the national industry, which supports the second part of the fact about her participation in industry innovation groups. Although the fact mentions 'in GD' and the sources refer to 'national industry' rather than a specific region, the overall claim is sufficiently supported by the cited sources.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

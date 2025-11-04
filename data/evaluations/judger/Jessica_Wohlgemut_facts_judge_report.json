@@ -1,0 +1,80 @@
+{
+  "entity_name": "Jessica Wohlgemut",
+  "evaluation_date": "2025-11-04T01:08:56.157303",
+  "total_facts": 9,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Jessica Wohlgemut,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention Jessica Wohlgemut by name and provide consistent contextual details about her role, education, and activities. Since the fact to verify only consists of her name, the citations sufficiently confirm her existence and identity as presented. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 34-year-old Pfleger employed at Weihmann in Neustrelitz,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently describe Jessica Wohlgemut as a Pfleger at Weihmann in Neustrelitz. Source [3] explicitly states that she is 34 years old, confirming the age component. Sources [1] and [2] both confirm her employment role and location. There are no contradictions among the sources, and together they fully support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Wohlgemut holds a Bachelor of Science in Pilot Studies from Gehringer Trubin e.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [4] explicitly state that Jessica Wohlgemut holds a Bachelor of Science (BS) in Pilot Studies (or Pilot) from Gehringer Trubin e.V. University. The minor truncation in the fact ('Gehringer Trubin e.') still clearly refers to the same institution mentioned in the sources. Therefore, the citations accurately and sufficiently support the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "University.",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention that Jessica Wohlgemut studied at or holds a degree from Gehringer Trubin e.V. University. This directly supports the fact that she is associated with a university, satisfying the claim. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "At Weihmann,",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention that Jessica Wohlgemut works at or is associated with Weihmann in Neustrelitz. Each source refers to her role as a Pfleger or staff member at Weihmann, confirming her employment or activity there. Therefore, the fact 'At Weihmann,' is accurately supported by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "she is known for implementing technology integration within her unit and facilitating workshops aimed at optimizing care routines.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source explicitly states that Jessica Wohlgemut is known for spearheading technology integration within her unit and that she facilitates workshops aimed at de-engineering everyday routines for greater efficiency. These details directly support both components of the fact: her role in technology integration and her facilitation of workshops to optimize care routines. The phrasing in the source aligns closely with the claim, and no part of the fact extends beyond what is supported.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "She has initiated projects such as a patient feedback system to support continual improvement in healthcare delivery.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Jessica Wohlgemut has facilitated a new patient feedback system that helps the team quickly identify areas for improvement. This directly supports the claim that she initiated a project (the patient feedback system) aimed at continual improvement in healthcare delivery. The wording 'facilitated' aligns closely with 'initiated' in this context, and the purpose of the system matches the described goal of supporting continual improvement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Wohlgemut is a certified facilitator and has worked on improving communication between patients and caregivers.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Jessica Wohlgemut is a certified facilitator and that she has championed several initiatives to improve communication between patients and caregivers. Both elements of the fact are directly supported by the cited text, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "she is involved with a local coding club and enjoys hiking in the Mecklenburger Seenplatte.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Jessica Wohlgemut enjoys hiking in the Mecklenburger Seenplatte, directly supporting the second part of the fact. Source [4] clearly mentions that she volunteers at a local coding club, teaching kids the basics of automation, which supports the first part of the fact. Together, these two sources fully and accurately substantiate both elements of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "entity_id": "gail_cook",
+  "entity_name": "Gail Cook",
+  "evaluation_date": "2025-11-04T01:06:33.597386",
+  "total_facts": 29,
+  "verified_facts": 18,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Gail Cook,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born June 13,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1962,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a seismic interpreter at Collins,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic",
+        "https://blog.chd-geo.com/embrace-modern-approaches-cook",
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis",
+        "https://www.energyinsightnews.com/interview/gail-cook-seismic-interpretation-insights",
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Henderson and Davis,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic",
+        "https://blog.chd-geo.com/embrace-modern-approaches-cook",
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis",
+        "https://www.energyinsightnews.com/interview/gail-cook-seismic-interpretation-insights",
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "currently residing in Darrenshire,",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic",
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis",
+        "https://www.energyinsightnews.com/interview/gail-cook-seismic-interpretation-insights",
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Delaware,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Germany.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She holds a Bachelor of Science from Strong,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Kim and Brown University,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic",
+        "https://blog.chd-geo.com/embrace-modern-approaches-cook",
+        "https://podcasts.geophysictoday.com/episode94-revolutionizing-seismic-interpretation-gail-cook",
+        "https://www.energyinsightnews.com/interview/gail-cook-seismic-interpretation-insights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "with concentrations in both geosciences and psychiatric sciences.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "With over thirty years of experience in seismic interpretation,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Cook has been recognized for her role in centralizing geophysical data systems and implementing cloud-based tools for subsurface mapping at her firm.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.chd-geo.com/embrace-modern-approaches-cook",
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She has led company-wide training sessions and contributed to the adoption of advanced data centralization practices,",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://blog.chd-geo.com/embrace-modern-approaches-cook",
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis",
+        "https://podcasts.geophysictoday.com/episode94-revolutionizing-seismic-interpretation-gail-cook",
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "facilitating improved collaboration and decision-making.",
+      "validated_sources": [
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://blog.chd-geo.com/embrace-modern-approaches-cook",
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis",
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Originally from the Midwest,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Cook relocated to Darrenshire more than a decade ago to pursue work in energy exploration.",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis",
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "She regularly speaks at engineering conferences,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "mentors new hires,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "and contributes to geological journals.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "Outside her professional activities,",
+      "validated_sources": [
+        1,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic",
+        "https://podcasts.geophysictoday.com/episode94-revolutionizing-seismic-interpretation-gail-cook",
+        "https://www.energyinsightnews.com/interview/gail-cook-seismic-interpretation-insights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "Cook volunteers for STEM mentorship programs,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "is active in local geology clubs,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/gailcook-seismic"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_024",
+      "claim": "and enjoys landscape photography and birdwatching in nearby state parks.",
+      "validated_sources": [
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://podcasts.geophysictoday.com/episode94-revolutionizing-seismic-interpretation-gail-cook",
+        "https://www.energyinsightnews.com/interview/gail-cook-seismic-interpretation-insights"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_025",
+      "claim": "Cook may be contacted at 26329 Wilson Station Suite 646,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_026",
+      "claim": "Hunterburgh,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_027",
+      "claim": "VI 68598,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_028",
+      "claim": "by phone at 687-220-9059,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_029",
+      "claim": "or by email at dakotaprice@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/gailcook-seismic",
+      "citation_number": 1,
+      "text": "Gail Cook is a seasoned seismic interpreter at Collins, Henderson and Davis, currently based in Darrenshire, Delaware. She graduated with a Bachelor of Science from Strong, Kim and Brown University, and has built a reputation for her keen eye in subsurface analysis. Gail is passionate about revolutionizing traditional approaches through advanced data centralization tools, frequently integrating new tech into her workflow. Outside the office, she is actively involved in local geology clubs and volunteers for STEM mentorship programs to support aspiring scientists."
+    },
+    "2": {
+      "url": "https://blog.chd-geo.com/embrace-modern-approaches-cook",
+      "citation_number": 2,
+      "text": "In our latest post, Gail Cook discusses how embracing innovation has transformed her work as a seismic interpreter at Collins, Henderson and Davis. Her commitment to centralized data practices ensures more efficient project collaboration, a value she brings from her educational background at Strong, Kim and Brown University. Gail recently spearheaded a company-wide training session on adopting cloud-based tools for subsurface mapping. Her leadership has been instrumental in maintaining our team's reputation for accuracy and agility."
+    },
+    "3": {
+      "url": "https://www.delawareobserver.com/business/profile-gail-cook-collins-henderson-davis",
+      "citation_number": 3,
+      "text": "The seismic interpretation sector in Delaware owes much of its progress to leaders like Gail Cook of Collins, Henderson and Davis. With over three decades in the industry, she has played an integral role in centralizing geophysical data systems, helping streamline decision-making processes for clients. Originally from the Midwest, Gail moved to Darrenshire to pursue innovative opportunities in energy exploration and now mentors new hires within her firm. She regularly speaks at local engineering conferences, encouraging others to embrace evolving technologies."
+    },
+    "4": {
+      "url": "https://podcasts.geophysictoday.com/episode94-revolutionizing-seismic-interpretation-gail-cook",
+      "citation_number": 4,
+      "text": "\"The key to progress is never being comfortable with routine,\" shares Gail Cook on this week’s episode. During her conversation with host Samuel Lee, Gail digs into her journey from Strong, Kim and Brown University to her pivotal role at Collins, Henderson and Davis. She emphasizes her commitment to centralized data management, noting how it improved her team’s agility and client service. The episode wraps with Gail mentioning her side hobby: landscape photography, which she says sharpens her observational skills in both work and life."
+    },
+    "5": {
+      "url": "https://www.energyinsightnews.com/interview/gail-cook-seismic-interpretation-insights",
+      "citation_number": 5,
+      "text": "\"Seismic data tells a story if you know how to read between the lines,\" explains Gail Cook, aged 63, in our latest interview series highlighting industry veterans. Based in Darrenshire and currently serving at Collins, Henderson and Davis, Cook has fostered a culture that encourages teams to embrace next-generation tools for subsurface analysis. She credits her foundation from Strong, Kim and Brown University for instilling her analytical approach. When not busy at work, Gail enjoys birdwatching in the nearby state parks."
+    },
+    "6": {
+      "url": "https://profiles.de-delaware.org/gail-cook-collins-henderson-davis",
+      "citation_number": 6,
+      "text": "Gail Cook, seismic interpreter at Collins, Henderson and Davis, is known among her colleagues for her innovative mindset and collaborative spirit. Having relocated to Darrenshire over a decade ago, she has since been recognized for her efforts to revolutionize internal data-sharing practices. Gail’s formal education includes an undergraduate degree in psychiatric sciences, which she believes gives her a unique perspective on team communication and problem-solving. She is also a frequent contributor to geological journals."
+    }
+  }
+}

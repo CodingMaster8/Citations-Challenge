@@ -1,0 +1,124 @@
+{
+  "entity_name": "Prof. Fedor Zahn",
+  "evaluation_date": "2025-11-04T01:09:03.857490",
+  "total_facts": 14,
+  "accurately_cited": 13,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is 26 years old and is currently based in Rudolstadt,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Prof. Fedor Zahn is 'now 26' and 'based in Rudolstadt.' Both elements of the fact\u2014the age and the current location\u2014are directly supported by the text. There are no contradictions or missing details relevant to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "He works as an Erzieher at M\u00fclichen GmbH,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently describe Prof. Fedor Zahn as working at M\u00fclichen GmbH in an educational capacity. Source [1] explicitly states he works as an Erzieher at M\u00fclichen GmbH in Rudolstadt. Source [3] refers to him as an educator at M\u00fclichen GmbH, which aligns with the role of an Erzieher. Source [4] confirms his professional activity at M\u00fclichen GmbH in Rudolstadt, and [5] again directly identifies him as an Erzieher at M\u00fclichen GmbH. Together, these sources provide clear, direct, and consistent support for the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "where he has introduced projects such as a unique incubator initiative for young learners and a 'Mini Makers' workshop.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Prof. Fedor Zahn introduced a unique incubator project for young learners, directly supporting the first part of the fact. Source [3] confirms that he spearheaded a 'Mini Makers' workshop, supporting the second part. Both elements of the fact are clearly and directly supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Zahn completed his BS in Bankkaufmann at Walter M\u00f6chlichen GmbH & Co. KG University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [7] explicitly state that Fedor Zahn completed or is an alumnus of Walter M\u00f6chlichen GmbH & Co. KG University and that his program was in Bankkaufmann. These details directly support the claim that he completed his BS in Bankkaufmann at that university. There are no contradictions or missing elements in the citations relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "where he also founded the institution\u2019s first interdepartmental debate club and remains active in the alumni network.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [7] explicitly states that Fedor Zahn founded the university\u2019s first interdepartmental debate club and that he maintains close ties with the alumni network, regularly mentoring current students. These statements directly support both parts of the fact without contradiction or omission.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Bringing his background in finance to early childhood education,",
+      "is_accurately_cited": true,
+      "reasoning": "Multiple cited sources explicitly describe Prof. Fedor Zahn as having a background in finance or banking and applying that experience to his work in early childhood education. Source [1] notes he completed a BS in Bankkaufmann and combines his financial education with early childhood development. Source [3] mentions his degree in banking and his current role as an educator. Source [4] directly states he transitioned from banking studies to early childhood education and blends his financial background with educational strategies. Source [5] reiterates his finance-focused university background and current work as an Erzieher. Source [6] references his roots in finance and his initiatives in early learning centers. Together, these sources consistently support the claim that he brings his finance background to early childhood education.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Zahn has launched partnerships between local businesses and early learning centers,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Prof. Fedor Zahn launched a new partnership between local businesses and early learning centers. This directly supports the claim that he has launched such partnerships. The source also provides contextual details about his community engagement and the program\u2019s focus, which further corroborate the fact. There are no contradictions or missing elements relative to the stated fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "as well as a peer mentorship program for educators at M\u00fclichen GmbH.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Prof. Fedor Zahn discussed launching a peer mentorship program for fellow educators at M\u00fclichen GmbH. This directly supports the claim that he was involved in a peer mentorship program for educators at that organization. The source clearly connects both the program and the institution, leaving no missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "He conducts bi-monthly discussion circles for parents and staff,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Prof. Fedor Zahn organizes bi-monthly discussion circles for parents and staff. This directly supports the claim without requiring inference. The frequency ('bi-monthly') and the participants ('parents and staff') are both clearly mentioned, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "organizes community youth programs,",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources describe Prof. Fedor Zahn as leading or organizing initiatives involving children and community engagement. Source [3] mentions that he spearheaded a 'Mini Makers' workshop for preschoolers, which qualifies as a youth program. Source [6] further supports this by noting his launch of a partnership between local businesses and early learning centers, focusing on developing practical skills among children. Together, these sources substantiate that he organizes community youth programs.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "and has overseen the integration of technology into classroom activities.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [5] mentions that Prof. Fedor Zahn has an interest in integrating technology in the classroom, but it does not state that he has overseen or implemented such integration. The fact claims active oversight of technology integration, which is stronger than merely having an interest. Therefore, the citation does not sufficiently support the fact.",
+      "missing_support": [
+        "Evidence that Prof. Fedor Zahn has overseen or managed the integration of technology into classroom activities"
+      ],
+      "excess_citations": [
+        5
+      ]
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Zahn is fluent in German and English,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Fedor Zahn is fluent in both German and English. This directly supports the fact without requiring inference. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "holds a certification in emotional intelligence",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Prof. Fedor Zahn completed a certification in emotional intelligence last year. This directly supports the claim that he holds such a certification. The source clearly attributes the certification to Zahn and provides temporal context, confirming the fact without ambiguity.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "and often incorporates local nature walks into the curriculum.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Prof. Fedor Zahn, described as an outdoor enthusiast, often incorporates local nature walks into the curriculum. This directly supports the fact without requiring inference or additional context.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

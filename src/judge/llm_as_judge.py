@@ -1,5 +1,6 @@
 """Write an eval script that uses LLM-as-judge to review how accurate the footnotes are and track your progress."""
 import json
+import asyncio
 from pathlib import Path
 from typing import Dict, List
 from datetime import datetime as dt
@@ -114,10 +115,10 @@ async def evaluate_entity_citations(
     }
     
     # Evaluate each fact
-    results = []
+    tasks = []
     for fact_data in facts:
         if fact_data['verification_status'] == 'verified':
-            result = await llm_judge(
+            task = await llm_judge(
                 llm=llm,
                 fact=fact_data['claim'],
                 fact_id=fact_data['fact_id'],
@@ -125,7 +126,8 @@ async def evaluate_entity_citations(
                 citation_to_source=citation_to_source,
                 original_facts=original_facts
             )
-            results.append(result)
+            tasks.append(task)
+    results = await asyncio.gather(*tasks)
     
     # Calculate metrics
     accurately_cited = sum(1 for r in results if r.is_accurately_cited)
@@ -141,23 +143,52 @@ async def evaluate_entity_citations(
     return report
 
 
-async def run_evaluation(evaluation_folder: str, llm: Runnable) -> List[EvaluationReport]:
-    """Run evaluation on all entity files in the folder."""
-    eval_path = Path(evaluation_folder)
+async def run_evaluation(evaluation_folder: str, llm: Runnable, batch_size: int = 10) -> List[EvaluationReport]:
+    """Run evaluation on all entity files in the folder in batches."""
     
-    reports = []
-    for eval_file in eval_path.glob("*_facts.json"):
-        print(f"Evaluating {eval_file.name}...")
+    eval_path = Path(evaluation_folder)
+    eval_files = list(eval_path.glob("*_facts.json"))
+    
+    print(f"Found {len(eval_files)} files to evaluate")
+    
+    # Create tasks for all files
+    async def process_file(eval_file):
         report = await evaluate_entity_citations(str(eval_file), llm)
-        reports.append(report)
         
         # Save individual report
         output_file = eval_path / "judger" / f"{eval_file.stem}_judge_report.json"
-        if output_file.parent.exists() is False:
+        if not output_file.parent.exists():
             output_file.parent.mkdir(parents=True, exist_ok=True)
         with open(output_file, 'w') as f:
             json.dump(report.model_dump(), f, indent=2)
         
-        print(f"  Accuracy: {report.accurately_cited}/{report.total_facts}")
+        print(f"  {eval_file.name} - Accuracy: {report.accurately_cited}/{report.total_facts}")
+        return report
     
-    return reports
+    # Process files in batches
+    successful_reports = []
+    failed = []
+    
+    for i in range(0, len(eval_files), batch_size):
+        batch = eval_files[i:i + batch_size]
+                
+        reports = await asyncio.gather(
+            *[process_file(eval_file) for eval_file in batch],
+            return_exceptions=True
+        )
+        
+        # Separate successful and failed
+        for report in reports:
+            if isinstance(report, Exception):
+                failed.append(report)
+            else:
+                successful_reports.append(report)
+    
+    if failed:
+        print(f"\nFailed evaluations: {len(failed)}")
+        for error in failed:
+            print(f"  - {error}")
+    
+    print(f"\nTotal successful: {len(successful_reports)}/{len(eval_files)}")
+    
+    return successful_reports

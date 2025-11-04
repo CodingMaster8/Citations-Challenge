@@ -1,0 +1,251 @@
+{
+  "entity_id": "caitlin_strickland",
+  "entity_name": "Caitlin Strickland",
+  "evaluation_date": "2025-11-04T01:06:12.350816",
+  "total_facts": 22,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Caitlin Strickland,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg",
+        "https://blog.lcwconservation.com/collaboration-with-caitlin-strickland/",
+        "https://ellisbergdailynews.com/news/2024/05/12/meet-your-local-nature-conservation-officer",
+        "https://naturetalkspodcast.com/episodes/restoration-in-ellisberg-caitlin-strickland"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 15,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1976,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg",
+        "https://blog.lcwconservation.com/collaboration-with-caitlin-strickland/",
+        "https://ellisbergdailynews.com/news/2024/05/12/meet-your-local-nature-conservation-officer",
+        "https://naturetalkspodcast.com/episodes/restoration-in-ellisberg-caitlin-strickland"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is 49 years old and resides in Ellisberg,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "GE,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "at 90936 Kelsey Radial,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "South Denise,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "MS 72664.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She serves as a Nature Conservation Officer with Lee,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Christensen and Wade,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "where she has more than two decades of field experience.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Strickland holds a degree in Sports Science from Adams,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg",
+        "https://ellisbergdailynews.com/news/2024/05/12/meet-your-local-nature-conservation-officer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Harvey and Brown University.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg",
+        "https://ellisbergdailynews.com/news/2024/05/12/meet-your-local-nature-conservation-officer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "In her role,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "she manages habitat restoration projects,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "oversees river ecosystem monitoring initiatives,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.lcwconservation.com/collaboration-with-caitlin-strickland/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "and collaborates with regional stakeholders.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.lcwconservation.com/collaboration-with-caitlin-strickland/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "She has led the integration of technology to streamline wildlife tracking efforts and has partnered with a regional university to develop conservation internships for students.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://naturetalkspodcast.com/episodes/restoration-in-ellisberg-caitlin-strickland"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Based in Ellisberg,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Strickland also runs monthly public workshops and regularly documents local flora and fauna through photography.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.lcwconservation.com/collaboration-with-caitlin-strickland/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "She volunteers with local youth outdoor programs and enjoys hiking as well as native gardening in her leisure time.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/caitlin-strickland-ellisberg",
+        "https://ellisbergdailynews.com/news/2024/05/12/meet-your-local-nature-conservation-officer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "She can be contacted at (339)683-7929x57716 or fsilva@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/caitlin-strickland-ellisberg",
+      "citation_number": 1,
+      "text": "As a dedicated Nature Conservation Officer with Lee, Christensen and Wade, Caitlin Strickland brings over two decades of field experience to the role. Based in Ellisberg, Caitlin has a proven track record in project management and has recently led habitat restoration efforts in the region. Her academic background in Sports Science from Adams, Harvey and Brown University allows her to approach conservation challenges with unique problem-solving skills. In her spare time, Caitlin volunteers with local youth outdoor programs and is passionate about enabling community-led conservation initiatives."
+    },
+    "2": {
+      "url": "https://blog.lcwconservation.com/collaboration-with-caitlin-strickland/",
+      "citation_number": 2,
+      "text": "Caitlin Strickland has been a driving force behind the implementation of our river ecosystem monitoring project this past year. Her knack for optimizing workflows and fostering collaboration with regional stakeholders has been invaluable. While working from Ellisberg, Caitlin also supports monthly public workshops aimed at increasing environmental awareness. In addition to her role at Lee, Christensen and Wade, she is a keen photographer, documenting local flora and fauna to raise awareness on social media."
+    },
+    "3": {
+      "url": "https://ellisbergdailynews.com/news/2024/05/12/meet-your-local-nature-conservation-officer",
+      "citation_number": 3,
+      "text": "At 49, Caitlin Strickland is well-regarded among Ellisberg residents as the go-to expert on conservation issues. After earning her Sports degree from Adams, Harvey and Brown University, Caitlin transitioned into environmental work, and now oversees several high-profile projects at Lee, Christensen and Wade. Community members praise her approachable manner and her ability to enable effective citizen science events. In her downtime, Caitlin enjoys hiking the nearby Borwell trails and experimenting with native gardening techniques at home."
+    },
+    "4": {
+      "url": "https://naturetalkspodcast.com/episodes/restoration-in-ellisberg-caitlin-strickland",
+      "citation_number": 4,
+      "text": "\"One of the most rewarding aspects of my job at Lee, Christensen and Wade,\" Caitlin Strickland explained, \"is seeing how small changes can optimize entire ecosystems.\" Speaking from her office in Ellisberg, Caitlin described a recent project where integrating technology helped streamline wildlife tracking efforts. Drawing on her background in sports studies, she emphasized the importance of teamwork when implementing new conservation strategies. Caitlin also mentioned her recent collaboration with a regional university to develop hands-on conservation internships for students."
+    }
+  }
+}

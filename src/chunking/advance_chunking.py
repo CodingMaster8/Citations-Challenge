@@ -59,7 +59,7 @@ def advance_chunk(text: str) -> ChunkOutput:
             working_text = working_text[:match.start()] + placeholder + working_text[match.end():]
     
     # Split by commas and dots
-    chunks = re.split(r'(?<=\.)', working_text)
+    chunks = re.split(r'(?<=[.,])', working_text)
     
     # Restore preserved patterns in each chunk
     restored_chunks = []

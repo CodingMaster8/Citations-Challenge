@@ -1,0 +1,252 @@
+{
+  "entity_id": "roger_le_georges",
+  "entity_name": "Roger Le Georges",
+  "evaluation_date": "2025-11-04T01:06:11.835001",
+  "total_facts": 21,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Roger Le Georges,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 9,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1967,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is an étanchéiste based in Sainte Thibaut,",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/roger-le-georges-765421ab/",
+        "https://www.garciaallain.com/blog/2024/benchmarking-best-practices-with-roger-le-georges",
+        "https://www.constructeursdufutur.gq/podcasts/roger-le-georges-travail-et-passion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "GQ,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "residing at 9,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "rue de Benoit,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "05554 Leclerc-sur-Launay.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He currently works at Garcia Allain S.A.,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/roger-le-georges-765421ab/",
+        "https://www.garciaallain.com/blog/2024/benchmarking-best-practices-with-roger-le-georges",
+        "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile",
+        "https://www.constructeursdufutur.gq/podcasts/roger-le-georges-travail-et-passion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "where he is known for implementing innovative waterproofing solutions and for his role as a senior étanchéiste.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/roger-le-georges-765421ab/",
+        "https://www.garciaallain.com/blog/2024/benchmarking-best-practices-with-roger-le-georges"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Roger studied technical drawing (dessinateur) at Faure S.A.R.L. University,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/roger-le-georges-765421ab/",
+        "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "an education that has informed his approach to construction and site operations.",
+      "validated_sources": [
+        1,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/roger-le-georges-765421ab/",
+        "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile",
+        "https://www.constructeursdufutur.gq/podcasts/roger-le-georges-travail-et-passion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "With over thirty years of experience and more than a decade at Garcia Allain S.A.,",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.garciaallain.com/blog/2024/benchmarking-best-practices-with-roger-le-georges",
+        "https://www.constructeursdufutur.gq/podcasts/roger-le-georges-travail-et-passion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "he has contributed to major projects such as the Riverside Apartments,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "recognized as a benchmark in the region.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Roger is a member of the Sainte Thibaut Professional Builders Association and frequently attends industry benchmarking workshops to remain current on waterproofing standards.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/roger-le-georges-765421ab/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "He also plays an active role in mentoring new hires and integrating safety protocols and risk assessment measures,",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.garciaallain.com/blog/2024/benchmarking-best-practices-with-roger-le-georges",
+        "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "with particular attention to insurance regulations.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile",
+        "https://www.constructeursdufutur.gq/podcasts/roger-le-georges-travail-et-passion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Outside of his professional activities,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "Roger enjoys hiking along coastal trails and restoring vintage bicycles.",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.garciaallain.com/blog/2024/benchmarking-best-practices-with-roger-le-georges",
+        "https://www.constructeursdufutur.gq/podcasts/roger-le-georges-travail-et-passion"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "He can be contacted by phone at 0353850978 or via email at verdierraymond@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/roger-le-georges-765421ab/",
+      "citation_number": 1,
+      "text": "Roger Le Georges is currently an étanchéiste at Garcia Allain S.A., where he has become renowned for implementing innovative waterproofing solutions on complex construction projects in Sainte Thibaut. Educated as a dessinateur at Faure S.A.R.L. University, Roger brings both technical expertise and creative intuition to every assignment he oversees. As a strong advocate for continuous learning, he frequently participates in industry benchmarking workshops. Roger is also a proud member of the Sainte Thibaut Professional Builders Association."
+    },
+    "2": {
+      "url": "https://www.garciaallain.com/blog/2024/benchmarking-best-practices-with-roger-le-georges",
+      "citation_number": 2,
+      "text": "In this week's feature, Roger Le Georges, one of our senior étanchéistes, shares insights on integrating benchmarking practices to elevate waterproofing standards at Garcia Allain S.A. Roger, who hails from Sainte Thibaut, emphasizes the importance of regular training and peer reviews to keep our quality at the forefront of the industry. Having joined the company over a decade ago, he is known for his collaborative approach and willingness to mentor new hires. Outside work, Roger enjoys hiking along the nearby coastal trails."
+    },
+    "3": {
+      "url": "https://www.steconstructionnews.gq/articles/2024/roger-le-georges-garcia-allain-profile",
+      "citation_number": 3,
+      "text": "A fixture in Sainte Thibaut’s building scene, Roger Le Georges of Garcia Allain S.A. has been recognized for his dedication to integrating new waterproofing technologies into local construction projects. With a background in technical drawing from Faure S.A.R.L. University, Roger is credited with streamlining several major site operations. Colleagues note his particular attention to safety protocols and risk assessment, reflecting his strong interest in l'assurance. His recent work on the Riverside Apartments project was highlighted as a benchmark for the region."
+    },
+    "4": {
+      "url": "https://www.constructeursdufutur.gq/podcasts/roger-le-georges-travail-et-passion",
+      "citation_number": 4,
+      "text": "Host: Today, we welcome Roger Le Georges from Sainte Thibaut, a seasoned étanchéiste at Garcia Allain S.A. With over thirty years in the field, Roger reflects on how his dessinateur training shaped his technical perspective: \"It really taught me how to visualize solutions before putting them into practice,\" he says. Roger also mentions his passion for integrating workflow innovations and keeping up-to-date with l'assurance regulations. Off the job, he enjoys restoring vintage bicycles in his home workshop."
+    }
+  }
+}

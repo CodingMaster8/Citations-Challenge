@@ -1,0 +1,128 @@
+{
+  "entity_name": "Lucca Aparecida",
+  "evaluation_date": "2025-11-04T01:09:32.010852",
+  "total_facts": 15,
+  "accurately_cited": 15,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 61-year-old professional residing in Poland (PL).",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] explicitly states that Lucca Aparecida is 61 years old and resides in PL (Poland). It also describes Lucca as having a successful career, which supports the characterization of being a professional. Therefore, all elements of the fact\u2014the age, residence, and professional status\u2014are directly supported by the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Lucca serves as a Tintureiro at Melo",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([1], [4], and [6]) explicitly state that Lucca Aparecida serves or works as a Tintureiro at Melo. Source [1] includes a direct self-description of Lucca currently serving as Tintureiro at Melo. Source [4] references Lucca\u2019s role as Tintureiro at Melo in the context of an interview. Source [6] also identifies Lucca as a Tintureiro at Melo, confirming the same employment and role. There are no contradictions or missing elements in the fact relative to the sources.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where over a 30-year career in the textile sector has focused on optimizing dyeing operations and leading process improvements.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Lucca Aparecida has over 30 years in the textile sector, confirming the career duration. Source [2] mentions Lucca being instrumental in optimizing dyeing operations, directly supporting that part of the fact. Source [4] describes Lucca spearheading efforts to drive process improvements, which supports the claim about leading process improvements. Together, these sources accurately and sufficiently support all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Graduating from Rocha University with a degree in supervision",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Lucca Aparecida graduated from Rocha University with a BS in Supervisor, which directly supports the claim of graduating with a degree in supervision. Source [2] reinforces this by mentioning a background in supervision from Rocha University. Source [3] and [6] both confirm graduation from Rocha University, though they do not specify the field. Together, these citations consistently support that Lucca Aparecida graduated from Rocha University with a degree related to supervision.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Lucca has implemented eco-friendly initiatives at Melo",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Lucca Aparecida spearheaded an eco-friendly initiative that reduced water usage by 15%. This directly supports the claim that Lucca implemented eco-friendly initiatives at Melo. The source also identifies Lucca as a team member at Melo, confirming the context. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "including a project that reduced water usage by 15%.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Lucca Aparecida spearheaded an eco-friendly initiative that helped reduce water usage by 15%. This directly supports the fact that Lucca was involved in a project achieving a 15% reduction in water usage. The numerical value and context match exactly, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "Lucca has also launched internal training and peer mentoring programs for new tintureiros.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Lucca helped launch the company's first internal training program for new tintureiros, directly supporting the 'internal training' portion of the fact. Source [6] notes that Lucca paved the way for peer mentoring programs, which supports the 'peer mentoring programs' portion. Together, these two sources fully substantiate the claim that Lucca launched internal training and peer mentoring programs for new tintureiros.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "supporting workforce development within the company",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] states that Lucca Aparecida helped launch the company's first internal training program for new tintureiros and that their focus on efficiency and encouragement has helped retain talent within the division. These details directly demonstrate involvement in workforce development initiatives within the company, aligning with the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Lucca has organized information sessions on technical vocations for local youth and participated in fundraising for workshop equipment at a vocational school.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Lucca Aparecida regularly hosts information sessions for youth about technical vocations and has recently fundraised for new workshop equipment at a local vocational school. These details directly match both components of the fact: organizing information sessions for local youth and participating in fundraising for workshop equipment. The source provides clear, direct support without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Lucca is known for a hands-on approach to quality control and regular involvement in community volunteering.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Lucca Aparecida stands out for a hands-on approach to quality control in textile dyeing, directly supporting the first part of the fact. Sources [2] and [6] both describe Lucca\u2019s community volunteering and involvement\u2014[2] mentions volunteering at local community centers, and [6] details regular hosting of youth information sessions and fundraising for vocational schools. Together, these citations sufficiently and accurately support both elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Outside of professional work,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([2], [4], and [6]) include information about Lucca Aparecida\u2019s activities or interests outside of professional work. Source [2] mentions volunteering at local community centers, [4] notes early morning cycling before work, and [6] describes community involvement, hosting youth sessions, fundraising, and a rare book collection. These collectively confirm that the sources provide accurate and sufficient support for the claim that there is information about Lucca Aparecida outside of professional work.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Lucca enjoys cycling in the mornings",
+      "is_accurately_cited": true,
+      "reasoning": "Source [4] explicitly states that Lucca Aparecida enjoys early morning cycling before work. This directly supports the claim that Lucca enjoys cycling in the mornings. The source clearly attributes this activity to Lucca and specifies the time of day, matching the fact exactly.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "collects rare books,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [6] explicitly states that friends mention Lucca Aparecida\u2019s remarkable collection of rare books. This directly supports the claim that Lucca collects rare books. There are no contradictions or missing elements, and the citation is both relevant and sufficient.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "and has an interest in automotive history and vintage motorcycles.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions that Lucca Aparecida has an interest in automotive history, while source [5] directly refers to Lucca's passion for vintage motorcycles. Together, these two sources fully support both components of the fact \u2014 interest in automotive history and vintage motorcycles. There are no contradictions or unsupported elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "Lucca's work has contributed to both increased production efficiency and the retention of talent at Melo.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Lucca Aparecida is known for a hands-on approach to quality control and that colleagues attribute improved efficiency and talent retention within the division to Lucca\u2019s focus on efficiency and encouragement. This directly supports both parts of the fact: contribution to production efficiency and retention of talent at Melo.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

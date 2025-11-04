@@ -1,0 +1,227 @@
+{
+  "entity_id": "miss_rebecca_o'brien",
+  "entity_name": "Miss Rebecca O'Brien",
+  "evaluation_date": "2025-11-04T01:19:07.985264",
+  "total_facts": 18,
+  "verified_facts": 9,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Miss Rebecca O'Brien,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on October 31,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1965,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a transport planner based in Port Diane,",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rebecca-obrien-tg",
+        "https://www.tgnewsdaily.com/people/obrien-interview-successful-transport-planner",
+        "https://portdianeobserver.com/news/obrien-leads-transit-innovation",
+        "https://urbansystemsreview.org/issue21/whiteboard-innovations-obrien"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "TG.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She resides at 4 Webb Forks,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Evansstad,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "CM3N 8DX,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "and can be contacted at +44292018671 or newtongeorgina@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "O'Brien has spent the last decade at Knight,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rebecca-obrien-tg",
+        "https://knightwaltonjones.com/blog/people/rebecca-obrien",
+        "https://www.tgnewsdaily.com/people/obrien-interview-successful-transport-planner",
+        "https://portdianeobserver.com/news/obrien-leads-transit-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Walton and Jones,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "leading multiple infrastructure and public transit projects in the Port Diane area.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rebecca-obrien-tg"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She holds an engineering degree from Ahmed LLC University and has also completed short courses in behavioral economics.",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rebecca-obrien-tg",
+        "https://www.tgnewsdaily.com/people/obrien-interview-successful-transport-planner",
+        "https://engineerednow.com/podcasts/episode42-obriens-urbanvisions",
+        "https://urbansystemsreview.org/issue21/whiteboard-innovations-obrien"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Her work includes developing data-driven transport simulations,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://knightwaltonjones.com/blog/people/rebecca-obrien"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "implementing a new route optimization program leveraging extended data analytics,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://portdianeobserver.com/news/obrien-leads-transit-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and establishing community partnerships for urban mobility projects.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.tgnewsdaily.com/people/obrien-interview-successful-transport-planner"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "O'Brien has presented at regional conferences on sustainable transportation and conducts annual workshops for local planners.",
+      "validated_sources": [
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://portdianeobserver.com/news/obrien-leads-transit-innovation",
+        "https://urbansystemsreview.org/issue21/whiteboard-innovations-obrien"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "She is also known for her contributions to modeling techniques and for mentoring junior engineers at her firm.",
+      "validated_sources": [
+        2,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://knightwaltonjones.com/blog/people/rebecca-obrien",
+        "https://portdianeobserver.com/news/obrien-leads-transit-innovation",
+        "https://urbansystemsreview.org/issue21/whiteboard-innovations-obrien"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/rebecca-obrien-tg",
+      "citation_number": 1,
+      "text": "Rebecca O'Brien is a seasoned transport planner at Knight, Walton and Jones, where she has led several infrastructure projects in the Port Diane area. With a strong foundation in engineering from Ahmed LLC University, Rebecca is passionate about leveraging technology to optimize public transit systems. Outside work, she frequently discusses innovations in whiteboarding techniques within professional forums. Colleagues commend her for her collaborative approach to solving urban mobility challenges."
+    },
+    "2": {
+      "url": "https://knightwaltonjones.com/blog/people/rebecca-obrien",
+      "citation_number": 2,
+      "text": "At Knight, Walton and Jones, we're proud to have Rebecca O'Brien as a key member of our planning team. Since joining us from a consultancy in Westgate, Rebecca has brought a keen eye for detail and a love of extending our modeling capabilities. Her recent initiative on data-driven transport simulations has set new internal benchmarks. Rebecca, a resident of Port Diane, is also known among her peers for her engaging whiteboard sessions that foster creative problem-solving."
+    },
+    "3": {
+      "url": "https://www.tgnewsdaily.com/people/obrien-interview-successful-transport-planner",
+      "citation_number": 3,
+      "text": "\"Port Diane’s local government planners have a secret weapon in Rebecca O'Brien,\" remarks a recent TG News Daily article. As transport planner at Knight, Walton and Jones, and an alumna of Ahmed LLC University, Rebecca has significantly improved traffic flow in the city’s north district. The article highlights her commitment to 'extending partnerships with community groups' as she seeks feedback for new projects. She’s been credited with championing sustainable transport solutions during her tenure."
+    },
+    "4": {
+      "url": "https://engineerednow.com/podcasts/episode42-obriens-urbanvisions",
+      "citation_number": 4,
+      "text": "Host: Rebecca, could you share how your engineering background shapes your day-to-day at Knight, Walton and Jones?\nRebecca O'Brien: Absolutely. My studies at Ahmed LLC University taught me the importance of blending technical analysis with real-world practicality. At our firm in Port Diane, whiteboarding sessions are central to our creative process—it's where many breakthrough ideas originate. I'm also passionate about extending our outreach to local schools, encouraging students to pursue STEM careers."
+    },
+    "5": {
+      "url": "https://portdianeobserver.com/news/obrien-leads-transit-innovation",
+      "citation_number": 5,
+      "text": "Miss Rebecca O'Brien, age 59, remains a driving force behind Port Diane’s ambitious transport planning efforts. Currently serving at Knight, Walton and Jones, she recently unveiled a new route optimization program that leverages extended data analytics. Known for her mentorship of junior engineers, O'Brien has also presented at several regional conferences on sustainable transportation. Her dedication to the community is frequently praised by city officials."
+    },
+    "6": {
+      "url": "https://urbansystemsreview.org/issue21/whiteboard-innovations-obrien",
+      "citation_number": 6,
+      "text": "Rebecca O'Brien, who currently works as a transport planner in southern TG, has a reputation for her innovative use of whiteboard strategies in complex systems modeling. Having spent the last decade at Knight, Walton and Jones, Rebecca often extends her research by collaborating with international experts. Her interest in applied engineering, augmented by short courses she’s taken in behavioral economics, informs much of her recent work on urban mobility. She also leads an annual workshop for local planners in Port Diane."
+    }
+  }
+}

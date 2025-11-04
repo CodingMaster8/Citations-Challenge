@@ -1,0 +1,76 @@
+{
+  "entity_name": "Dr Clifford Jenkins",
+  "evaluation_date": "2025-11-04T01:09:49.674016",
+  "total_facts": 8,
+  "accurately_cited": 6,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Dr Clifford Jenkins (born 1966-10-11) is a mining surveyor based in South Louisemouth,",
+      "is_accurately_cited": false,
+      "reasoning": "All three cited sources ([1], [4], [6]) confirm that Dr Clifford Jenkins is a mining surveyor based in South Louisemouth, which supports the occupational and location aspects of the fact. However, none of the sources mention his date of birth (1966-10-11). While source [6] states that he is 59 years old, this only allows an approximate inference of a birth year around 1964\u20131965, not a specific date. Therefore, the birth date portion of the fact is not supported by the citations, making the overall fact only partially verified.",
+      "missing_support": [
+        "Exact date of birth (1966-10-11)"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_003",
+      "fact": "He is currently employed at Evans,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) explicitly identify Dr Clifford Jenkins as a mining surveyor or team member at Evans, Goodwin and Hodgson. This directly supports the claim that he is currently employed at Evans. None of the sources contradict this, and the repeated present-tense phrasing ('is a seasoned mining surveyor', 'introduce Dr Clifford Jenkins, an integral part of the Evans, Goodwin and Hodgson surveying team', 'said Dr Clifford Jenkins of Evans, Goodwin and Hodgson') indicates current employment. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "where he has built a career of over 30 years in mining surveyance.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Dr Clifford Jenkins has built a 30+ year career in mining surveyance, which directly supports the claim that he has built a career of over 30 years in that field. The wording and numerical detail align precisely with the fact being verified, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "Jenkins holds a BS in Analytical Studies from Marshall and Sons University.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Dr Clifford Jenkins holds a BS in Analytical Studies from Marshall and Sons University, directly matching the fact. Source [6] corroborates this by identifying him as a Marshall and Sons University alumnus, which supports the same educational background. Both sources are consistent and provide sufficient evidence to verify the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "He is known for leading exploration projects in South Louisemouth and implementing advanced geospatial and multi-layer mapping techniques to ensure safety and precision in excavation.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Dr Clifford Jenkins has led several successful exploration projects in South Louisemouth and has extended the team's capabilities in geospatial analysis, supporting the first part of the fact. Source [3] confirms that Jenkins employs advanced multi-layer mapping to ensure safety and accuracy in excavation, directly supporting the second part of the fact. Together, these citations sufficiently and accurately support all elements of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Jenkins has contributed to company efforts by advocating digital surveying tools and collaborating with environmental consultants.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Dr. Clifford Jenkins advocated for new digital tools in the field and that local leaders noted his ongoing collaboration with environmental consultants. These details directly support both components of the fact: his advocacy for digital surveying tools and his collaboration with environmental consultants. The source also situates him within company operations, confirming his contribution to company efforts.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "He is a member of the Regional Geological Society and participates in a mentorship program for apprentices.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Dr. Clifford Jenkins is an active member of the Regional Geological Society, directly supporting the first part of the fact. Source [4] includes a direct quote from Dr. Jenkins mentioning his participation in a mentorship program that pairs senior staff with apprentices, confirming the second part. Both elements of the fact are clearly and directly supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Jenkins organizes community outreach for STEM education and volunteers in local heritage preservation and ecological restoration initiatives.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [2] confirms that Dr. Clifford Jenkins organizes community outreach efforts to inspire local students to pursue STEM careers, which supports the STEM education outreach portion of the fact. Source [5] confirms that he volunteers in local heritage preservation, supporting that part of the claim. However, neither source mentions any involvement in ecological restoration initiatives. Therefore, the fact is only partially supported by the cited sources.",
+      "missing_support": [
+        "ecological restoration initiatives"
+      ],
+      "excess_citations": []
+    }
+  ]
+}

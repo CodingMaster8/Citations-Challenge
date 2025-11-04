@@ -1,0 +1,109 @@
+{
+  "entity_name": "Marc Blanchard",
+  "evaluation_date": "2025-11-04T01:08:07.963167",
+  "total_facts": 11,
+  "accurately_cited": 8,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Marc Blanchard,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) explicitly mention Marc Blanchard by name and provide consistent contextual details about his professional role and background. Since the fact only asserts the existence or identification of Marc Blanchard, and each source clearly references him, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "Marc Blanchard is 56 years old and currently resides in the country of TV.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [3] explicitly states that Marc Blanchard is 56 years old, which supports the age portion of the fact. However, none of the sources confirm that he currently resides in the country of TV. Source [2] mentions that he works at a facility located in TV, and source [5] says he grew up in TV, but neither indicates his current residence. Therefore, the claim about his current residence is not supported, and the overall fact is only partially verified.",
+      "missing_support": [
+        "current residence in the country of TV"
+      ],
+      "excess_citations": [
+        2,
+        5
+      ]
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "He serves as the head of the biological control laboratory (responsable du laboratoire de contr\u00f4le en biologie) at Leroy Labb\u00e9 SA",
+      "is_accurately_cited": true,
+      "reasoning": "Sources [1], [3], [4], and [5] explicitly state that Marc Blanchard is the head or 'responsable' of the biological control laboratory at Leroy Labb\u00e9 SA. Source [3] provides the French phrasing 'responsable du laboratoire de contr\u00f4le en biologie chez Leroy Labb\u00e9 SA,' which directly matches the fact. Sources [1], [4], and [5] use equivalent English descriptions ('head of the biological control lab' or 'responsable de laboratoire de contr\u00f4le en biologie') confirming the same role and organization. Source [2] mentions he oversees a biological control laboratory but refers to a 'TV facility,' which appears inconsistent with Leroy Labb\u00e9 SA and thus does not support the specific organizational detail. Overall, the majority of sources consistently confirm the fact.",
+      "missing_support": [],
+      "excess_citations": [
+        2
+      ]
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "a position he has held for over ten years.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Marc Blanchard has held his position ('occupe le poste de responsable du laboratoire de contr\u00f4le en biologie chez Leroy Labb\u00e9 SA depuis plus de dix ans'), which directly supports the claim that he has held the position for over ten years. The source clearly and specifically confirms the duration of his tenure, matching the fact exactly.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Blanchard earned a Bachelor of Science degree from Roger R\u00e9my SA University before starting his laboratory career.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Marc Blanchard studied at Roger R\u00e9my SA University and earned a BS before launching his lab career, directly supporting all elements of the fact. Source [3] corroborates that he was trained at the same university, though it does not specify the degree type or timing. Together, the sources sufficiently support the claim that he earned a Bachelor of Science degree from Roger R\u00e9my SA University prior to beginning his laboratory career.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "At Leroy Labb\u00e9 SA\u2019s TV facility,",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source mentions that Marc Blanchard oversees the biological control laboratory at 'our TV facility,' but it does not specify that this facility belongs to Leroy Labb\u00e9 SA. Therefore, while the source supports the existence of a TV facility and Marc Blanchard\u2019s role there, it does not confirm that the facility is part of Leroy Labb\u00e9 SA. The connection to Leroy Labb\u00e9 SA is missing.",
+      "missing_support": [
+        "That the TV facility belongs to Leroy Labb\u00e9 SA"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "he oversees complex testing protocols and has been instrumental in expanding and modernizing the lab\u2019s quality control capabilities",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Marc Blanchard 'thrives on orchestrating complex testing protocols,' directly supporting the claim that he oversees complex testing protocols. Source [2] notes that he 'oversees the biological control laboratory' and 'has played a significant role in expanding our QC capabilities,' which supports the part about expanding quality control. Source [3] confirms that he 'supervised the modernization of the laboratory\u2019s equipment in 2022,' substantiating the modernization aspect. Together, these sources comprehensively and accurately support all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "including a complete equipment upgrade in 2022.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Marc Blanchard supervised the modernisation compl\u00e8te des \u00e9quipements du laboratoire en 2022, which directly supports the claim that there was a complete equipment upgrade in 2022. The wording 'modernisation compl\u00e8te des \u00e9quipements' aligns closely with 'complete equipment upgrade,' and the year 2022 matches exactly. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "His academic training included a focus on gendarme science and microbial research.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source mentions that Marc Blanchard has a strong background in gendarme science and previous research on microbial orchestration, but it does not specify that these areas were part of his academic training. The statement in the source could refer to professional experience rather than formal education. Therefore, the citation does not sufficiently support the claim that his academic training included these focuses.",
+      "missing_support": [
+        "Confirmation that gendarme science and microbial research were part of his academic training"
+      ],
+      "excess_citations": [
+        2
+      ]
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Blanchard has also contributed to the development and scaling of new analytical methods in the laboratory.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Marc Blanchard distinguished himself for his ability to manage and 'scale' new analytical methods, which directly supports the claim that he contributed to the development and scaling of new analytical methods in the laboratory. The context of his role as head of the control laboratory in biology further reinforces that this contribution occurred in a laboratory setting. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "he volunteers with a local science outreach program for high school students.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Marc Blanchard volunteers with a local science outreach program for high school students. This directly supports the fact without requiring inference or additional context. All elements of the fact\u2014volunteering, the local nature of the program, and its focus on high school students\u2014are clearly mentioned in the citation.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

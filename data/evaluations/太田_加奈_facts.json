@@ -1,0 +1,61 @@
+{
+  "entity_id": "太田_加奈",
+  "entity_name": "太田 加奈",
+  "evaluation_date": "2025-11-04T01:19:06.699140",
+  "total_facts": 2,
+  "verified_facts": 2,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "太田加奈（Kana Ota）は1992年9月18日生まれの33歳で、IT地区に在住している。彼女はSato Printing Co.,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kanaota/",
+        "https://www.itnews.jp/interview/2024/04/culture-kanaota"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "Ltd.でイラストレーターとして勤務しており、同社ではリードイラストレーターの役割も担っている。山本通信合同会社大学（Yamamoto Tsushin Goudoukaisha University）で栄養科学を専攻し、管理栄養士としての経歴ももつ。太田はイラストを用いて複雑なアイディアを明瞭で魅力的なビジュアルへと変換することに特化している。多層的なプロジェクト管理や効率的なワークフローの導入に積極的に取り組み、社内での効果的な部門横断型コラボレーションに関する研修も主導した。食品テック系スタートアップとの共同プロジェクトでは、その革新性と明瞭さが高く評価された。さらに、地域アーティストの団体やシンジケートにも参加し、月例のクリエイティブワークショップや若手アーティストのメンタリング、地域でのアートイベントの企画にも従事している。",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/kanaota/",
+        "https://blog.sato-printing.jp/meet-our-team-kana-ota/",
+        "https://www.itnews.jp/interview/2024/04/culture-kanaota",
+        "https://podcasts.opencreativetalk.com/episodes/kana-ota-creativeprocess"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/kanaota/",
+      "citation_number": 1,
+      "text": "Kana Ota is currently an illustrator at Sato Printing Co., Ltd., based in the bustling IT district. With a foundation in nutritional science from Yamamoto Tsushin Goudoukaisha University, she brings a unique analytical perspective to her design work. Kana consistently demonstrates her passion for integrating streamlined workflows into multi-tiered project environments. She is also an active member of a local syndicate of artists, where she helps host monthly creative workshops."
+    },
+    "2": {
+      "url": "https://blog.sato-printing.jp/meet-our-team-kana-ota/",
+      "citation_number": 2,
+      "text": "Meet Kana Ota, one of Sato Printing’s talented illustrators, whose love for streamlined design shines in every project. Kana joined our team after graduating from a specialized university program, and her diverse skillset—including her background as a registered dietitian—gives her a fresh approach to visual storytelling. In addition to her commercial work, she recently led an internal training session on effective multi-tiered collaboration, inspiring her colleagues across departments. Outside the office, she enjoys organizing art events in the community."
+    },
+    "3": {
+      "url": "https://www.itnews.jp/interview/2024/04/culture-kanaota",
+      "citation_number": 3,
+      "text": "“My studies in nutrition have actually helped me approach illustration with a unique perspective,” said Kana Ota, one of Sato Printing’s lead illustrators, during our recent interview. Ota, who is 33 and lives in the heart of the IT district, specializes in translating complex ideas into clear, engaging visuals. She is also involved in a team-wide syndicate, aiming to promote cross-disciplinary skills among creatives. Her recent collaboration with a food tech startup received praise for both innovation and clarity."
+    },
+    "4": {
+      "url": "https://podcasts.opencreativetalk.com/episodes/kana-ota-creativeprocess",
+      "citation_number": 4,
+      "text": "On today’s episode, we welcome Kana Ota, illustrator at Sato Printing. With a background in nutritional sciences from Yamamoto Tsushin University, Kana shares fascinating insights into how her scientific training informs her creative process. She discusses her fascination with multi-tiered project management and how she strives for syndicate-led innovation in teamwork. Listeners will also hear about her recent experiences mentoring young artists in her city, emphasizing the importance of continual learning."
+    }
+  }
+}

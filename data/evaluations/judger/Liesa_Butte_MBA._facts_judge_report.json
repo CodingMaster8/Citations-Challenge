@@ -1,0 +1,74 @@
+{
+  "entity_name": "Liesa Butte MBA.",
+  "evaluation_date": "2025-11-04T01:10:40.147574",
+  "total_facts": 8,
+  "accurately_cited": 7,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 43-year-old Augenoptiker residing in G\u00f6ppingen,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Liesa Butte is 43 years old and an Augenoptiker in G\u00f6ppingen, directly supporting both the age and location components of the fact. Sources [1] and [3] also confirm her occupation as an Augenoptiker and her professional base in G\u00f6ppingen, reinforcing the claim. Together, these citations accurately and sufficiently support all parts of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "She currently works at Bolzmann Vollbrecht GbR in G\u00f6ppingen.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) consistently describe Liesa Butte MBA as an Augenoptiker employed at Bolzmann Vollbrecht GbR in G\u00f6ppingen. Each source explicitly mentions both the company name and location, and none contradict this information. While the sources do not specify an exact date, the use of present-tense language such as 'currently works,' 'is,' and 'since joining our team' strongly supports that she is presently employed there. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where she has been recognized for implementing state-of-the-art optical solutions and leading projects to rethink traditional optometry services.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Liesa Butte stands out for her commitment to implementing state-of-the-art optical solutions, directly supporting the first part of the fact. Source [3] notes that she has led several projects aimed at rethinking traditional optometry services, supporting the second part. Together, these citations accurately and sufficiently substantiate the claim that she has been recognized for both implementing advanced optical solutions and leading innovative optometry projects.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Liesa holds a BS in Designer from Kabus Kallert GmbH & Co. KG University and an MBA degree.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [1] mentions that Liesa has a strong foundation in design from her studies at Kabus Kallert GmbH & Co. KG University, which supports the claim that she studied design there. Source [2] states that she has a BS in Designer, which supports the bachelor's degree portion. However, neither source mentions that she holds an MBA degree. Therefore, the claim is only partially supported and cannot be verified in full.",
+      "missing_support": [
+        "MBA degree"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "she has played a pivotal role in introducing re-intermediation strategies and fostering collaboration between suppliers and in-house designers.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Liesa Butte MBA played a pivotal role in introducing re-intermediation strategies and fostering closer collaboration between suppliers and in-house designers at Bolzmann Vollbrecht GbR. Source [5] reinforces this by describing her emphasis on re-intermediating service delivery as part of her professional philosophy. Together, these sources directly and sufficiently support both elements of the fact: her pivotal role in re-intermediation and her fostering of collaboration between suppliers and designers.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "Her work includes spearheading the integration of a digital fitting system to streamline the customer experience and introducing a new customer onboarding process that improved retention.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Liesa Butte spearheaded the integration of a digital fitting system that streamlined the customer experience, directly supporting the first part of the fact. Source [4] reports that she implemented a new customer onboarding process that improved retention, directly supporting the second part. Both elements of the fact are clearly and specifically supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Liesa has also led workshops on customer engagement and is involved in mentoring local high school students interested in healthcare careers.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Liesa Butte led a workshop on customer engagement, directly supporting the first part of the fact. Source [4] clearly mentions that she mentors local high school students interested in healthcare careers, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "She regularly participates in local innovation meetups and enjoys hiking in the Swabian Alps outside of work.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Liesa Butte takes part in local innovation meetups, which supports the first part of the fact. Source [5] clearly mentions that she enjoys hiking in the Swabian Alps outside of work, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

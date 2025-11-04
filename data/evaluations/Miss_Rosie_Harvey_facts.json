@@ -1,0 +1,250 @@
+{
+  "entity_id": "miss_rosie_harvey",
+  "entity_name": "Miss Rosie Harvey",
+  "evaluation_date": "2025-11-04T01:06:37.157243",
+  "total_facts": 20,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Miss Rosie Harvey,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on May 27,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1983,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a civil service fast streamer currently employed at Swift,",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rosieharvey-eastcheryl",
+        "https://www.govspherepodcast.com/episodes/ep27-rosieharvey"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Roberts and Davies in East Cheryl,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rosieharvey-eastcheryl",
+        "https://www.swiftrobertsdavies.com/blog/innovators-rosie-harvey",
+        "https://www.eastcherylnews.co.za/2024/05/16/community-spotlight-rosie-harvey",
+        "https://www.govspherepodcast.com/episodes/ep27-rosieharvey",
+        "https://www.careersmartinterviews.com/profiles/rosie-harvey-civil-service-fast-streamer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "ZA.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "She holds a Bachelor of Science in Chemical Engineering from Davey,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rosieharvey-eastcheryl",
+        "https://www.eastcherylnews.co.za/2024/05/16/community-spotlight-rosie-harvey",
+        "https://www.careersmartinterviews.com/profiles/rosie-harvey-civil-service-fast-streamer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Rogers and Hart University.",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rosieharvey-eastcheryl",
+        "https://www.eastcherylnews.co.za/2024/05/16/community-spotlight-rosie-harvey",
+        "https://www.careersmartinterviews.com/profiles/rosie-harvey-civil-service-fast-streamer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Based out of Studio 17z,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Victor route,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Curtismouth,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "TS86 9QJ,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "she has gained recognition for her leadership in process optimization and for spearheading the implementation of environmentally sustainable procurement practices within her organization.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.swiftrobertsdavies.com/blog/innovators-rosie-harvey",
+        "https://www.eastcherylnews.co.za/2024/05/16/community-spotlight-rosie-harvey"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Rosie frequently bridges technical and administrative teams,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://www.swiftrobertsdavies.com/blog/innovators-rosie-harvey"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "leading multidisciplinary projects and driving the reform of digital filing processes.",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.swiftrobertsdavies.com/blog/innovators-rosie-harvey",
+        "https://www.govspherepodcast.com/episodes/ep27-rosieharvey"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "She is a certified mediator and has been involved in mentoring young professionals entering the public sector.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rosieharvey-eastcheryl",
+        "https://www.swiftrobertsdavies.com/blog/innovators-rosie-harvey"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Outside of work,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rosieharvey-eastcheryl",
+        "https://www.eastcherylnews.co.za/2024/05/16/community-spotlight-rosie-harvey",
+        "https://www.careersmartinterviews.com/profiles/rosie-harvey-civil-service-fast-streamer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "she contributes to East Cheryl’s annual science fair to promote STEM education and is known to participate in marathon running.",
+      "validated_sources": [
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.eastcherylnews.co.za/2024/05/16/community-spotlight-rosie-harvey",
+        "https://www.careersmartinterviews.com/profiles/rosie-harvey-civil-service-fast-streamer"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "Rosie is currently pursuing a certificate in public sector analytics and maintains active engagement with the local professional community.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.govspherepodcast.com/episodes/ep27-rosieharvey"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "She can be contacted at 01414960711 or fionahudson@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/rosieharvey-eastcheryl",
+      "citation_number": 1,
+      "text": "Rosie Harvey is a dedicated civil service fast streamer currently thriving at Swift, Roberts and Davies. Based in East Cheryl, she has cultivated a reputation for her ability to re-contextualize complex initiatives and drive cross-functional synergy. Rosie holds a BS in Chemical Engineering from Davey, Rogers and Hart University and is particularly passionate about facilitating collaborative projects. In her spare time, she volunteers as a mentor to young professionals entering the public sector."
+    },
+    "2": {
+      "url": "https://www.swiftrobertsdavies.com/blog/innovators-rosie-harvey",
+      "citation_number": 2,
+      "text": "Miss Rosie Harvey joined Swift, Roberts and Davies three years ago and quickly became known for her innovative thinking around process optimization. With her background in chemical science, she frequently bridges technical and administrative teams, fostering a culture of synergy and open dialogue. Rosie spearheaded last quarter's drive for fundamental reform in our digital filing processes. She is also a certified mediator, enhancing her capacity to resolve interdepartmental challenges."
+    },
+    "3": {
+      "url": "https://www.eastcherylnews.co.za/2024/05/16/community-spotlight-rosie-harvey",
+      "citation_number": 3,
+      "text": "A fixture in East Cheryl’s civil service sector, Rosie Harvey was recently highlighted for her leadership in the rollout of environmentally sustainable procurement practices at Swift, Roberts and Davies. Harvey, an alumna of Davey, Rogers and Hart University, is praised by colleagues for her initiative to synergize efforts between municipal departments. Outside her nine-to-five, she’s deeply involved in East Cheryl’s annual science fair, inspiring local students to pursue STEM careers. 'Synergy isn’t just a buzzword for Rosie,' says a co-worker. 'It’s how she does her work every day.'"
+    },
+    "4": {
+      "url": "https://www.govspherepodcast.com/episodes/ep27-rosieharvey",
+      "citation_number": 4,
+      "text": "Rosie Harvey: 'When I started as a fast streamer at Swift, Roberts and Davies, I was eager to apply my chemical science background in new, practical contexts. My real passion is finding ways to re-contextualize information so our teams can make smarter decisions, faster.' In this episode, Rosie talks about managing multi-disciplinary projects and her commitment to professional development. She reveals that she’s currently pursuing a certificate in public sector analytics. (Podcast recorded in East Cheryl and co-hosted by Lindiwe Pereira.)"
+    },
+    "5": {
+      "url": "https://www.careersmartinterviews.com/profiles/rosie-harvey-civil-service-fast-streamer",
+      "citation_number": 5,
+      "text": "During our interview with civil service innovator Rosie Harvey, age 42, she emphasized the importance of building fundamental skills across multiple disciplines. Now based in East Cheryl, Rosie recounted her days at Davey, Rogers and Hart University and how her degree in chemical sciences set the stage for her current role at Swift, Roberts and Davies. She attributes her career growth to a willingness to take calculated risks and a fondness for marathon running, which she says helps her manage stress. Rosie encourages young professionals to 'think beyond their job title and always look for ways to synergize with others.'"
+    }
+  }
+}

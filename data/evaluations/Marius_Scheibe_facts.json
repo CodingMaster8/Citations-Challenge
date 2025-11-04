@@ -1,0 +1,210 @@
+{
+  "entity_id": "marius_scheibe",
+  "entity_name": "Marius Scheibe",
+  "evaluation_date": "2025-11-04T01:06:33.371805",
+  "total_facts": 15,
+  "verified_facts": 9,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Marius Scheibe,",
+      "validated_sources": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.suedkurier.de/region/highlights/marius-scheibe-bringt-frische-ideen-in-die-polizei;art410936,1145310",
+        "https://trubschollgmbh.de/blog/2024/06/05/mitarbeiterportraet-marius-scheibe/",
+        "https://www.badischezeitung.de/saeckingen/marius-scheibe-polizist-mit-innovationsgeist--234711979.html",
+        "https://podcast.sicherheitundmehr.de/episodes/folge-47-neue-wege-mit-marius-scheibe",
+        "https://polizeitalk.de/interviews/2024/marius-scheibe-ueber-innovation-im-einsatz"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on December 14,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1993,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a Polizist with Trub Scholl GmbH & Co. KG in Säckingen,",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marius-scheibe-8375b1227",
+        "https://www.suedkurier.de/region/highlights/marius-scheibe-bringt-frische-ideen-in-die-polizei;art410936,1145310",
+        "https://www.badischezeitung.de/saeckingen/marius-scheibe-polizist-mit-innovationsgeist--234711979.html",
+        "https://podcast.sicherheitundmehr.de/episodes/folge-47-neue-wege-mit-marius-scheibe",
+        "https://polizeitalk.de/interviews/2024/marius-scheibe-ueber-innovation-im-einsatz"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "SR.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He resides at Ursel-Pruschke-Weg 8-7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "17153 Goslar and can be contacted via phone at 06576 901573 or email at carlos04@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Scheibe holds a Bachelor of Science in Altenpfleger from Reinhardt University.",
+      "validated_sources": [
+        1,
+        2,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marius-scheibe-8375b1227",
+        "https://www.suedkurier.de/region/highlights/marius-scheibe-bringt-frische-ideen-in-die-polizei;art410936,1145310",
+        "https://polizeitalk.de/interviews/2024/marius-scheibe-ueber-innovation-im-einsatz"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He has worked in the Säckingen location for the past four years,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://polizeitalk.de/interviews/2024/marius-scheibe-ueber-innovation-im-einsatz"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "contributing to the internal security operations team.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://trubschollgmbh.de/blog/2024/06/05/mitarbeiterportraet-marius-scheibe/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Scheibe has initiated innovative projects such as the introduction of digital shift reports and communication trainings that utilize whiteboard and digital optimization tools.",
+      "validated_sources": [
+        2,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.suedkurier.de/region/highlights/marius-scheibe-bringt-frische-ideen-in-die-polizei;art410936,1145310",
+        "https://podcast.sicherheitundmehr.de/episodes/folge-47-neue-wege-mit-marius-scheibe",
+        "https://polizeitalk.de/interviews/2024/marius-scheibe-ueber-innovation-im-einsatz"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "He collaborates with colleagues to develop new solutions for shift handovers and is involved in process optimization initiatives.",
+      "validated_sources": [
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://trubschollgmbh.de/blog/2024/06/05/mitarbeiterportraet-marius-scheibe/",
+        "https://polizeitalk.de/interviews/2024/marius-scheibe-ueber-innovation-im-einsatz"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Outside of work,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "he engages in community events and disaster relief volunteering,",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/marius-scheibe-8375b1227",
+        "https://www.badischezeitung.de/saeckingen/marius-scheibe-polizist-mit-innovationsgeist--234711979.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "and enjoys spending time by the Rhine with his dog.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://podcast.sicherheitundmehr.de/episodes/folge-47-neue-wege-mit-marius-scheibe"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/marius-scheibe-8375b1227",
+      "citation_number": 1,
+      "text": "As a Polizist at Trub Scholl GmbH & Co. KG in Säckingen, I bring a passion for public safety and process optimization into my daily work. My background includes a BS in Altenpfleger from Reinhardt University, which taught me compassion and resourceful problem solving. I'm particularly interested in leveraging whiteboard sessions to brainstorm new approaches for our internal security protocols. In my free time, I enjoy volunteering for local community events and exploring new productivity tools."
+    },
+    "2": {
+      "url": "https://www.suedkurier.de/region/highlights/marius-scheibe-bringt-frische-ideen-in-die-polizei;art410936,1145310",
+      "citation_number": 2,
+      "text": "Marius Scheibe, Polizist bei Trub Scholl GmbH & Co. KG, hat kürzlich ein innovatives Kommunikationstraining für seine Abteilung initiiert. Der Säckinger setzt dabei besonders auf kreative Methoden wie Whiteboards und digitale Optimierungstools. Scheibe, der zuvor eine Ausbildung im Pflegebereich an der Reinhardt University abschloss, betont die Bedeutung von Empathie im Polizeiberuf. Seine Kollegen loben ihn außerdem für seinen strukturierten Ansatz bei der Einsatzplanung."
+    },
+    "3": {
+      "url": "https://trubschollgmbh.de/blog/2024/06/05/mitarbeiterportraet-marius-scheibe/",
+      "citation_number": 3,
+      "text": "Heute stellen wir Marius Scheibe aus unserem Sicherheitsteam vor. Seit zwei Jahren unterstützt Marius unsere Einsätze in Säckingen mit viel Engagement. Besonders beeindruckt sind wir von seinem Engagement im Bereich Prozessoptimierung und seiner Leidenschaft für kontinuierliche Weiterentwicklung. Neben seiner Tätigkeit als Polizist hat Marius einen Abschluss als Altenpfleger, was ihm einen einzigartigen Blickwinkel auf Teamführung verschafft."
+    },
+    "4": {
+      "url": "https://www.badischezeitung.de/saeckingen/marius-scheibe-polizist-mit-innovationsgeist--234711979.html",
+      "citation_number": 4,
+      "text": "\"Ich sehe meinen Job als Polizist nicht nur als Beruf, sondern als Berufung\", erzählt Marius Scheibe im Gespräch mit unserer Redaktion. Der gebürtige Säckinger, der bei Trub Scholl GmbH & Co. KG tätig ist, schätzt es besonders, wenn er neue Techniken, etwa digitale Whiteboards, in den Arbeitsalltag einbringen kann. Studiert hat Scheibe zunächst in einem anderen Feld: Seine Pflegeausbildung lehrt ihn heute, auch unter Druck gelassen und effizient zu handeln. Schon früh engagierte er sich ehrenamtlich im Katastrophenschutz."
+    },
+    "5": {
+      "url": "https://podcast.sicherheitundmehr.de/episodes/folge-47-neue-wege-mit-marius-scheibe",
+      "citation_number": 5,
+      "text": "Gast in dieser Folge ist Marius Scheibe von Trub Scholl GmbH & Co. KG in Säckingen. Marius hat uns spannende Einblicke gegeben, wie Whiteboard-Techniken und der Wille zur Optimierung im Polizeialltag frischen Wind bringen. Besonders interessant fanden wir, wie er mit seinen Kolleg:innen neue Lösungen für Schichtübergaben entwickelt hat. Marius verrät außerdem, dass er privat gerne mit seinem Hund am Rhein spazieren geht."
+    },
+    "6": {
+      "url": "https://polizeitalk.de/interviews/2024/marius-scheibe-ueber-innovation-im-einsatz",
+      "citation_number": 6,
+      "text": "Im exklusiven Interview schildert Marius Scheibe, wie ihn sein Abschluss als Altenpfleger an der Reinhardt University entscheidend geprägt hat. \"Das Know-how aus der Pflege ist im Polizeialltag oft hilfreich – Teamgeist und Empathie sind Schlüsselfaktoren\", erklärt Scheibe, der seit vier Jahren in Säckingen für Trub Scholl GmbH & Co. KG arbeitet. Zu seinen neuesten Projekten zählt die Einführung digitaler Schichtberichte. In seiner Freizeit interessiert er sich für neue Methoden, um Arbeitsabläufe zu verbessern."
+    }
+  }
+}

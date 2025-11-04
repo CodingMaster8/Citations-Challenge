@@ -1,0 +1,80 @@
+{
+  "entity_name": "Claire Gautier du Payet",
+  "evaluation_date": "2025-11-04T01:07:19.948775",
+  "total_facts": 9,
+  "accurately_cited": 9,
+  "fact_results": [
+    {
+      "fact_id": "fact_009",
+      "fact": "She serves as a fitness advisor and floor advisor at Lemonnier S.A.S.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly identifies Claire Gautier du Payet as a 'fitness advisor at Lemonnier S.A.S.', while source [2] describes her as a 'floor advisor' at the same company. Together, these sources directly support both roles mentioned in the fact. There are no contradictions or missing elements, and both citations are relevant and consistent with the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "where she manages sports facility operations and designs fitness plans for clients,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Claire Gautier du Payet brings an analytical approach to her role in sports facility management, which supports the claim that she manages sports facility operations. Source [2] clearly mentions that she designs fitness plans for clients, confirming the second part of the fact. Both elements of the fact are directly supported by the cited sources, and there are no contradictions or missing components.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "with an emphasis on sustainable wellness routines.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Claire Gautier du Payet is passionate about helping clients develop sustainable wellness routines. This directly supports the claim that her work has an emphasis on sustainable wellness routines. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Claire holds a degree in geology from Maillard University",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources explicitly state that Claire Gautier du Payet studied or holds a degree in geology from Maillard University. Source [1] directly mentions she holds a geology degree from Maillard University, and source [4] confirms her academic background in geology at the same university. There are no contradictions or missing elements in the claim, and both sources consistently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "applying an analytical background to her work in the fitness industry.",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources consistently describe Claire Gautier du Payet as having an academic or scientific background in geology and explicitly state that she applies this analytical or scientific mindset to her work in the fitness industry. Source [1] mentions she brings an analytical approach to her role in sports facility management; [2] notes she channels her scientific background into designing fitness plans; and [4] directly quotes her describing how her analytical mindset translates into creating detailed training regimes. Together, these sources sufficiently and accurately support the claim that she applies an analytical background to her fitness work.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "She leads workshops on digital tools for performance tracking and goal setting within the gym.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Claire Gautier du Payet leads workshops on using new digital tools to help members track their performance and set realistic goals. This directly supports all elements of the fact: she leads workshops, the workshops involve digital tools, and their purpose is performance tracking and goal setting within the gym context.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Claire has organized and participated in volunteer initiatives supporting local youth sports and has fostered partnerships with local companies to improve community access to fitness resources.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly mentions that Claire Gautier du Payet has engaged in volunteer work with local youth sports initiatives, which supports the first part of the fact. Source [3] states that she has promoted alliances with local companies to improve community access to sports, which supports the second part of the fact. Together, these sources directly substantiate both components of the claim without contradiction or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Her responsibilities also include developing strategies to monetize fitness programs and managing the integration of technological advancements in gym operations.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly mentions that Claire Gautier du Payet is interested in finding innovative ways to monetize fitness programs, which supports the first part of the fact. Source [2] describes her leading workshops on using new digital tools to help members track performance, which aligns with managing the integration of technological advancements in gym operations. Together, these sources sufficiently support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "she is engaged in promoting innovations that encourage physical activity among younger generations.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly describes Claire Gautier du Payet discussing innovation in the fitness sector and emphasizing the importance of cultivating interest in physical activity among younger generations. It also mentions her promotion of partnerships to improve community access to sports. These details directly support the claim that she is engaged in promoting innovations that encourage physical activity among younger generations.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

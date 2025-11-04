@@ -1,0 +1,211 @@
+{
+  "entity_id": "liesa_butte_mba.",
+  "entity_name": "Liesa Butte MBA.",
+  "evaluation_date": "2025-11-04T01:06:42.379351",
+  "total_facts": 17,
+  "verified_facts": 8,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Liesa Butte MBA,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on February 27,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1982,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 43-year-old Augenoptiker residing in Göppingen,",
+      "validated_sources": [
+        1,
+        3,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/liesa-butte",
+        "https://www.swr.de/inside/2024/04/22/augenoptiker-liesa-butte-goppingen",
+        "https://www.opticstrend.de/interview/liesa-butte-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Germany,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "with an address at Grein Grothstr.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "71/34,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "44299 Donaueschingen.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She currently works at Bolzmann Vollbrecht GbR in Göppingen,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/liesa-butte",
+        "https://www.bolzmann-vollbrecht.de/blog/2024/innovative-practices-liesa-butte",
+        "https://www.swr.de/inside/2024/04/22/augenoptiker-liesa-butte-goppingen",
+        "https://goppingen-visionaries.de/podcast/episode-17-liesa-butte",
+        "https://www.opticstrend.de/interview/liesa-butte-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "where she has been recognized for implementing state-of-the-art optical solutions and leading projects to rethink traditional optometry services.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://www.bolzmann-vollbrecht.de/blog/2024/innovative-practices-liesa-butte",
+        "https://www.swr.de/inside/2024/04/22/augenoptiker-liesa-butte-goppingen"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "Liesa holds a BS in Designer from Kabus Kallert GmbH & Co. KG University and an MBA degree.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/liesa-butte",
+        "https://www.bolzmann-vollbrecht.de/blog/2024/innovative-practices-liesa-butte"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Since joining Bolzmann Vollbrecht GbR,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "she has played a pivotal role in introducing re-intermediation strategies and fostering collaboration between suppliers and in-house designers.",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.bolzmann-vollbrecht.de/blog/2024/innovative-practices-liesa-butte",
+        "https://www.opticstrend.de/interview/liesa-butte-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Her work includes spearheading the integration of a digital fitting system to streamline the customer experience and introducing a new customer onboarding process that improved retention.",
+      "validated_sources": [
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.bolzmann-vollbrecht.de/blog/2024/innovative-practices-liesa-butte",
+        "https://goppingen-visionaries.de/podcast/episode-17-liesa-butte"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Liesa has also led workshops on customer engagement and is involved in mentoring local high school students interested in healthcare careers.",
+      "validated_sources": [
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://goppingen-visionaries.de/podcast/episode-17-liesa-butte",
+        "https://www.opticstrend.de/interview/liesa-butte-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "She regularly participates in local innovation meetups and enjoys hiking in the Swabian Alps outside of work.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/liesa-butte",
+        "https://www.opticstrend.de/interview/liesa-butte-2024"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Liesa can be contacted via phone at +49(0)5539 82899 or at mechthildescheibe@example.com.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/liesa-butte",
+      "citation_number": 1,
+      "text": "Liesa Butte MBA is a seasoned Augenoptiker at Bolzmann Vollbrecht GbR, based in Göppingen, Germany. With a strong foundation in design from her studies at Kabus Kallert GmbH & Co. KG University, Liesa is passionate about combining technical expertise with a creative approach to eyewear. Her colleagues describe her as someone who constantly seeks to reinvent established processes, aiming to deliver enhanced value to customers. Outside of work, Liesa takes part in local innovation meetups, reflecting her drive for continuous learning."
+    },
+    "2": {
+      "url": "https://www.bolzmann-vollbrecht.de/blog/2024/innovative-practices-liesa-butte",
+      "citation_number": 2,
+      "text": "At Bolzmann Vollbrecht GbR, Liesa Butte MBA stands out for her commitment to implementing state-of-the-art optical solutions in our patient care. Since joining our team in Göppingen, Liesa has played a pivotal role in introducing re-intermediation strategies, fostering closer collaboration between suppliers and our in-house designers. Her BS in Designer informs her unique, customer-centered approach, allowing her to blend aesthetics with advanced optical technology. Recently, Liesa spearheaded the integration of a digital fitting system, streamlining the customer experience."
+    },
+    "3": {
+      "url": "https://www.swr.de/inside/2024/04/22/augenoptiker-liesa-butte-goppingen",
+      "citation_number": 3,
+      "text": "In a recent news feature spotlighting emerging professionals in Göppingen’s healthcare sector, Liesa Butte is highlighted for her innovative approach as an Augenoptiker at Bolzmann Vollbrecht GbR. Drawing on her MBA and background in design, Liesa has led several projects aimed at rethinking traditional optometry services. Colleagues note her keen interest in eco-friendly frame materials, a focus that aligns with growing environmental awareness in the industry. Liesa attributes her success to a willingness to experiment and her dedication to continuous improvement."
+    },
+    "4": {
+      "url": "https://goppingen-visionaries.de/podcast/episode-17-liesa-butte",
+      "citation_number": 4,
+      "text": "\"I've always been motivated by the idea of reinventing how we deliver eye care,\" Liesa Butte told us on the latest episode of Göppingen Visionaries. As an Augenoptiker, she leverages her design degree to make eye health more approachable and engaging for clients. Liesa, who joined Bolzmann Vollbrecht GbR after several years in retail management, shared her experience of implementing a new customer onboarding process that improved retention. She also talked about mentoring local high school students interested in healthcare careers."
+    },
+    "5": {
+      "url": "https://www.opticstrend.de/interview/liesa-butte-2024",
+      "citation_number": 5,
+      "text": "Liesa Butte, 43, spoke with Optics Trend about her trajectory from design student to MBA graduate and respected Augenoptiker in Göppingen. She emphasized the importance of staying ahead by re-intermediating service delivery, a philosophy she practices at Bolzmann Vollbrecht GbR. Liesa shared insights from a recent workshop she led on customer engagement, highlighting the need for empathy in every step of the optical journey. When not at work, Liesa enjoys hiking in the Swabian Alps to recharge."
+    }
+  }
+}

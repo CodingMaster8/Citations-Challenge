@@ -1,0 +1,198 @@
+{
+  "entity_id": "leonhard_stolze",
+  "entity_name": "Leonhard Stolze",
+  "evaluation_date": "2025-11-04T01:06:19.733722",
+  "total_facts": 15,
+  "verified_facts": 11,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Leonhard Stolze,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonhard-stolze-3729a6",
+        "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation",
+        "https://www.tw-dailynews.com/business/2023/12/07/leonhard-stolze-on-industry-innovation",
+        "https://www.engineerspodcast.com/episode/112-transforming-the-shopfloor-leonhard-stolze"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on May 10,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1961,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a Mechaniker based in Taiwan (TW) with over forty years of industry experience.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonhard-stolze-3729a6",
+        "https://www.tw-dailynews.com/business/2023/12/07/leonhard-stolze-on-industry-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "He currently works at Trubin Schottin AG,",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonhard-stolze-3729a6",
+        "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation",
+        "https://www.engineerspodcast.com/episode/112-transforming-the-shopfloor-leonhard-stolze"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "where he has been employed for the past twelve years.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Stolze holds a BS in Elektroniker from Eberhardt GmbH & Co. OHG University.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonhard-stolze-3729a6"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "Over his tenure at Trubin Schottin AG,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "he has led initiatives such as a project that reduced maintenance downtime by 30% and has been involved in implementing a predictive maintenance system utilizing real-time data.",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Stolze is known for specializing in process optimization and the integration of cost-saving technical solutions at the company.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/leonhard-stolze-3729a6"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "His professional background also includes optimizing maintenance procedures and introducing more sustainable practices in the workplace.",
+      "validated_sources": [
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation",
+        "https://www.tw-dailynews.com/business/2023/12/07/leonhard-stolze-on-industry-innovation",
+        "https://www.engineerspodcast.com/episode/112-transforming-the-shopfloor-leonhard-stolze"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Additionally,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Stolze has taken on mentoring roles for junior staff and participated in trials with automation and digital tools to streamline mechanical systems.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation",
+        "https://www.tw-dailynews.com/business/2023/12/07/leonhard-stolze-on-industry-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "He maintains an interest in cycling,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.engineerspodcast.com/episode/112-transforming-the-shopfloor-leonhard-stolze"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "which he has discussed as influencing his approach to efficiency.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.engineerspodcast.com/episode/112-transforming-the-shopfloor-leonhard-stolze"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/leonhard-stolze-3729a6",
+      "citation_number": 1,
+      "text": "Leonhard Stolze is currently working as a Mechaniker at Trubin Schottin AG, where he brings over four decades of hands-on industry experience. Having completed his BS in Elektroniker from Eberhardt GmbH & Co. OHG University, Leonhard specializes in process optimization and the implementation of cost-saving technical solutions. Colleagues commend his innovative mindset—he's often the first to volunteer for challenging assignments that require creative problem-solving. Outside work, Leonhard is passionate about improving mechanical systems to make them both more efficient and sustainable."
+    },
+    "2": {
+      "url": "https://blog.trubinschottinag.com/insights/leonhard-stolze-technological-transformation",
+      "citation_number": 2,
+      "text": "In this month's employee spotlight, we talk to Leonhard Stolze, who joined Trubin Schottin AG in TW twelve years ago. Leonhard has played a pivotal role in transforming our maintenance procedures, leading a project to reduce downtime by 30% last year. His keen interest in engineering and practical mechanics has made him a mentor for younger team members, who praise his approachable teaching style. Leonhard's recent work includes trialing a new predictive maintenance system that uses real-time data, setting an example of embracing transformation in traditional industries."
+    },
+    "3": {
+      "url": "https://www.tw-dailynews.com/business/2023/12/07/leonhard-stolze-on-industry-innovation",
+      "citation_number": 3,
+      "text": "Leonhard Stolze, a veteran Mechaniker based in TW, highlights the importance of continual learning within engineering. In a recent interview, Stolze recalled how his training at Eberhardt GmbH & Co. OHG University has shaped his problem-solving philosophy, emphasizing the need to adapt technologies to changing markets. As someone known for reducing process inefficiencies, he has also advocated for more sustainable practices within his company. Stolze notes that experimenting outside one’s comfort zone, such as with automation tools, is key to staying relevant."
+    },
+    "4": {
+      "url": "https://www.engineerspodcast.com/episode/112-transforming-the-shopfloor-leonhard-stolze",
+      "citation_number": 4,
+      "text": "‘When you see a workflow that could be simpler, you naturally want to transform it,’ shares Leonhard Stolze during our latest podcast episode on industrial engineering. Stolze, who at 64 continues to work full-time at Trubin Schottin AG, discussed his commitment to implementing reduced waste strategies on the shopfloor. He credits his early exposure to electronics during his degree with helping him understand the interplay between digital tools and mechanical systems. Stolze also reflects on his personal interest in cycling, mentioning how it inspires his approach to efficiency both in and out of the workplace."
+    }
+  }
+}

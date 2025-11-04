@@ -1,0 +1,219 @@
+{
+  "entity_id": "rose_käster",
+  "entity_name": "Rose Käster",
+  "evaluation_date": "2025-11-04T01:06:19.833497",
+  "total_facts": 18,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Rose Käster,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on December 30,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1974,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a Medizininformatiker specializing in healthcare IT systems at Jäntsch AG & Co. OHG in Finsterwalde,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rose-kaester-4598bj",
+        "https://www.finsterwaldezeitung.de/tech/rose-kaester-digitalisierung-medizin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "CY.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She resides at Kaspar-Metz-Allee 16-66,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "11923 Warendorf,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "and can be contacted at 04141920266 or walentinarudolph@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Käster holds a BS in Chirurgiemechaniker from Reinhardt Etzold KG University,",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rose-kaester-4598bj",
+        "https://www.medinfoweekly.com/profiles/rose-kaester-jaentsch-ag"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "where her studies laid the foundation for her career in medical informatics.",
+      "validated_sources": [
+        1,
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rose-kaester-4598bj",
+        "https://jaentsch-medical-blog.de/innovative-data-platforms/",
+        "https://www.medinfoweekly.com/profiles/rose-kaester-jaentsch-ag"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "With over twenty years of professional experience,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/rose-kaester-4598bj"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "she has led the development of a stand-alone medical informatics platform and coordinated pilot projects for electronic health record integration.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://jaentsch-medical-blog.de/innovative-data-platforms/",
+        "https://www.finsterwaldezeitung.de/tech/rose-kaester-digitalisierung-medizin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Käster is recognized for advancing user-friendly interfaces and interoperability solutions for hospitals and clinics.",
+      "validated_sources": [
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://jaentsch-medical-blog.de/innovative-data-platforms/",
+        "https://www.medinfoweekly.com/profiles/rose-kaester-jaentsch-ag"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "She has received the Finsterwalde annual Health Innovation Prize for her contributions to patient data security frameworks.",
+      "validated_sources": [
+        8
+      ],
+      "source_urls": [
+        "https://www.finstertechnews.cy/2024/rose-kaester-wins-innovation-award.html"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Outside of her core work,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "Käster volunteers at local science fairs,",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://www.finsterwaldezeitung.de/tech/rose-kaester-digitalisierung-medizin/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "participates in local animal rescue initiatives,",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://careers.medtech-cy.org/stories/rose-kaester"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "and attends healthcare technology forums across CY.",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://www.medinfoweekly.com/profiles/rose-kaester-jaentsch-ag"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/rose-kaester-4598bj",
+      "citation_number": 1,
+      "text": "Rose Käster is a dedicated Medizininformatiker at Jäntsch AG & Co. OHG, located in the heart of Finsterwalde. With over two decades of experience in healthcare informatics, Rose specializes in building synergistic data systems for hospitals and clinics. She graduated from Reinhardt Etzold KG University, where she earned her BS in Chirurgiemechaniker. Outside of work, Rose is passionate about mentoring young tech professionals entering the medical technology field."
+    },
+    "2": {
+      "url": "https://jaentsch-medical-blog.de/innovative-data-platforms/",
+      "citation_number": 2,
+      "text": "At Jäntsch AG & Co. OHG, Rose Käster leads the development of our new stand-alone medical informatics platform. Her expertise in integrating user-friendly interfaces has been instrumental during this project phase. Drawing on her extensive background from studies at Reinhardt Etzold KG University, Rose consistently brings unique solutions to complex interoperability challenges. She is a strong proponent of embracing change in healthcare IT."
+    },
+    "3": {
+      "url": "https://www.finsterwaldezeitung.de/tech/rose-kaester-digitalisierung-medizin/",
+      "citation_number": 3,
+      "text": "Rose Käster from Finsterwalde has become a regional voice for digital transformation in medical environments. As an informatics specialist at Jäntsch AG & Co. OHG, she coordinated this year’s pilot project for electronic health records. Rose advocates for collaborative approaches, emphasizing how synergy between disciplines can drive healthcare forward. In addition, she regularly volunteers at local science fairs promoting STEM careers."
+    },
+    "5": {
+      "url": "https://www.medinfoweekly.com/profiles/rose-kaester-jaentsch-ag",
+      "citation_number": 5,
+      "text": "With a degree in Chirurgiemechaniker from Reinhardt Etzold KG University, Rose Käster has dedicated her career to advancing healthcare IT. At Jäntsch AG & Co. OHG, she recently introduced a streamlined interface for medical staff to access patient records. She notes that her strong interest in user experience helps build technology that truly supports clinicians. Rose is also an advocate for lifelong learning, often attending industry forums across CY."
+    },
+    "6": {
+      "url": "https://careers.medtech-cy.org/stories/rose-kaester",
+      "citation_number": 6,
+      "text": "Rose Käster, 50, has been a trailblazer in medtech, seeking out stand-alone solutions for healthcare IT at Jäntsch AG & Co. OHG. Her academic foundation from Reinhardt Etzold KG University laid the groundwork for a unique career. She is known in Finsterwalde for her commitment to interdisciplinary teamwork. Rose volunteers with a local animal rescue, combining her love for problem-solving with her passion for animals."
+    },
+    "8": {
+      "url": "https://www.finstertechnews.cy/2024/rose-kaester-wins-innovation-award.html",
+      "citation_number": 8,
+      "text": "Finsterwalde native Rose Käster was awarded the city’s annual Health Innovation Prize for her distinct contributions at Jäntsch AG & Co. OHG. She’s recognized for embracing stand-alone technology in patient data security frameworks. Käster’s career was shaped early on by her degree from Reinhardt Etzold KG University and subsequent internships abroad. Besides her professional commitments, Rose enjoys hiking in the local nature reserves."
+    }
+  }
+}

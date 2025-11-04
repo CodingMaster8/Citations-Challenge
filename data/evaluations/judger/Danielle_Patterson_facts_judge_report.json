@@ -1,0 +1,96 @@
+{
+  "entity_name": "Danielle Patterson",
+  "evaluation_date": "2025-11-04T01:08:06.194936",
+  "total_facts": 11,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a journalist and evening news anchor at Johnson,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Danielle Patterson anchors the evening news for Johnson, Morris and Hays, which supports the claim that she is an evening news anchor at Johnson. The same source also describes her as being part of Lindaborough's broadcasting scene, implying her role as a journalist. Therefore, the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Morris and Hays in Lindaborough",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1\u20135) consistently state that Danielle Patterson works for or broadcasts at Johnson, Morris and Hays, and that this organization is located in Lindaborough, KG. Each source explicitly connects both the company name and the location, directly supporting the fact that Morris and Hays operates in Lindaborough. There are no contradictions or missing elements related to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "She holds a BS in Journalism from Stephens PLC University.",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [5] explicitly state that Danielle Patterson has a BS (or degree) in Journalism from Stephens PLC University. There is no contradiction or ambiguity in the wording, and both sources directly support the educational credential claimed in the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Over her more than ten-year career,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [5] explicitly states that Danielle Patterson 'brings over a decade of field experience to her role,' which directly supports the claim that she has had a career spanning more than ten years. The phrasing 'over a decade' is equivalent to 'more than ten years,' so the citation accurately and sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "she has become a staple in Lindaborough's broadcasting scene,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly describes Danielle Patterson as 'a staple voice in Lindaborough's broadcasting scene,' which directly supports the claim that she has become a staple in that scene. The wording in the source matches the fact almost verbatim, leaving no ambiguity or missing elements. There are no extraneous citations that fail to support the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "Morris and Hays three years ago.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Danielle Patterson joined the broadcasting team at Johnson, Morris and Hays three years ago. This directly supports the fact that connects Danielle Patterson with Morris and Hays and the timeframe of three years ago.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_017",
+      "fact": "Danielle is known for launching several acclaimed news segments,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Danielle Patterson has launched several segments that have received regional acclaim, which directly supports the claim that she is known for launching several acclaimed news segments. The phrasing in the source aligns closely with the fact, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_018",
+      "fact": "implementing audience feedback systems",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [3] explicitly states that Danielle Patterson emphasized implementing audience feedback systems, which directly supports the fact. The description connects her implementation of these systems to improved station ratings, confirming her involvement and the relevance of the activity. There are no contradictions or missing elements relative to the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_019",
+      "fact": "and focusing on digital platform strategies to increase audience reach and station ratings.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly mentions Danielle Patterson's interest in leveraging digital platforms for wider reach, which supports the 'digital platform strategies to increase audience reach' portion of the fact. It also states that her emphasis on implementing audience feedback systems has boosted station ratings, which supports the 'increase station ratings' portion. Together, these details substantiate the claim that she focuses on digital platform strategies to expand audience reach and improve ratings.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_020",
+      "fact": "Her work includes a record-breaking series on local entrepreneurship and the development of a podcast featuring under-reported local stories.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Danielle Patterson's series on local entrepreneurship broke prior viewership records, directly supporting the 'record-breaking series' portion of the fact. Source [5] confirms that she is developing a podcast on under-reported local stories, supporting the second part of the claim. Together, these citations accurately and sufficiently support all elements of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_021",
+      "fact": "Danielle frequently offers workshops for aspiring reporters and volunteers at the Lindaborough local library to support teen media literacy.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Danielle Patterson regularly offers workshops for aspiring reporters, directly supporting the first part of the fact. Source [4] confirms that she volunteers at the local library in Lindaborough helping teens develop media literacy skills, which supports the second part. Both elements of the fact are clearly and directly supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

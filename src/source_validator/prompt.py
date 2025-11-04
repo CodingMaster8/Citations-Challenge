@@ -8,7 +8,7 @@ You will receive structured input containing:
 
 Your mission is to determine which sources directly substantiate NEW factual content that extends beyond what is already known.
 
-If the original facts already cover the entire content of the input fact, you must return an empty list of sources.
+If the original facts already cover the entire content of the input fact, you MUST RETURN AN EMPTY list of sources. For example if the name, birthdate, or well-known achievements are already in the original facts, do not cite sources for those details.
 
 ## CORE OBJECTIVE
 

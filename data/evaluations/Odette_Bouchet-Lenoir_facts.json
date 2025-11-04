@@ -1,0 +1,200 @@
+{
+  "entity_id": "odette_bouchet-lenoir",
+  "entity_name": "Odette Bouchet-Lenoir",
+  "evaluation_date": "2025-11-04T01:06:36.933064",
+  "total_facts": 17,
+  "verified_facts": 10,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Odette Bouchet-Lenoir,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on April 16,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1972,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a conservateur territorial de bibliothèques at Voisin Rémy SA in Sainte Olivier-les-Bains,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/odette-bouchet-lenoir-507aa9b9/",
+        "https://news.sainteolivierlocal.fr/arts-culture/2024/04/21/bouchet-lenoir-libraries-innovation",
+        "https://blog.voisinremy.fr/2024/03/12/rencontre-avec-odette-bouchet-lenoir/",
+        "https://podcasts.biblioactu.bz/episodes/odette-bouchet-lenoir-episode35"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "BZ.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "She resides at rue de Poulain,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "47815 Sainte AntoinetteBourg,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "and can be reached at 02 77 83 61 18 or christophejoly@example.net.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Bouchet-Lenoir holds a Bachelor of Science from Lagarde University and has led Voisin Rémy SA’s library services for several years.",
+      "validated_sources": [
+        1,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/odette-bouchet-lenoir-507aa9b9/",
+        "https://podcasts.biblioactu.bz/episodes/odette-bouchet-lenoir-episode35"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "With over two decades of experience,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/odette-bouchet-lenoir-507aa9b9/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "she specializes in curating and managing diverse library collections and modernizing archival systems.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/odette-bouchet-lenoir-507aa9b9/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Her projects have included initiatives to repurpose underutilized library spaces for workshops and exhibitions,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://news.sainteolivierlocal.fr/arts-culture/2024/04/21/bouchet-lenoir-libraries-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "as well as collaborations with local artists on immersive educational installations.",
+      "validated_sources": [
+        3
+      ],
+      "source_urls": [
+        "https://blog.voisinremy.fr/2024/03/12/rencontre-avec-odette-bouchet-lenoir/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Bouchet-Lenoir advocates for sustainable practices in libraries,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://news.sainteolivierlocal.fr/arts-culture/2024/04/21/bouchet-lenoir-libraries-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "such as eco-friendly material sourcing,",
+      "validated_sources": [
+        2
+      ],
+      "source_urls": [
+        "https://news.sainteolivierlocal.fr/arts-culture/2024/04/21/bouchet-lenoir-libraries-innovation"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "and frequently organizes community events including reading hackathons.",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://podcasts.biblioactu.bz/episodes/odette-bouchet-lenoir-episode35"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "She integrates digital technologies and leverages historic architectural features to support community learning within Sainte Olivier-les-Bains.",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/odette-bouchet-lenoir-507aa9b9/",
+        "https://blog.voisinremy.fr/2024/03/12/rencontre-avec-odette-bouchet-lenoir/"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/odette-bouchet-lenoir-507aa9b9/",
+      "citation_number": 1,
+      "text": "Odette Bouchet-Lenoir is an experienced conservateur territorial de bibliothèques at Voisin Rémy SA, based in Sainte Olivier-les-Bains. She has a Bachelor of Science from Lagarde University and brings over two decades of expertise in curating and managing diverse collections. Odette is passionate about promoting inclusive access to knowledge and specializes in modernizing archival systems. She enjoys collaborating on innovative repurposing projects, particularly those that foster community engagement and the integration of digital technologies."
+    },
+    "2": {
+      "url": "https://news.sainteolivierlocal.fr/arts-culture/2024/04/21/bouchet-lenoir-libraries-innovation",
+      "citation_number": 2,
+      "text": "Voisin Rémy SA’s conservateur territorial de bibliothèques, Odette Bouchet-Lenoir, has launched a new initiative aimed at generating fresh cultural interest in Sainte Olivier-les-Bains. Having studied at Lagarde University, Bouchet-Lenoir has been praised by locals for her creative programs that repurpose underutilized library spaces for workshops and exhibitions. She is a strong advocate for eco-friendly library practices as well, including sustainable material sourcing. The initiative is expected to draw in a more diverse audience this summer."
+    },
+    "3": {
+      "url": "https://blog.voisinremy.fr/2024/03/12/rencontre-avec-odette-bouchet-lenoir/",
+      "citation_number": 3,
+      "text": "This month, we sat down with Odette Bouchet-Lenoir, our conservateur territorial de bibliothèques, to discuss her ongoing projects at Voisin Rémy SA. Odette talked at length about her passion for leveraging historic architectural features in new ways to support community learning. When not transforming reading rooms or developing maker spaces, she’s often outdoors, drawing inspiration from the local landscapes of Sainte Olivier-les-Bains. Her favorite recent achievement is collaborating with local artists to create immersive educational installations."
+    },
+    "4": {
+      "url": "https://podcasts.biblioactu.bz/episodes/odette-bouchet-lenoir-episode35",
+      "citation_number": 4,
+      "text": "\"As I reflect on three decades in the library world, I see so much potential to generate new ideas from existing resources,\" says Odette Bouchet-Lenoir, guest on today’s episode. Based in Sainte Olivier-les-Bains, Odette has led Voisin Rémy SA’s library services for several years. Her interests in creative repurposing and lifelong learning often guide the events she organizes, including recent local ‘reading hackathons.’ Off the clock, Odette enjoys exploring culinary traditions—a passion she attributes to her grandmother, who was a renowned chef in the region."
+    }
+  }
+}

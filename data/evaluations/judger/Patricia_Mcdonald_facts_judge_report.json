@@ -1,0 +1,96 @@
+{
+  "entity_name": "Patricia Mcdonald",
+  "evaluation_date": "2025-11-04T01:07:51.198649",
+  "total_facts": 11,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Patricia Mcdonald,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources [1], [2], [5], [6], and [7] explicitly mention Patricia Mcdonald by name and provide consistent biographical and professional details about her. Since the fact only states her name ('Patricia Mcdonald,'), the citations sufficiently confirm her existence and identity as described. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 55-year-old physician based in WS,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Dr. Patricia Mcdonald is 'now 55' and a 'physician at Hunter Inc. in WS,' directly confirming both her age and professional location. Sources [1], [4], [5], and [7] consistently describe her as a physician working in WS, reinforcing the location and occupation aspects. No contradictions are present, and the age detail is specifically supported by [6]. Therefore, the citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "where she practices at Hunter Inc\u2019s central hospital.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently identify Patricia Mcdonald as a physician or hospital doctor at Hunter Inc\u2019s central hospital (or hospital) in WS. Source [1] explicitly states she is a dedicated physician at Hunter Inc's central hospital. Sources [2], [4], and [7] also confirm her role at Hunter Inc\u2019s hospital in WS, reinforcing the claim. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "She earned a BS in Biomedical Sciences from Beck Inc University in 1991.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Patricia Mcdonald earned a BS in Biomedical Sciences from Beck Inc University, confirming both the degree and the institution. Source [6] identifies her as an alumna of Beck Inc University, Class of '91, which supports the 1991 graduation year. Together, these sources fully substantiate the claim that she earned a BS in Biomedical Sciences from Beck Inc University in 1991.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "At Hunter Inc,",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources (1, 2, 4, 5, and 6) explicitly state that Patricia Mcdonald works at or is a physician/doctor at Hunter Inc, confirming her affiliation with the organization. Each source consistently identifies her as being employed at Hunter Inc in WS, providing direct support for the fact. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Dr. Mcdonald has led initiatives to improve front-line healthcare service delivery,",
+      "is_accurately_cited": true,
+      "reasoning": "All three cited sources ([2], [4], and [7]) provide consistent evidence that Dr. Patricia Mcdonald has led or spearheaded initiatives aimed at improving front-line healthcare service delivery. Source [2] explicitly states she 'has spearheaded several initiatives aimed at transforming service delivery on the front-line.' Source [4] discusses her focus on transforming front-line healthcare and her work streamlining outbreak response protocols. Source [7] mentions her launching a local initiative to increase front-line staff participation in mobile health education. Together, these sources directly and sufficiently support the claim that she has led initiatives to improve front-line healthcare service delivery.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "including piloting a telehealth outreach program and spearheading mobile health education for front-line staff.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Dr. Patricia Mcdonald is currently piloting a new telehealth outreach initiative, which directly supports the first part of the fact. Source [7] mentions that she launched a local initiative to increase front-line staff participation in mobile health education, which supports the second part of the fact. Both elements of the claim are clearly and directly supported by the cited sources, with no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "She has also coordinated community health drives and regional fundraisers supporting telemedicine education.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Patricia Mcdonald led a successful fundraiser for regional telemedicine education, directly supporting the 'regional fundraisers supporting telemedicine education' portion of the fact. Source [7] describes her coordinating outreach events aimed at teaching families how to navigate modern healthcare, which aligns with 'coordinated community health drives.' Together, these sources sufficiently and accurately support both components of the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "Her work includes developing strategies to monetize underutilized hospital services while focusing on transforming healthcare systems for efficiency and sustainability.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Patricia Mcdonald champions projects that seek to monetize underutilized hospital services, directly supporting the first part of the fact. Sources [3] and [4] both describe her focus on transforming healthcare practices and systems\u2014[3] mentions transformative practices that drive revenue and interdepartmental collaboration, while [4] discusses her focus on transforming front-line healthcare into a more adaptable, monetizable model. Together, these sources substantiate that her work involves both monetization strategies and system transformation aimed at efficiency and sustainability.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Dr. Mcdonald remains actively involved in alumni mentorship at her alma mater and regularly participates in local medical workshops.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Dr. Patricia Mcdonald remains actively involved with her university's alumni mentorship programs, directly supporting the first part of the fact. Source [5] notes that she 'regularly speaks at local medical workshops,' which supports the second part of the fact. Together, these citations accurately and sufficiently substantiate both components of the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "Colleagues have noted her hands-on approach in adopting new healthcare technologies and implementing interdepartmental collaborations.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly mentions that Dr. Patricia Mcdonald has a hands-on approach and an ability to quickly adapt to new healthcare technologies, and that colleagues note her interest in digital health platforms. Source [3] states that she highlighted the importance of interdepartmental collaboration and is piloting a telehealth outreach initiative. Together, these sources directly support both elements of the fact: her hands-on approach to adopting new healthcare technologies and her role in implementing interdepartmental collaborations.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

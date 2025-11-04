@@ -1,0 +1,131 @@
+{
+  "entity_name": "\u4e95\u4e0a \u3042\u3059\u304b",
+  "evaluation_date": "2025-11-04T01:09:05.579899",
+  "total_facts": 13,
+  "accurately_cited": 10,
+  "fact_results": [
+    {
+      "fact_id": "fact_001",
+      "fact": "Asuka Inoue (\u4e95\u4e0a \u3042\u3059\u304b)",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources ([1], [2], [4], [5], [6]) consistently refer to an individual named Asuka Inoue (\u4e95\u4e0a\u3042\u3059\u304b), confirming that the romanized name 'Asuka Inoue' corresponds to the Japanese name '\u4e95\u4e0a\u3042\u3059\u304b'. Each source explicitly mentions both the romanized and Japanese forms or provides sufficient context (same employer, same city, same occupation) to confirm they refer to the same person. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_003",
+      "fact": "1961,",
+      "is_accurately_cited": false,
+      "reasoning": "None of the cited sources explicitly mention the year 1961 or provide a birth year for \u4e95\u4e0a\u3042\u3059\u304b. Source [6] states that Asuka Inoue is 64 years old, which could imply a birth year around 1959\u20131960 depending on the current year, but this is an inference and not a direct statement of 1961. Therefore, the fact '1961' is not directly or sufficiently supported by the provided citations.",
+      "missing_support": [
+        "Birth year 1961"
+      ],
+      "excess_citations": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 64-year-old resident of Fussa City,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Asuka Inoue is a longtime resident of Fussa City and that she is 64 years old. Both elements of the fact\u2014the age (64) and the residence (Fussa City)\u2014are directly supported by the cited source. There are no contradictions or missing details relevant to this fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "SK,",
+      "is_accurately_cited": false,
+      "reasoning": "The fact 'SK,' is ambiguous and incomplete. None of the cited sources explicitly define or reference 'SK' as a standalone fact. While source [1] mentions 'Fussa City, SK,' this appears to be a location abbreviation rather than a factual statement about the entity itself. The other sources ([2], [4], [5], [6]) do not mention 'SK' at all. Therefore, the citations do not accurately or sufficiently support the fact as stated.",
+      "missing_support": [
+        "Clarification of what 'SK' refers to (e.g., a location, organization, or other entity)"
+      ],
+      "excess_citations": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "She works as a fortune teller at Nakagawa Electric LLC in Fussa City and has been with the company for over 15 years.",
+      "is_accurately_cited": true,
+      "reasoning": "All cited sources consistently identify \u4e95\u4e0a\u3042\u3059\u304b (Asuka Inoue) as a fortune teller (\u5360\u3044\u5e2b) at Nakagawa Electric LLC (\u4e2d\u5ddd\u96fb\u6c17\u5408\u540c\u4f1a\u793e) located in Fussa City. Source [2] explicitly states that she has been with the company for over 15 years, directly supporting the duration claim. Sources [1], [5], and [6] corroborate her role and location, though they do not mention tenure. There are no contradictions among the sources, and the combination of [2] with the others provides sufficient evidence for the full fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "Asuka earned her bachelor's degree from Sato Information University (\u5408\u540c\u4f1a\u793e\u4f50\u85e4\u60c5\u5831 University)",
+      "is_accurately_cited": true,
+      "reasoning": "Both cited sources [1] and [6] explicitly state that Asuka Inoue earned or studied for a bachelor's degree at Sato Information University (\u5408\u540c\u4f1a\u793e\u4f50\u85e4\u60c5\u5831 University). Source [1] mentions she earned a Bachelor's from Sato Information University, and source [6] confirms she studied at \u5408\u540c\u4f1a\u793e\u4f50\u85e4\u60c5\u5831 University. Together, they directly support the claim that she earned her bachelor's degree from that institution. There are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "where she specialized in traditional Japanese papermaking (\u548c\u7d19\u8077\u4eba).",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources ([1], [2], [4], [6]) explicitly mention that Asuka Inoue has a background, studies, or specialization in traditional Japanese papermaking (\u548c\u7d19\u8077\u4eba or washi craft). Each source consistently ties this specialization to her education or background, confirming the fact. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "She applies her background in washi craft to create custom fortune-telling cards.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [6] explicitly states that Asuka Inoue majored in washi craft and that she credits her papermaking experience as inspiration for her approach to fortune telling, establishing her background in washi craft and its influence on her practice. Source [5] mentions that she maintains a digital archive of her custom washi tarot decks, directly linking her washi craft background to the creation of custom fortune-telling cards. Together, these sources sufficiently and accurately support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "she utilizes E-Enable methodologies and technology to streamline consultations,",
+      "is_accurately_cited": true,
+      "reasoning": "Sources [1], [3], [4], and [5] consistently describe Asuka Inoue (\u4e95\u4e0a\u3042\u3059\u304b) as integrating technology and E-Enable methodologies into her consultation process. Source [1] explicitly mentions her being known for e-enabling operational processes to streamline client interactions. Source [3] notes her hobby of researching E-Enable technology and her focus on efficiently organizing client concerns. Source [4] details her use of cloud-based tools to streamline scheduling, directly supporting the 'streamline consultations' aspect. Source [5] explicitly states she leverages E-Enable methodologies and technology to organize consultations and maintain digital archives. Together, these sources provide direct and sufficient evidence that she utilizes E-Enable methodologies and technology to streamline consultations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_013",
+      "fact": "manage scheduling,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [4] explicitly states that Asuka Inoue 'streamlined scheduling for her clients using cloud-based tools,' which directly supports the claim that she manages scheduling. The description clearly attributes scheduling management activities to her, fulfilling the fact's requirement.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "and maintain a digital archive of her tarot decks.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that \u4e95\u4e0a\u3042\u3059\u304b 'continually leverages technology to organize her consultations and maintain a digital archive of her custom \u548c\u7d19 tarot decks.' This directly supports the claim that she maintains a digital archive of her tarot decks. The source provides clear, specific evidence matching the fact, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "Asuka also hosts monthly tarot workshops and frequently sets up fortune-telling booths at local events.",
+      "is_accurately_cited": false,
+      "reasoning": "Source [2] explicitly states that Asuka hosts monthly tarot workshops, which supports the first part of the fact. However, neither [2] nor [4] mention her setting up fortune-telling booths at local events. Source [4] only notes that she started reading palms at local festivals before joining Nakagawa, which implies past activity rather than current or frequent participation. Therefore, the claim about 'frequently setting up fortune-telling booths at local events' is not supported by the provided citations.",
+      "missing_support": [
+        "frequently sets up fortune-telling booths at local events"
+      ],
+      "excess_citations": [
+        4
+      ]
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "She is an active presenter for the Operative Insights Association and mentors younger practitioners.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Inoue Asuka is a member of the Operative Insights Association and that she frequently presents there, which supports the 'active presenter' portion of the fact. Source [6] directly mentions that she continues to mentor younger practitioners, confirming the mentoring aspect. Together, the two sources fully substantiate both components of the claim without contradiction.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

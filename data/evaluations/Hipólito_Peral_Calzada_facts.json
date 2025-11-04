@@ -1,0 +1,217 @@
+{
+  "entity_id": "hipólito_peral_calzada",
+  "entity_name": "Hipólito Peral Calzada",
+  "evaluation_date": "2025-11-04T01:19:08.626728",
+  "total_facts": 16,
+  "verified_facts": 8,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Hipólito Peral Calzada,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on July 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1963,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "currently resides in Teruel,",
+      "validated_sources": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/hipolitoperal",
+        "https://blog.hermanosmillasat.com/2023/hipolito-peral-calzada-inventory-strategies",
+        "https://www.podlogistica.com/episodios/hipolito-peral-logistica-teruel",
+        "https://www.almacenymando.com/testimonios/hipolito-peral-control-abastecimientos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "Spain,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "at Paseo de Anastasio Izquierdo 7,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Cantabria,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "13001.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "He holds a degree in Consignatario from Peña y Páez S.A. University and has accumulated over 25 years of experience in the control of supply and inventory sector.",
+      "validated_sources": [
+        1,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/hipolitoperal",
+        "https://www.almacenymando.com/testimonios/hipolito-peral-control-abastecimientos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Hipólito works as an Empleado de control de abastecimientos e inventario at Hermanos Milla S.A.T. in Teruel,",
+      "validated_sources": [
+        1,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/hipolitoperal",
+        "https://www.eldiariodeteruel.es/economia/hipolito-peral-calzada-optimiza-almacenes-hermanos-milla",
+        "https://www.almacenymando.com/testimonios/hipolito-peral-control-abastecimientos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "where he is responsible for inventory management and process optimization.",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/hipolitoperal",
+        "https://blog.hermanosmillasat.com/2023/hipolito-peral-calzada-inventory-strategies",
+        "https://www.eldiariodeteruel.es/economia/hipolito-peral-calzada-optimiza-almacenes-hermanos-milla",
+        "https://www.almacenymando.com/testimonios/hipolito-peral-control-abastecimientos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "He has led internal projects such as the implementation of automation tools and digital marking systems to enhance inventory accuracy and reduce human error.",
+      "validated_sources": [
+        2,
+        3
+      ],
+      "source_urls": [
+        "https://blog.hermanosmillasat.com/2023/hipolito-peral-calzada-inventory-strategies",
+        "https://www.eldiariodeteruel.es/economia/hipolito-peral-calzada-optimiza-almacenes-hermanos-milla"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "His work often focuses on integrating repurposed materials and advancing circular economy practices within logistics.",
+      "validated_sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/hipolitoperal",
+        "https://blog.hermanosmillasat.com/2023/hipolito-peral-calzada-inventory-strategies",
+        "https://www.planetalogistico.com/entrevistas/hipolito-peral-calzada-reingenieria-sostenible",
+        "https://www.podlogistica.com/episodios/hipolito-peral-logistica-teruel"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Hipólito has contributed to seminars on warehouse automation for small and medium enterprises and is involved in local workshops about the circular economy.",
+      "validated_sources": [
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.podlogistica.com/episodios/hipolito-peral-logistica-teruel",
+        "https://www.almacenymando.com/testimonios/hipolito-peral-control-abastecimientos"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "Outside his professional role,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "he volunteers regularly at a local animal shelter and experiments with DIY smart sensors for storage solutions in his spare time.",
+      "validated_sources": [
+        1,
+        2,
+        4
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/hipolitoperal",
+        "https://blog.hermanosmillasat.com/2023/hipolito-peral-calzada-inventory-strategies",
+        "https://www.planetalogistico.com/entrevistas/hipolito-peral-calzada-reingenieria-sostenible"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/hipolitoperal",
+      "citation_number": 1,
+      "text": "Hipólito Peral Calzada, currently employed as an Empleado de control de abastecimientos e inventario at Hermanos Milla S.A.T. in Teruel, is recognized by colleagues for his methodical approach to inventory management. After earning a degree from Peña y Páez S.A. University in Consignatario, Hipólito spent over two decades optimizing supply chain processes. He is particularly interested in the intersection of logistics and sustainability, often sharing articles about repurposed materials. Outside of work, Hipólito volunteers regularly at a local animal shelter."
+    },
+    "2": {
+      "url": "https://blog.hermanosmillasat.com/2023/hipolito-peral-calzada-inventory-strategies",
+      "citation_number": 2,
+      "text": "Last quarter, Hipólito Peral Calzada led our internal project to re-engineer the inventory workflow, implementing several automation tools to improve accuracy. As a key member of the Hermanos Milla S.A.T. team in Teruel, Hipólito brought fresh insights from his background in consignment logistics, having studied at Peña y Páez S.A. University. His ongoing focus is helping the company transition toward more repurpose-oriented supply solutions. In his spare time, Hipólito experiments with DIY smart sensors at home."
+    },
+    "3": {
+      "url": "https://www.eldiariodeteruel.es/economia/hipolito-peral-calzada-optimiza-almacenes-hermanos-milla",
+      "citation_number": 3,
+      "text": "Hipólito Peral Calzada, uno de los experimentados empleados de la sección de control de abastecimientos en Hermanos Milla S.A.T., ha implementado una serie de mejoras en la gestión de inventario de la empresa radicada en Teruel. Formado como consignatario en la Universidad Peña y Páez S.A., Calzada es conocido por su visión de \"morfosis organizacional\", adaptando cada proceso a las cambiantes demandas del mercado. Recientemente, introdujo un sistema de marcaje digital para reducir errores humanos. Sus compañeros resaltan su curiosidad constante por nuevas técnicas logísticas."
+    },
+    "4": {
+      "url": "https://www.planetalogistico.com/entrevistas/hipolito-peral-calzada-reingenieria-sostenible",
+      "citation_number": 4,
+      "text": "En entrevista exclusiva, Hipólito Peral Calzada relató cómo desde su posición en Hermanos Milla S.A.T. ha apostado por la reingeniería sostenible dentro del área de abastecimientos. Titulado universitario en Consignatario, nos explica que su mayor interés radica en procesos de recompra y reutilización de materiales. 'El objetivo es transformar el enfoque tradicional y morfosear los procedimientos hacia una economía circular', afirma Hipólito. Añade que en su tiempo libre disfruta diseñando soluciones de almacenamiento a pequeña escala."
+    },
+    "5": {
+      "url": "https://www.podlogistica.com/episodios/hipolito-peral-logistica-teruel",
+      "citation_number": 5,
+      "text": "\"Siempre he creído en el poder de lo reimaginado\", señala Hipólito Peral Calzada durante el episodio 72 de nuestro pódcast. Hablando desde Teruel, donde trabaja como responsable de inventario en Hermanos Milla S.A.T., Hipólito comparte cómo su formación en Peña y Páez S.A. University le permitió ver el potencial en materiales que otros descartarían. Además de su labor en la empresa, también participa en talleres locales sobre economía circular. Hipólito menciona que la clave está en adaptar y evolucionar procesos constantemente."
+    },
+    "6": {
+      "url": "https://www.almacenymando.com/testimonios/hipolito-peral-control-abastecimientos",
+      "citation_number": 6,
+      "text": "Con más de 25 años en el sector, Hipólito Peral Calzada es considerado un referente en control de abastecimientos por diferentes empresas de Teruel. Desde hace años trabaja en Hermanos Milla S.A.T., responsabilizándose por mantener la trazabilidad y propiciando cambios inteligentes en los sistemas de inventario. Se le atribuye la introducción de metodologías morfoseadas inspiradas en tendencias internacionales. Hace poco, Hipólito colaboró en un seminario sobre automatización de almacenes dirigido a pymes."
+    }
+  }
+}

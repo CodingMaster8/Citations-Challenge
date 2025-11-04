@@ -1,0 +1,96 @@
+{
+  "entity_name": "Adoraci\u00f3n Quero Pinto",
+  "evaluation_date": "2025-11-04T01:08:35.656781",
+  "total_facts": 11,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_004",
+      "fact": "is a 29-year-old agricultor currently residing in Italy.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Adoraci\u00f3n Quero Pinto is a 29-year-old agricultor currently residing in Italy. This directly supports all components of the fact: her age (29), occupation (agricultor), and current residence (Italy). There are no contradictions or missing elements, and the citation fully substantiates the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "She works at Miner\u00eda Cuadrado y Asociados S.L.",
+      "is_accurately_cited": true,
+      "reasoning": "All five cited sources explicitly state that Adoraci\u00f3n Quero Pinto works at Miner\u00eda Cuadrado y Asociados S.L. Each source mentions her current role or activities within that company, confirming her employment there. There are no contradictions or missing elements relative to the fact being verified. The fact is simple and fully supported by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where she has played a key role in implementing sustainable farming practices and integrating digital technologies into agricultural workflows.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Adoraci\u00f3n Quero Pinto has been instrumental in implementing sustainable farming practices and is enthusiastic about integrating digital tools into traditional agriculture, which directly supports both parts of the fact. Source [3] reinforces her involvement with digital technologies by describing her collaboration with IT engineers to develop field monitoring apps, aligning with the integration of digital technologies into agricultural workflows. Source [5] further supports the claim by noting her advocacy for integrated tech solutions to modernize agricultural workflows. Together, these sources consistently and sufficiently substantiate the claim that she has played a key role in implementing sustainable farming practices and integrating digital technologies into agriculture.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "Quero Pinto holds a degree in investigative sciences\u2014sometimes noted as detective science\u2014from Olmedo & Asociados S.L. University.",
+      "is_accurately_cited": true,
+      "reasoning": "All four cited sources explicitly mention that Adoraci\u00f3n Quero Pinto studied or holds a degree in investigative or detective science from Olmedo & Asociados S.L. University. Source [1] refers to a background in investigative sciences, [2] mentions detective training from the same university, [3] discusses her academic research in detective science, and [4] quotes her referencing her degree from Olmedo & Asociados S.L. University. Together, these sources consistently and directly support the claim that she holds a degree in investigative (detective) sciences from that institution.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "she has led initiatives such as trialing triple-buffered nutrient and irrigation systems,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Adoraci\u00f3n Quero Pinto has led an initiative to trial triple-buffered nutrient solutions, and source [4] quotes her discussing testing triple-buffered irrigation systems. Together, these sources directly support the claim that she has led initiatives involving trialing triple-buffered nutrient and irrigation systems. Both the leadership and the specific types of systems (nutrient and irrigation) are covered by the citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "as well as designing data-driven protocols to improve operational efficiency.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Adoraci\u00f3n Quero Pinto designed a data-driven protocol to compare results with legacy methods, and that this initiative advanced operational efficiency on partner farms. This directly supports the claim that she designed data-driven protocols to improve operational efficiency. The citation is specific and consistent with the fact, with no missing or contradictory elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She collaborates with IT engineers to develop field monitoring applications and experiments with sensor technologies in crop management.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Adoraci\u00f3n Quero Pinto collaborates with IT engineers to develop field monitoring apps, directly supporting the first part of the fact. Source [1] mentions that she frequently experiments with new sensor technologies in agriculture, which supports the second part of the fact regarding sensor technologies in crop management. Together, the two sources provide sufficient and consistent evidence for the entire claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Quero Pinto has contributed to regional startups focused on smart supply networks and is involved in re-intermediating supply chains to support local producers.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Adoraci\u00f3n Quero Pinto has contributed to regional startups focused on smart supply networks and is known for advocating re-intermediate platforms to modernize agricultural workflows, which directly supports both parts of the fact. Source [3] further corroborates her involvement in re-intermediating supply chains to benefit local producers. Together, these sources provide sufficient and consistent evidence for the claim.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "she volunteers with a local food cooperative aimed at reducing food waste.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [1] explicitly states that Adoraci\u00f3n Quero Pinto volunteers with a local food cooperative focused on reducing waste. This directly supports the claim that she volunteers with a local food cooperative aimed at reducing food waste. All elements of the fact\u2014her volunteer activity, the cooperative's local nature, and its goal of reducing food waste\u2014are clearly supported by the source.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_015",
+      "fact": "In 2024, Adoraci\u00f3n Quero Pinto was recognized on the 2024 Farm Tech Innovators List.",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [5] explicitly states that Adoraci\u00f3n Quero Pinto, a 29-year-old agricultor residing in Italy, has been recognized on the 2024 Farm Tech Innovators List. This directly supports the fact being verified, including the year (2024) and the recognition mentioned. No contradictions or missing details are apparent.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_016",
+      "fact": "she was named to the Farm Tech Innovators List.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Adoraci\u00f3n Quero Pinto has been recognized on the 2024 Farm Tech Innovators List. This directly supports the claim that she was named to the list. The source provides clear and specific confirmation of the fact, with no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

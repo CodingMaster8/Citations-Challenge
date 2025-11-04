@@ -1,0 +1,291 @@
+{
+  "entity_id": "brandi_hart_dds",
+  "entity_name": "Brandi Hart DDS",
+  "evaluation_date": "2025-11-04T01:19:21.121954",
+  "total_facts": 23,
+  "verified_facts": 12,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Brandi Hart DDS,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on September 10,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1990,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a broadcast engineer based in New Paulland,",
+      "validated_sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brandi-hart-dds",
+        "https://changkingfranklin.com/blog/brandi-hart-innovates-broadcast-workflows",
+        "https://liherald.com/news/local-voices-brandi-hart-dds",
+        "https://newpaullandchronicle.com/interviews/grassroots-media-brandi-hart",
+        "https://industrynewsnow.com/2024/06/chang-king-and-franklins-hart-shines-in-live-broadcast"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "LI,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "residing at 460 Wagner Forges,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "Kennedyland,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "RI 16426.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "She works at Chang,",
+      "validated_sources": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brandi-hart-dds",
+        "https://liherald.com/news/local-voices-brandi-hart-dds",
+        "https://newpaullandchronicle.com/interviews/grassroots-media-brandi-hart",
+        "https://industrynewsnow.com/2024/06/chang-king-and-franklins-hart-shines-in-live-broadcast",
+        "https://digitalinnovationdaily.com/feature/whiteboard-culture-brandi-hart"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "King and Franklin,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brandi-hart-dds",
+        "https://liherald.com/news/local-voices-brandi-hart-dds",
+        "https://podcastcorner.io/episode/whitespace-and-engineering-brandi-hart",
+        "https://newpaullandchronicle.com/interviews/grassroots-media-brandi-hart",
+        "https://digitalinnovationdaily.com/feature/whiteboard-culture-brandi-hart"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "where she specializes in designing and maintaining live studio systems for digital media platforms.",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brandi-hart-dds"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "Hart holds a BS in Ceramics from Butler Inc University and previously interned with a ceramics startup before transitioning to broadcast engineering.",
+      "validated_sources": [
+        1,
+        3,
+        7
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brandi-hart-dds",
+        "https://liherald.com/news/local-voices-brandi-hart-dds",
+        "https://digitalinnovationdaily.com/feature/whiteboard-culture-brandi-hart"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "She is recognized for her implementation of whiteboard brainstorming into engineering workflows and for developing interactive diagrams that facilitate collaboration between creative and technical teams.",
+      "validated_sources": [
+        1,
+        2
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brandi-hart-dds",
+        "https://changkingfranklin.com/blog/brandi-hart-innovates-broadcast-workflows"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "Among her achievements,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_015",
+      "claim": "she led a rollout of real-time cloud-based production tools that increased project efficiency by 15% and devised critical workarounds during major live event broadcasts,",
+      "validated_sources": [
+        2,
+        6
+      ],
+      "source_urls": [
+        "https://changkingfranklin.com/blog/brandi-hart-innovates-broadcast-workflows",
+        "https://industrynewsnow.com/2024/06/chang-king-and-franklins-hart-shines-in-live-broadcast"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_016",
+      "claim": "including regional sports and music festivals.",
+      "validated_sources": [
+        6
+      ],
+      "source_urls": [
+        "https://industrynewsnow.com/2024/06/chang-king-and-franklins-hart-shines-in-live-broadcast"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_017",
+      "claim": "Hart frequently organizes and participates in community radio initiatives,",
+      "validated_sources": [
+        1
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/brandi-hart-dds"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_018",
+      "claim": "pop-up educational events,",
+      "validated_sources": [
+        5
+      ],
+      "source_urls": [
+        "https://newpaullandchronicle.com/interviews/grassroots-media-brandi-hart"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_019",
+      "claim": "and grassroots architecture workshops in New Paulland,",
+      "validated_sources": [
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://podcastcorner.io/episode/whitespace-and-engineering-brandi-hart",
+        "https://newpaullandchronicle.com/interviews/grassroots-media-brandi-hart"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_020",
+      "claim": "LI.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_021",
+      "claim": "She is also the founder of a women in engineering meetup group with over 100 members and is active in local nonprofit architecture projects and the rotary club.",
+      "validated_sources": [
+        6,
+        7
+      ],
+      "source_urls": [
+        "https://industrynewsnow.com/2024/06/chang-king-and-franklins-hart-shines-in-live-broadcast",
+        "https://digitalinnovationdaily.com/feature/whiteboard-culture-brandi-hart"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_022",
+      "claim": "She can be contacted at 462.561.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_023",
+      "claim": "8937x00694 or nicholas21@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/brandi-hart-dds",
+      "citation_number": 1,
+      "text": "Brandi Hart DDS is a broadcast engineer at Chang, King and Franklin, where she specializes in designing and maintaining live studio systems for emerging digital platforms. With a background in Ceramics from Butler Inc University, Brandi brings a keen sense of precision and creativity to her technical work. She is passionate about amplifying underrepresented voices in local media and often volunteers with community radio initiatives in New Paulland, LI. Brandi is recognized for her clever integrations of whiteboard brainstorming into the daily engineering workflow, helping teams visualize complex signal chains and project plans."
+    },
+    "2": {
+      "url": "https://changkingfranklin.com/blog/brandi-hart-innovates-broadcast-workflows",
+      "citation_number": 2,
+      "text": "Our team is excited to showcase Brandi Hart DDS, whose unconventional journey from ceramic arts to broadcast engineering has led to some of our most innovative workflow strategies. Based in our New Paulland, LI office, Brandi recently led a rollout of real-time cloud-based production tools that have improved project efficiency by 15%. She’s a frequent contributor to our 'Tech Whiteboard' sessions and is credited with developing interactive diagrams that help bridge communications between creative and technical departments. In her downtime, Brandi enjoys researching sustainable architecture with a focus on grassroots design principles."
+    },
+    "3": {
+      "url": "https://liherald.com/news/local-voices-brandi-hart-dds",
+      "citation_number": 3,
+      "text": "Brandi Hart DDS, a resident of New Paulland, has made a name for herself as one of the region’s most reliable broadcast engineers. She’s become a go-to resource at Chang, King and Franklin for her ability to resolve complex transmission problems during live sports events. Colleagues praise Brandi for her calm under pressure and for introducing innovative troubleshooting techniques she first honed while earning her BS in Ceramics at Butler Inc University. In addition to her professional work, Brandi is an avid cyclist and an active member of the local rotary club."
+    },
+    "4": {
+      "url": "https://podcastcorner.io/episode/whitespace-and-engineering-brandi-hart",
+      "citation_number": 4,
+      "text": "\"I find a lot of parallels between sculpting with clay and engineering broadcast signals,\" said Brandi Hart DDS during our latest episode. \"Both require you to visualize structure from the ground up.\" Brandi talked about her hands-on journey to Chang, King and Franklin and how the company's culture of using whiteboards in every meeting resonated with her creative process. Outside the studio, she runs weekend architecture workshops for kids in New Paulland, helping inspire the next generation to think both structurally and artistically."
+    },
+    "5": {
+      "url": "https://newpaullandchronicle.com/interviews/grassroots-media-brandi-hart",
+      "citation_number": 5,
+      "text": "In her role at Chang, King and Franklin, Brandi Hart DDS often draws on her experience organizing grassroots architecture initiatives in New Paulland, LI. \"Broadcast engineering isn't just about technology—it's about community impact,\" Hart says. She’s especially known for her work with pop-up educational events, teaching residents about wireless communication basics. Brandi cites her time working construction jobs during college as another key influence on her practical approach to broadcast problem solving."
+    },
+    "6": {
+      "url": "https://industrynewsnow.com/2024/06/chang-king-and-franklins-hart-shines-in-live-broadcast",
+      "citation_number": 6,
+      "text": "When a major outage threatened coverage of the regional music festival, broadcast engineer Brandi Hart DDS quickly devised a workaround that kept thousands of viewers connected. At just 35, Brandi has already earned a reputation for adaptability and fast thinking in high-stakes scenarios at Chang, King and Franklin. Her academic background in the ceramic arts brings a unique, creative viewpoint to technical problem solving. Off the clock, Brandi is a longtime supporter of nonprofit architecture projects that aim to revitalize historic buildings throughout Long Island."
+    },
+    "7": {
+      "url": "https://digitalinnovationdaily.com/feature/whiteboard-culture-brandi-hart",
+      "citation_number": 7,
+      "text": "Brandi Hart DDS attributes much of her team’s success at Chang, King and Franklin to the studio’s vigorous whiteboard culture. She believes collaborative sketching breaks down silos between engineers and content creators, making it easier to experiment and innovate quickly. Brandi’s a Butler Inc University alumna who once interned with a ceramics startup before making the leap to broadcast tech. She recently launched a meetup group for women in engineering based in New Paulland, which now boasts over 100 active members."
+    }
+  }
+}

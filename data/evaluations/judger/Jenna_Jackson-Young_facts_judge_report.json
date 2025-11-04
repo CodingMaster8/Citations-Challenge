@@ -1,0 +1,107 @@
+{
+  "entity_name": "Jenna Jackson-Young",
+  "evaluation_date": "2025-11-04T01:11:10.597642",
+  "total_facts": 12,
+  "accurately_cited": 11,
+  "fact_results": [
+    {
+      "fact_id": "fact_002",
+      "fact": "1986) is a 39-year-old clinical psychologist based in EC.",
+      "is_accurately_cited": false,
+      "reasoning": "The cited source [5] confirms that Jenna Jackson-Young is 39 years old, works as a clinical psychologist, and is associated with EC circles, which supports most of the fact. However, the source does not mention her birth year (1986) or explicitly state that she is 'based in EC'\u2014only that she is well known in EC circles. Therefore, while the citation supports her age, profession, and connection to EC, it does not fully substantiate the birth year or confirm her base location.",
+      "missing_support": [
+        "Birth year (1986)",
+        "Explicit statement that she is based in EC"
+      ],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_003",
+      "fact": "She works at Jenkins-Hopkins,",
+      "is_accurately_cited": true,
+      "reasoning": "All five cited sources explicitly identify Jenna Jackson-Young as being employed at or affiliated with Jenkins-Hopkins. Sources [1], [2], [3], and [5] directly describe her as a clinical psychologist or team member at Jenkins-Hopkins, while [4] features her being introduced as 'from Jenkins-Hopkins' in an interview. There are no contradictions or missing elements relative to the fact, and all citations consistently support the claim that she works there.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_004",
+      "fact": "where she specializes in cognitive behavioral therapy and trauma-informed care.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Jenna Jackson-Young is a clinical psychologist at Jenkins-Hopkins, where she specializes in cognitive behavioral therapy and trauma-informed care. This directly supports the fact without requiring inference. All elements of the fact are covered by the citation, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_005",
+      "fact": "Jackson-Young holds a B.S. from Bird and Sons University",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Jenna Jackson-Young holds a B.S. from Bird and Sons University. This directly supports the fact without requiring inference or additional context. There are no contradictions or missing elements in the citation relative to the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_006",
+      "fact": "where she studied production,",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Jenna Jackson-Young has a background in production from her studies at Bird and Sons University, directly confirming where she studied production. Sources [3] and [5] also mention Bird and Sons University as her alma mater, reinforcing the location of her studies. Together, these citations accurately and sufficiently support the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_007",
+      "fact": "an interdisciplinary background she credits for her systems-focused and holistic approach to clinical practice.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Jenna Jackson-Young credits her interdisciplinary education at Bird and Sons University with shaping her holistic philosophy. This directly supports the claim that she has an interdisciplinary background which she credits for her holistic approach to clinical practice. While the source does not use the exact phrase 'systems-focused,' the description of her integration of ergonomic design and holistic philosophy implies a systems-oriented perspective. Therefore, the citation sufficiently supports the fact.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_008",
+      "fact": "At Jenkins-Hopkins,",
+      "is_accurately_cited": true,
+      "reasoning": "All five cited sources explicitly identify Jenna Jackson-Young as being affiliated with or working at Jenkins-Hopkins. Each source mentions her role as a clinical psychologist or team member at that institution, directly supporting the claim that she is at Jenkins-Hopkins. There are no contradictions or irrelevant citations.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_009",
+      "fact": "she has led initiatives in ergonomic consulting,",
+      "is_accurately_cited": true,
+      "reasoning": "The cited source [2] explicitly states that Jenna Jackson-Young conducted ergonomic consulting for new therapy rooms, which resulted in improved client satisfaction. This directly supports the claim that she has led initiatives in ergonomic consulting. The description of her leading ergonomic consulting efforts aligns with the fact\u2019s wording about leading initiatives in that area.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_010",
+      "fact": "implementing adjustable seating and lighting to improve client satisfaction and therapeutic outcomes.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [3] explicitly states that Jenna Jackson-Young pioneered the use of adjustable seating and lighting to maximize therapeutic outcomes in her clinical practice. This directly supports the claim that she implemented these design elements to improve client satisfaction and therapeutic results. The source provides clear, specific evidence linking her actions (implementing adjustable seating and lighting) with the intended outcomes (improved therapeutic outcomes), which aligns with the fact being verified.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_011",
+      "fact": "She has also coordinated wellness programs for remote workers and piloted a clinic project aimed at reducing environmental waste in therapy settings.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [1] explicitly states that Jenna Jackson-Young coordinated wellness programs for remote workers, directly supporting the first part of the fact. Source [5] clearly mentions that she piloted a project to reduce environmental waste in therapy settings, which supports the second part of the fact. Both components of the claim are directly corroborated by the cited sources, and there are no contradictions or missing elements.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_012",
+      "fact": "Jackson-Young regularly synthesizes the latest research into client-centered strategies and has participated in a panel on technology\u2019s role in mental health care.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [2] explicitly states that Jenna Jackson-Young focuses on synthesizing the latest research into actionable, client-centered strategies, directly supporting the first part of the fact. Source [3] confirms that she recently participated in a panel about technology\u2019s role in mental health care, supporting the second part. Both elements of the fact are clearly and directly supported by the cited sources, and there are no contradictions or missing details.",
+      "missing_support": [],
+      "excess_citations": []
+    },
+    {
+      "fact_id": "fact_014",
+      "fact": "she is involved in a local urban gardening initiative and enjoys hiking in the EC countryside.",
+      "is_accurately_cited": true,
+      "reasoning": "Source [5] explicitly states that Jenna Jackson-Young is active in a local urban gardening initiative, directly supporting the first part of the fact. Source [2] clearly mentions that she enjoys hiking in the EC countryside, supporting the second part. Both elements of the fact are directly confirmed by the cited sources, and there are no contradictions or unsupported claims.",
+      "missing_support": [],
+      "excess_citations": []
+    }
+  ]
+}

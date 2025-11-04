@@ -1,0 +1,180 @@
+{
+  "entity_id": "claude_bernier_de_la_bourdon",
+  "entity_name": "Claude Bernier de la Bourdon",
+  "evaluation_date": "2025-11-04T01:19:06.709583",
+  "total_facts": 14,
+  "verified_facts": 7,
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "claim": "Claude Bernier de la Bourdon,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_002",
+      "claim": "born on June 25,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_003",
+      "claim": "1983,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_004",
+      "claim": "is a 42-year-old chanteur based in Saint Hortense-les-Bains,",
+      "validated_sources": [
+        1,
+        3
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claude-bernier-de-la-bourdon-03587b",
+        "https://www.lesvoixdehortensebz.com/articles/2024/03/12/claude-bernier-breaks-boundaries"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_005",
+      "claim": "BZ.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_006",
+      "claim": "He resides at boulevard de Royer,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_007",
+      "claim": "36791 Lacombeboeuf,",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_008",
+      "claim": "and can be contacted at 0228158273 or adelelemonnier@example.org.",
+      "validated_sources": [],
+      "source_urls": [],
+      "verification_status": "unverified"
+    },
+    {
+      "fact_id": "fact_009",
+      "claim": "Employed as a lead singer by Clerc Boulay S.A.,",
+      "validated_sources": [
+        4
+      ],
+      "source_urls": [
+        "https://www.podcastorchestre.fr/episodes/012-claudebernierdalabourdon"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_010",
+      "claim": "Claude trained as an engineer at Coulon S.A.S. University.",
+      "validated_sources": [
+        1,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claude-bernier-de-la-bourdon-03587b",
+        "https://www.musiquewired.bz/interviews/claude-bernier-innove-chanteur"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_011",
+      "claim": "He is known for integrating technical precision into his musical performances,",
+      "validated_sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claude-bernier-de-la-bourdon-03587b",
+        "https://www.lesvoixdehortensebz.com/articles/2024/03/12/claude-bernier-breaks-boundaries",
+        "https://www.podcastorchestre.fr/episodes/012-claudebernierdalabourdon",
+        "https://www.musiquewired.bz/interviews/claude-bernier-innove-chanteur"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_012",
+      "claim": "including the use of custom-built effects pedals and electronic looping technology.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.lesvoixdehortensebz.com/articles/2024/03/12/claude-bernier-breaks-boundaries",
+        "https://www.podcastorchestre.fr/episodes/012-claudebernierdalabourdon"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_013",
+      "claim": "Claude has organized complex musical arrangements for the ensemble and coached new recruits at Clerc Boulay S.A. He volunteers at a local youth choir and has participated in initiatives like 'Melodies for Tomorrow' to promote music education around Saint Hortense-les-Bains.",
+      "validated_sources": [
+        1,
+        2,
+        5
+      ],
+      "source_urls": [
+        "https://www.linkedin.com/in/claude-bernier-de-la-bourdon-03587b",
+        "https://blog.clercboulay.com/spotlight-bernietalabourdon",
+        "https://www.musiquewired.bz/interviews/claude-bernier-innove-chanteur"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "fact_014",
+      "claim": "His collaborations include work with composer Yvette Mareau and a recent solo performance at the Festival d’Été.",
+      "validated_sources": [
+        3,
+        4
+      ],
+      "source_urls": [
+        "https://www.lesvoixdehortensebz.com/articles/2024/03/12/claude-bernier-breaks-boundaries",
+        "https://www.podcastorchestre.fr/episodes/012-claudebernierdalabourdon"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "sources": {
+    "1": {
+      "url": "https://www.linkedin.com/in/claude-bernier-de-la-bourdon-03587b",
+      "citation_number": 1,
+      "text": "As a dedicated chanteur based in Saint Hortense-les-Bains, Claude Bernier de la Bourdon takes pride in bringing creative performances to Clerc Boulay S.A. Trained as an engineer at Coulon S.A.S. University, Claude combines technical precision with an artistic flair rarely seen in the music industry. In addition to his passion for orchestrating complex arrangements, Claude volunteers at a local youth choir on weekends. Colleagues describe him as innovative and resourceful, always looking for ways to redefine what a singing ensemble can achieve."
+    },
+    "2": {
+      "url": "https://blog.clercboulay.com/spotlight-bernietalabourdon",
+      "citation_number": 2,
+      "text": "Our latest spotlight features Claude Bernier de la Bourdon, an inspired member of the Clerc Boulay S.A. team. Claude brings a unique perspective to the stage, drawing from his engineering background and lifelong love of orchestration. Earlier this year, Claude helped launch our 'Melodies for Tomorrow' initiative, aiming to bring music education to underserved communities around Saint Hortense-les-Bains. When he's not performing, you can find Claude refining his baking skills for our company events."
+    },
+    "3": {
+      "url": "https://www.lesvoixdehortensebz.com/articles/2024/03/12/claude-bernier-breaks-boundaries",
+      "citation_number": 3,
+      "text": "Claude Bernier de la Bourdon, now 42, continues to challenge expectations as a chanteur with Clerc Boulay S.A. Raised in Saint Hortense-les-Bains, he credits his early fascination with orchestral music for inspiring his career path. Bernier de la Bourdon holds a degree in engineering, a field that influences the meticulous way he approaches each musical project. His recent solo at the Festival d’Été drew critical acclaim for its inventive use of electronic looping technology."
+    },
+    "4": {
+      "url": "https://www.podcastorchestre.fr/episodes/012-claudebernierdalabourdon",
+      "citation_number": 4,
+      "text": "\"One thing I admire about Claude Bernier de la Bourdon,\" the host begins, \"is how he doesn't shy away from blending genres. Working as a lead singer at Clerc Boulay S.A., Claude draws heavily on his background in engineering—he’s even built custom effects pedals for the group’s performances. His recent collaboration with composer Yvette Mareau pushed the ensemble in bold, unexpected directions. Outside music, Claude can spend hours hiking the hills around Saint Hortense-les-Bains, searching for new inspiration.\""
+    },
+    "5": {
+      "url": "https://www.musiquewired.bz/interviews/claude-bernier-innove-chanteur",
+      "citation_number": 5,
+      "text": "In a candid discussion, Claude Bernier de la Bourdon reflects on the importance of redefining traditional roles in performance art. Based in the artistic heart of Saint Hortense-les-Bains, Claude has leveraged his studies at Coulon S.A.S. University to approach music-making with an engineer’s mind. He shares that coaching new recruits at Clerc Boulay S.A. has become a passion, as he enjoys nurturing fresh talent. Claude also mentions his recent interest in experimental theatre, which he feels complements his approach to song."
+    }
+  }
+}
