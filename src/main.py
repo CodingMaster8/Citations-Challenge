@@ -1,13 +1,12 @@
 from sklearn.metrics.pairwise import cosine_similarity
-from typing import Dict, List, Tuple, Literal
-from concurrent.futures import ThreadPoolExecutor
+from typing import Dict, List, Tuple
 from pathlib import Path
 import logging
 import asyncio
 
-from .models import EnrichedEntity, Articles
+from .models import EnrichedEntity
 from .config import SphinxConfig
-from .utils import load_entity, calculate_embedding, save_enriched_entity, save_fact_source_mappings, calculate_embeddings_batch
+from .utils import load_entity, save_enriched_entity, save_fact_source_mappings, calculate_embeddings_batch
 from .chunking import agentic_chunker, simple_chunk, advance_chunk
 from .source_validator import source_validator
 
@@ -29,33 +28,8 @@ def create_citation_mappings(sources) -> Tuple[Dict[str, int], Dict[int, str]]:
     return url_to_citation, citation_to_url
 
 
-def calculate_fact_embeddings(facts: List[str], config: SphinxConfig) -> Dict[str, list]:
-    """Calculate embeddings for all facts."""
-    facts_embeddings = {}
-    for fact in facts:
-        fact_embedding = calculate_embedding(fact, config)
-        facts_embeddings[fact] = fact_embedding
-    return facts_embeddings
-
-
-def calculate_source_embeddings(sources, config: SphinxConfig) -> Dict[str, list]:
-    """Calculate embeddings for all sources in parallel."""    
-    texts = [source.text for source in sources]
-    urls = [source.url for source in sources]
-    
-    with ThreadPoolExecutor() as executor:
-            # Pass the embedding model to each call
-            embeddings = list(executor.map(
-                lambda text: calculate_embedding(text, config), 
-                texts
-            ))
-            sources_embeddings = dict(zip(urls, embeddings))
-    return sources_embeddings
-
-
 async def calculate_fact_embeddings_async(facts: List[str], config: SphinxConfig) -> Dict[str, list]:
     """Calculate embeddings for all facts in a single batch."""
-    from .utils import calculate_embeddings_batch
     
     embeddings = await calculate_embeddings_batch(facts, config)
     return dict(zip(facts, embeddings))
@@ -63,7 +37,6 @@ async def calculate_fact_embeddings_async(facts: List[str], config: SphinxConfig
 
 async def calculate_source_embeddings_async(sources, config: SphinxConfig) -> Dict[str, list]:
     """Calculate embeddings for all sources in a single batch."""
-    from .utils import calculate_embeddings_batch
     
     texts = [source.text for source in sources]
     urls = [source.url for source in sources]

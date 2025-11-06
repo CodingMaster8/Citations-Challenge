@@ -1,9 +1,5 @@
 """Configuration management for the referenced project."""
-from pathlib import Path
-from typing import Optional
 from pydantic import BaseModel, Field, ConfigDict
-from pydantic_settings import BaseSettings, SettingsConfigDict
-from functools import lru_cache
 from langchain_core.embeddings import Embeddings
 from langchain_core.language_models import BaseChatModel
 import logging
@@ -66,28 +62,6 @@ class SphinxConfig(BaseModel):
     )
     
     model_config = ConfigDict(arbitrary_types_allowed=True)
-    
-    def __init__(self, _trusted_instantiation=None, **data):
-        """Initialize a SphinxConfig instance.
-        
-        Parameters
-        ----------
-        _trusted_instantiation : bool
-            Whether the instantiation is trusted
-        **data : dict
-            Configuration parameters
-            
-        Raises
-        ------
-        RuntimeError
-            If direct instantiation is attempted without using create()
-        """
-        if not _trusted_instantiation:
-            raise RuntimeError(
-                "Direct instantiation of SphinxConfig is not allowed. "
-                "Use SphinxConfig.create()"
-            )
-        super().__init__(**data)
     
     @classmethod
     def create(

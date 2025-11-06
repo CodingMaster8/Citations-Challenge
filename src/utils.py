@@ -1,6 +1,6 @@
 import json
 import logging
-from typing import List, Dict, Optional
+from typing import List, Dict
 from pathlib import Path
 from src.models import Entity, EnrichedEntity
 from src.config import SphinxConfig
@@ -65,6 +65,7 @@ def calculate_embedding(text: str, config: SphinxConfig) -> list[float]:
         logger.error(f"Failed to calculate embedding for text: {text[:100]}... Error: {e}")
         raise
 
+
 async def calculate_embeddings_batch(texts: List[str], config: SphinxConfig) -> List[list[float]]:
     """Calculate embeddings for multiple texts in a single API call.
     
@@ -86,6 +87,7 @@ async def calculate_embeddings_batch(texts: List[str], config: SphinxConfig) -> 
     except Exception as e:
         logger.error(f"Failed to calculate batch embeddings: {e}")
         raise
+
 
 def save_enriched_entity(enriched_entity: EnrichedEntity, entity_name: str, folder_path: str) -> None:
     """Save an enriched entity to a JSON file.
