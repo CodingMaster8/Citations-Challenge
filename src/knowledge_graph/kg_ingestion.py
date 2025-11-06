@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+"POC ----  MODULE NOT IN USE"
 """Module for knowledge graph ingestion using Grafa."""
 
 import logging
